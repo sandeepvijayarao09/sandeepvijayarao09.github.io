@@ -59,7 +59,7 @@
       <div class="container case-strip-grid">
         <div class="stat" data-reveal>
           <span class="stat-num">92.6%</span>
-          <span class="stat-label">routing accuracy, up from 88.2%</span>
+          <span class="stat-label">router-alone routing accuracy (word-count rule: 89.7%)</span>
         </div>
         <div class="stat" data-reveal style="--d:.07s">
           <span class="stat-num">85.3%</span>
@@ -92,7 +92,7 @@
       </ul>
       <h2 data-reveal>Measured results</h2>
       <ul class="case-list" data-reveal>
-        <li>92.6% routing accuracy on the 1,000-case eval, up from an 88.2% baseline.</li>
+        <li>92.6% routing accuracy for the ML router alone on the 1,000-case eval (95% CI 90.9–94.2), against 89.7% for a one-line word-count rule. The full cascade, with local Gemma deciding the uncertain ~15%, reaches 95.8%.</li>
         <li>Precision 0.885, recall 0.963, F1 0.922 (TP 438, FN 17, FP 57, TN 488).</li>
         <li>Cascade rate cut from 30.8% to 14.7%.</li>
         <li>Mean routing confidence up from 0.706 to 0.764.</li>

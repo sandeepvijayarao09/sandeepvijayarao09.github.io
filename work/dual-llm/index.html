@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dual-LLM Personalization System | Sandeep Vijayarao</title>
-  <meta name="description" content="A three-layer router that sends each query to the model it deserves, cutting cascade rate from 30.8% to 14.7% while personalizing both paths.">
+  <meta name="description" content="A three-layer router that sends each query to the model it deserves, reaching 95.8% routing accuracy on a 1,000-query eval while personalizing both paths.">
   <link rel="canonical" href="https://sandeepvijayarao.com/work/dual-llm/">
   <meta property="og:title" content="Dual-LLM Personalization System | Sandeep Vijayarao">
-  <meta property="og:description" content="A three-layer router that sends each query to the model it deserves, cutting cascade rate from 30.8% to 14.7% while personalizing both paths.">
+  <meta property="og:description" content="A three-layer router that sends each query to the model it deserves, reaching 95.8% routing accuracy on a 1,000-query eval while personalizing both paths.">
   <meta property="og:url" content="https://sandeepvijayarao.com/work/dual-llm/">
   <meta property="og:type" content="article">
   <meta name="twitter:card" content="summary_large_image">
@@ -52,7 +52,7 @@
     <header class="page-header container">
       <h1>Dual-LLM Personalization System</h1>
       <p class="case-context">Final project for Northeastern&rsquo;s graduate Generative AI course, written up as a NeurIPS-format paper</p>
-      <p class="lede">Most queries sent to a frontier model do not need one. This three-layer router sends each query to the model it actually needs, handles 85.3% of traffic locally at zero API cost and zero added latency, and personalizes both paths.</p>
+      <p class="lede">Most queries sent to a frontier model do not need one. This three-layer router sends each query to the model it actually needs, decides 85.3% of queries with the local router alone, without an extra classifier call, and personalizes both paths.</p>
     </header>
 
     <section class="case-strip" aria-label="Key numbers">
@@ -63,7 +63,7 @@
         </div>
         <div class="stat" data-reveal style="--d:.07s">
           <span class="stat-num">85.3%</span>
-          <span class="stat-label">of queries routed at zero API cost</span>
+          <span class="stat-label">of queries decided by the local router alone</span>
         </div>
         <div class="stat" data-reveal style="--d:.014s">
           <span class="stat-num">0.922</span>
@@ -94,9 +94,9 @@
       <ul class="case-list" data-reveal>
         <li>92.6% routing accuracy for the ML router alone on the 1,000-case eval (95% CI 90.9–94.2), against 89.7% for a one-line word-count rule. The full cascade, with local Gemma deciding the uncertain ~15%, reaches 95.8%.</li>
         <li>Precision 0.885, recall 0.963, F1 0.922 (TP 438, FN 17, FP 57, TN 488).</li>
-        <li>Cascade rate cut from 30.8% to 14.7%.</li>
+        <li>14.7% cascade rate: the share of queries that also get one small-model classifier call.</li>
         <li>Mean routing confidence up from 0.706 to 0.764.</li>
-        <li>85.3% of queries handled by the local layer alone, at zero API cost.</li>
+        <li>85.3% of queries decided by the local ML router alone, with no extra classifier call.</li>
       </ul>
       <h2 data-reveal>Stack</h2>
       <ul class="tags case-tags" aria-label="Built with" data-reveal>

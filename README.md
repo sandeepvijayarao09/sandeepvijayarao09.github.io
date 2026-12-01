@@ -1,7 +1,7 @@
 # sandeepvijayarao09.github.io
 
 Personal portfolio of Sandeep Vijayarao, served by GitHub Pages at
-**[sandeepvijayarao09.github.io](https://sandeepvijayarao09.github.io/)**.
+**[sandeepvijayarao.com](https://sandeepvijayarao.com/)** (custom domain, set in `CNAME`).
 
 <p align="center">
   <img src="assets/screenshot-home.png" width="720" alt="Portfolio home page: hero, recognition strip and selected work">

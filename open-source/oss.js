@@ -21,6 +21,10 @@
   if (!list) return;
   /* the home page shows only the latest few: <ol data-limit="4"> */
   const limit = Number(list.dataset.limit) || Infinity;
+  /* the open-source page pages through the list: <ol data-page="10"> */
+  const pageSize = Number(list.dataset.page) || Infinity;
+  const moreBtn = document.getElementById("oss-more");
+  let visible = pageSize;
   let filter = "all";
   let current = null;
 
@@ -139,7 +143,13 @@
       }
     }
 
-    const shown = data.items.filter((i) => filter === "all" || i.state === filter).slice(0, limit);
+    const matching = data.items.filter((i) => filter === "all" || i.state === filter).slice(0, limit);
+    const shown = matching.slice(0, visible);
+    if (moreBtn) {
+      const left = matching.length - shown.length;
+      moreBtn.hidden = left <= 0;
+      moreBtn.textContent = `Show more (${left} more)`;
+    }
     list.replaceChildren();
     if (!shown.length) {
       const li = document.createElement("li");
@@ -204,7 +214,20 @@
       const b = e.target.closest("[data-filter]");
       if (!b || !current) return;
       filter = b.dataset.filter;
+      visible = pageSize;
       renderList(current);
+    });
+  }
+
+  if (moreBtn) {
+    moreBtn.addEventListener("click", () => {
+      if (!current) return;
+      const first = list.children.length;
+      visible += pageSize;
+      renderList(current);
+      /* move focus to the first new item for keyboard users */
+      const next = list.children[first] && list.children[first].querySelector("a");
+      if (next) next.focus({ preventScroll: true });
     });
   }
 

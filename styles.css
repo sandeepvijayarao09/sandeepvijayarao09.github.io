@@ -1332,3 +1332,6 @@ section.next { padding-block: 5rem var(--section); }
 @media (max-width: 640px) {
   .tl-year { grid-template-columns: 1fr; gap: 0.5rem; padding-block: 1.3rem; }
 }
+
+.oss-more-wrap { display: flex; justify-content: center; margin-top: 1.5rem; }
+.oss-more[hidden] { display: none; }

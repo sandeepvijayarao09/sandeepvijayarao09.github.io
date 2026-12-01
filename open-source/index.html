@@ -26,7 +26,7 @@
   <link rel="preload" href="/assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="/styles.css?v=20261201a">
+  <link rel="stylesheet" href="/styles.css?v=20261201b">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -145,13 +145,15 @@
         <button type="button" data-filter="open" aria-pressed="false">In review <span class="oss-count"></span></button>
       </div>
 
-      <ol class="oss-list" id="oss-list" aria-live="polite">
+      <ol class="oss-list" id="oss-list" data-page="10" aria-live="polite">
         <li class="oss-empty">Loading from GitHub&hellip;</li>
       </ol>
 
       <noscript>
         <p class="oss-note">This list loads live from the GitHub API. <a href="https://github.com/pulls?q=is%3Apr+author%3Asandeepvijayarao09+author%3Amlzerotoheroyoutube+-user%3Asandeepvijayarao09+-user%3Amlzerotoheroyoutube">See it on GitHub</a>.</p>
       </noscript>
+
+      <div class="oss-more-wrap"><button type="button" class="btn btn-ghost oss-more" id="oss-more" hidden>Show more</button></div>
 
       <p class="oss-note" id="oss-updated"></p>
     </section>
@@ -184,6 +186,6 @@
   </footer>
 
   <script src="/script.js?v=20261104d" defer></script>
-  <script src="/open-source/oss.js?v=6" defer></script>
+  <script src="/open-source/oss.js?v=7" defer></script>
 </body>
 </html>

@@ -56,7 +56,8 @@
 .rag-results td:last-child { text-align: right; font-family: var(--mono); font-size: .84rem;
   white-space: nowrap; }
 .rag-results em { color: var(--muted); font-style: normal; font-size: .82rem; }
-.rag-bad td:last-child { color: var(--red); }
+/* negative results read as findings, not errors: neutral, not red */
+.rag-bad td:last-child { color: var(--muted); }
 .rag-good td:last-child { color: var(--accent); }
 .rag-good td:first-child { font-weight: 500; }
 
@@ -70,7 +71,7 @@
 .rag-scores li:last-child { border-bottom: none; }
 .rag-scores span { color: var(--text); }
 .rag-scores em { font-family: var(--mono); font-size: .8rem; font-style: normal; white-space: nowrap; }
-.rag-lost em { color: var(--red); }
+.rag-lost em { color: var(--muted); }
 .rag-flat { margin-bottom: 1.6rem; }
 .rag-flat em { color: var(--muted); }
 .rag-won em { color: var(--accent); }
@@ -90,7 +91,7 @@
 
 .codehilite .k, .codehilite .kn { color: var(--text); font-weight: 600; }
 .codehilite .nc, .codehilite .nn { color: var(--accent); }
-.codehilite .s, .codehilite .s1, .codehilite .s2 { color: var(--red); }
+.codehilite .s, .codehilite .s1, .codehilite .s2 { color: color-mix(in srgb, var(--text) 70%, var(--accent)); }
 .codehilite .c, .codehilite .c1 { color: var(--muted); font-style: italic; }
 .codehilite .nf { color: var(--accent); }
 .codehilite .mi, .codehilite .mf { color: var(--accent); }

@@ -1319,3 +1319,16 @@ section.next { padding-block: 5rem var(--section); }
 
 /* private-repo cards: no outbound link */
 .card-private { display: block; margin-top: .9rem; font-family: var(--mono); font-size: .75rem; color: var(--muted); letter-spacing: .02em; }
+
+/* ---------- timeline ---------- */
+.timeline-sec { padding-block: var(--section) 0; }
+.tl { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.tl-year { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 2rem; padding-block: 1.6rem; border-bottom: 1px solid var(--line); }
+.tl-y { font-family: var(--mono); font-size: 0.95rem; color: var(--accent); font-variant-numeric: tabular-nums; padding-top: 0.15rem; }
+.tl-year p, .tl-items li { color: var(--muted); font-size: 1.05rem; line-height: 1.55; max-width: 62ch; }
+.tl-year strong { color: var(--text); font-weight: 600; }
+.tl-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.tl-items a { color: var(--accent); }
+@media (max-width: 640px) {
+  .tl-year { grid-template-columns: 1fr; gap: 0.5rem; padding-block: 1.3rem; }
+}

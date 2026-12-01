@@ -208,6 +208,63 @@
         </a>
       </div>
 
+      <h2 class="work-group" data-reveal>Systems and ML engineering</h2>
+      <div class="work-grid">
+        <a class="card" data-hue="tools" href="https://github.com/sandeepvijayarao09/courier-queue" target="_blank" rel="noopener" data-reveal>
+          <h3>Courier</h3>
+          <p>A durable job queue in plain Java 21 with no runtime dependencies: leases, exponential-backoff retries, a dead-letter queue with redrive, and a CRC32-checked write-ahead log with crash-safe compaction. An optional module streams every state change to Kafka.</p>
+          <p class="metric">26.7K+ durable jobs/s with batched fsync &middot; 39 JUnit tests</p>
+          <ul class="tags" aria-label="Built with"><li>java 21</li><li>junit 5</li><li>kafka</li><li>write-ahead log</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="tools" href="https://github.com/sandeepvijayarao09/cellblock" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Cellblock</h3>
+          <p>A Rust sandbox runner for untrusted, model-generated code: seven Linux namespaces, a read-only root, no capabilities, cgroups v2 limits and a seccomp-bpf filter, with the escape attempts kept as tests.</p>
+          <p class="metric">19 escape tests pass &middot; 0.86 ms p50 cold start</p>
+          <ul class="tags" aria-label="Built with"><li>rust</li><li>linux namespaces</li><li>cgroups v2</li><li>seccomp-bpf</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/vllm-quant-bench" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>vLLM Quantization Bench</h3>
+          <p>The same model served in six weight formats through vLLM, measured for throughput, latency under load and accuracy on all 1,319 GSM8K questions, each tested against BF16 with McNemar&rsquo;s test. 8-bit cost nothing measurable; every 4-bit format lost accuracy.</p>
+          <p class="metric">6 formats &middot; paired significance tests</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>vllm</li><li>awq</li><li>gguf</li><li>mlx</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card span-3" data-hue="vision" href="https://github.com/sandeepvijayarao09/falcon-stability" target="_blank" rel="noopener" data-reveal>
+          <h3>BCI Decoder Stability</h3>
+          <p>Can a brain-computer interface decoder keep working across days without recalibration? Tested on the FALCON benchmark&rsquo;s human and monkey recordings, with a companion project, NeuroRecursion, that wraps a frozen decoder in label-free agents. Per-day normalisation was the label-free step that mattered, and labelled recalibration still won on every dataset.</p>
+          <p class="metric">FALCON H1, M1, M2 &middot; bootstrap CIs, negative results kept</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>pytorch</li><li>scipy</li><li>neural decoding</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+
+      <h2 class="work-group" data-reveal>Mobile and wearables</h2>
+      <div class="work-grid">
+        <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/Android_ANU" target="_blank" rel="noopener" data-reveal>
+          <h3>Anu for Android</h3>
+          <p>Anu rebuilt natively for Android: Gemma 4 on the phone through LiteRT-LM, a router that picks the lightest model for each request, tools that run only after approval, and on-device memory you can inspect and correct.</p>
+          <p class="metric">83% routed to the right tier on a held-out eval &middot; 828 tests</p>
+          <ul class="tags" aria-label="Built with"><li>kotlin</li><li>jetpack compose</li><li>litert-lm</li><li>sqlcipher</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <div class="card" data-hue="product" data-reveal style="--d:.07s">
+          <h3>Daykit</h3>
+          <p>Ten productivity tools in one Android app, with no accounts and no network permission. An &ldquo;Add anything&rdquo; box turns plain text into a task or a monthly bill on the device, and an optional build runs Gemma locally.</p>
+          <p class="metric">719 JVM unit tests</p>
+          <ul class="tags" aria-label="Built with"><li>kotlin</li><li>jetpack compose</li><li>gemma</li></ul>
+          <span class="card-private">Private repo &middot; code on request</span>
+        </div>
+        <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/auren" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>Auren</h3>
+          <p>One voice agent and one live session across Apple Watch, Ray-Ban Meta glasses, iPhone and Mac. Say &ldquo;Hey Muse&rdquo; and one sentence gets done across your apps, with receipts and undo.</p>
+          <p class="metric">437 tests &middot; runnable Docker sandbox</p>
+          <ul class="tags" aria-label="Built with"><li>typescript</li><li>mcp</li><li>apple watch</li><li>meta glasses</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+
       <h2 class="work-group" data-reveal>Hackathons and smaller builds</h2>
       <div class="work-grid">
         <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/Omni-Axon" target="_blank" rel="noopener" data-reveal>

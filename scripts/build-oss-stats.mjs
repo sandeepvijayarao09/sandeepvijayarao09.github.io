@@ -1,0 +1,81 @@
+// Builds open-source/stats.json for the open-source page.
+//
+// Runs hourly in GitHub Actions with the workflow's token, so the counts never
+// depend on a visitor's unauthenticated API quota (10 searches a minute, which
+// one page load used to exceed). Run locally with GITHUB_TOKEN set to test.
+
+import { writeFile } from "node:fs/promises";
+
+/* both of my GitHub accounts; totals are summed across them */
+const USERS = ["sandeepvijayarao09", "mlzerotoheroyoutube"];
+const API = "https://api.github.com";
+const OUT = new URL("../open-source/stats.json", import.meta.url);
+const token = process.env.GITHUB_TOKEN;
+
+async function get(path) {
+  const headers = { Accept: "application/vnd.github+json", "User-Agent": "oss-stats" };
+  if (token) headers.Authorization = `Bearer ${token}`;
+  const res = await fetch(API + path, { headers });
+  if (!res.ok) throw new Error(`${res.status} ${path}: ${await res.text()}`);
+  return res.json();
+}
+
+/* PRs from either account on repos neither account owns, every page of them */
+const authors = USERS.map((u) => `author:${u}`).join(" ");
+const owners = USERS.map((u) => `-user:${u}`).join(" ");
+const q = encodeURIComponent(`is:pr ${authors} ${owners}`);
+const raw = [];
+for (let page = 1; ; page++) {
+  const res = await get(`/search/issues?q=${q}&sort=created&order=desc&per_page=100&page=${page}`);
+  raw.push(...res.items);
+  if (res.items.length < 100 || raw.length >= res.total_count) break;
+}
+
+const items = raw.map((i) => ({
+  repo: i.repository_url.split("/repos/")[1],
+  number: i.number,
+  title: i.title,
+  url: i.html_url,
+  created: i.created_at,
+  author: i.user.login,
+  state: i.pull_request && i.pull_request.merged_at ? "merged" : i.state === "open" ? "open" : "closed",
+}));
+
+const repoNames = [...new Set(items.map((i) => i.repo))];
+const stars = {};
+for (const r of repoNames) {
+  stars[r] = await get(`/repos/${r}`).then((d) => d.stargazers_count).catch(() => 0);
+}
+
+/* Commits that landed in those upstream repos, so personal projects never
+   count. Commit search ignores a second author and caps q at 256 characters,
+   so query per account and in batches of repos. */
+const batches = [];
+for (const r of repoNames) {
+  const last = batches[batches.length - 1];
+  if (last && (last.join(" ") + ` repo:${r}`).length < 200) last.push(`repo:${r}`);
+  else batches.push([`repo:${r}`]);
+}
+let commits = 0;
+for (const u of USERS) {
+  for (const b of batches) {
+    const res = await get(`/search/commits?q=${encodeURIComponent(`author:${u} ${b.join(" ")}`)}&per_page=1`);
+    commits += res.total_count;
+  }
+}
+
+const data = {
+  at: Date.now(),
+  items,
+  stars,
+  totals: {
+    merged: items.filter((i) => i.state === "merged").length,
+    open: items.filter((i) => i.state === "open").length,
+    repos: repoNames.length,
+    stars: Object.values(stars).reduce((s, n) => s + n, 0),
+    commits,
+  },
+};
+
+await writeFile(OUT, JSON.stringify(data, null, 1) + "\n");
+console.log(JSON.stringify(data.totals));

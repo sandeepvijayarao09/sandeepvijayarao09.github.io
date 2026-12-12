@@ -1,16 +1,13 @@
 (() => {
   "use strict";
 
-  /* Live open-source stats from the public GitHub API, no token.
-     Search allows 10 unauthenticated calls a minute per visitor, so
-     results are cached for 15 minutes and the last good copy is shown
-     if GitHub rate-limits us. */
+  /* Open-source stats, built hourly by .github/workflows/oss-stats.yml into
+     /open-source/stats.json. Fetching GitHub from the browser ran into the
+     unauthenticated rate limit (10 searches a minute) on every load. */
 
-  /* both of my GitHub accounts; totals are summed across them */
+  /* both of my GitHub accounts, for the fallback link */
   const USERS = ["sandeepvijayarao09", "mlzerotoheroyoutube"];
-  const API = "https://api.github.com";
-  const CACHE_KEY = "oss-stats-v4";
-  const CACHE_MS = 15 * 60 * 1000;
+  const STATS_URL = "/open-source/stats.json";
   const GITHUB_LIST = "https://github.com/pulls?q=" + encodeURIComponent(
     "is:pr " + USERS.map((u) => `author:${u}`).join(" ") + " " + USERS.map((u) => `-user:${u}`).join(" "));
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -28,73 +25,10 @@
   let filter = "all";
   let current = null;
 
-  async function get(path) {
-    const res = await fetch(API + path, { headers: { Accept: "application/vnd.github+json" } });
-    if (!res.ok) throw new Error(res.status + " " + path);
-    return res.json();
-  }
-
   async function load() {
-    /* PRs from either account on repos neither account owns */
-    const authors = USERS.map((u) => `author:${u}`).join(" ");
-    const owners = USERS.map((u) => `-user:${u}`).join(" ");
-    const prs = await get(`/search/issues?q=${encodeURIComponent(`is:pr ${authors} ${owners}`)}&sort=created&order=desc&per_page=100`);
-    const items = prs.items.map((i) => ({
-      repo: i.repository_url.split("/repos/")[1],
-      number: i.number,
-      title: i.title,
-      url: i.html_url,
-      created: i.created_at,
-      author: i.user.login,
-      state: i.pull_request && i.pull_request.merged_at ? "merged" : i.state === "open" ? "open" : "closed",
-    }));
-
-    const repoNames = [...new Set(items.map((i) => i.repo))];
-    const repos = await Promise.all(
-      repoNames.map((r) => get(`/repos/${r}`).then((d) => [r, d.stargazers_count]).catch(() => [r, 0]))
-    );
-    const stars = Object.fromEntries(repos);
-
-    /* Commits that landed in those upstream repos, so personal projects
-       never count. Commit search ignores a second author and caps q at
-       256 characters, so query per account and in batches of repos. */
-    const batches = [];
-    for (const r of repoNames) {
-      const last = batches[batches.length - 1];
-      if (last && (last.join(" ") + ` repo:${r}`).length < 200) last.push(`repo:${r}`);
-      else batches.push([`repo:${r}`]);
-    }
-    const commitCounts = await Promise.all(USERS.flatMap((u) => batches.map((b) =>
-      get(`/search/commits?q=${encodeURIComponent(`author:${u} ${b.join(" ")}`)}&per_page=1`).then((d) => d.total_count))));
-
-    return {
-      at: Date.now(),
-      items,
-      stars,
-      totals: {
-        merged: items.filter((i) => i.state === "merged").length,
-        open: items.filter((i) => i.state === "open").length,
-        repos: repoNames.length,
-        stars: repos.reduce((s, [, n]) => s + n, 0),
-        commits: commitCounts.reduce((s, n) => s + n, 0),
-      },
-    };
-  }
-
-  function readCache() {
-    try {
-      return JSON.parse(localStorage.getItem(CACHE_KEY));
-    } catch {
-      return null;
-    }
-  }
-
-  function writeCache(data) {
-    try {
-      localStorage.setItem(CACHE_KEY, JSON.stringify(data));
-    } catch {
-      /* private mode or blocked storage: the page still works */
-    }
+    const res = await fetch(STATS_URL, { cache: "no-cache" });
+    if (!res.ok) throw new Error(res.status + " " + STATS_URL);
+    return res.json();
   }
 
   function fmt(n) {
@@ -130,7 +64,7 @@
     renderList(data);
 
     const when = new Date(data.at).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
-    if (updated) updated.textContent = `Live from the GitHub API. Last refreshed ${when}.`;
+    if (updated) updated.textContent = `From the GitHub API, checked hourly. Last changed ${when}.`;
   }
 
   function renderList(data) {
@@ -191,21 +125,14 @@
   }
 
   async function init() {
-    const cached = readCache();
-    if (cached) render(cached);
-    if (cached && Date.now() - cached.at < CACHE_MS) return;
     try {
-      const fresh = await load();
-      writeCache(fresh);
-      render(fresh);
+      render(await load());
     } catch (err) {
-      if (!cached) {
-        list.replaceChildren();
-        const li = document.createElement("li");
-        li.className = "oss-empty";
-        li.innerHTML = 'GitHub is rate-limiting this page right now. <a href="' + GITHUB_LIST + '" target="_blank" rel="noopener">See the list on GitHub</a>.';
-        list.append(li);
-      }
+      list.replaceChildren();
+      const li = document.createElement("li");
+      li.className = "oss-empty";
+      li.innerHTML = 'Couldn\'t load the list right now. <a href="' + GITHUB_LIST + '" target="_blank" rel="noopener">See it on GitHub</a>.';
+      list.append(li);
     }
   }
 

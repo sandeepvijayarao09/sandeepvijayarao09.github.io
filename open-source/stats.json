@@ -1,0 +1,814 @@
+{
+ "at": 1797064163097,
+ "items": [
+  {
+   "repo": "googleapis/mcp-toolbox",
+   "number": 4772,
+   "title": "test(cmd): wait for the file watcher before removing the directory it watches",
+   "url": "https://github.com/googleapis/mcp-toolbox/pull/4772",
+   "created": "2026-12-10T08:32:34Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "a2aproject/A2A",
+   "number": 2597,
+   "title": "docs(spec): use the v0.3 JSON member names in the legacy examples",
+   "url": "https://github.com/a2aproject/A2A/pull/2597",
+   "created": "2026-12-10T08:31:28Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "google/agentmesh",
+   "number": 1059,
+   "title": "fix(llmgateway): report a Gemini CONTINUATION stop as a truncated turn",
+   "url": "https://github.com/google/agentmesh/pull/1059",
+   "created": "2026-12-09T18:39:07Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "google/agentmesh",
+   "number": 1058,
+   "title": "fix(llmgateway): let a Gemini tool call rename only an ordinary stop",
+   "url": "https://github.com/google/agentmesh/pull/1058",
+   "created": "2026-12-09T18:20:49Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "google/agentmesh",
+   "number": 1055,
+   "title": "fix(llmgateway): keep content-filter stops across the Gemini boundary",
+   "url": "https://github.com/google/agentmesh/pull/1055",
+   "created": "2026-12-09T09:44:40Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 406,
+   "title": "Pass inherited environment values to the child byte for byte",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/406",
+   "created": "2026-12-09T04:35:43Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 405,
+   "title": "Copy raw byte arguments and environment entries with a terminator",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/405",
+   "created": "2026-12-09T01:25:01Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 981,
+   "title": "Embed matched rows with no vector on a later import",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/981",
+   "created": "2026-12-09T01:03:06Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 404,
+   "title": "Don't reserve the whole output limit before reading",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/404",
+   "created": "2026-12-08T18:29:26Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "googleapis/mcp-toolbox",
+   "number": 4745,
+   "title": "fix(tool/looker-run-look,tool/looker-run-dashboard): keep saved query options",
+   "url": "https://github.com/googleapis/mcp-toolbox/pull/4745",
+   "created": "2026-12-08T16:45:35Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/container",
+   "number": 2613,
+   "title": "Keep percent sequences in build context file names",
+   "url": "https://github.com/apple/container/pull/2613",
+   "created": "2026-12-08T04:04:38Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "googleapis/mcp-toolbox",
+   "number": 4718,
+   "title": "fix(parameters): reject unsupported array item types instead of returning nil",
+   "url": "https://github.com/googleapis/mcp-toolbox/pull/4718",
+   "created": "2026-12-06T10:52:14Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "googleapis/mcp-toolbox",
+   "number": 4717,
+   "title": "fix(source/elasticsearch): return an error for Elasticsearch error responses",
+   "url": "https://github.com/googleapis/mcp-toolbox/pull/4717",
+   "created": "2026-12-06T10:52:04Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "google/agentmesh",
+   "number": 1021,
+   "title": "fix(llmgateway): keep content-filter stops across the Anthropic boundary",
+   "url": "https://github.com/google/agentmesh/pull/1021",
+   "created": "2026-12-06T10:51:31Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 893,
+   "title": "[DequeModule] Add differential fuzz tests for UniqueDeque and RigidDeque",
+   "url": "https://github.com/apple/swift-collections/pull/893",
+   "created": "2026-12-06T10:43:42Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "a2aproject/a2a-js",
+   "number": 859,
+   "title": "fix(client): resolve the agent card path against the whole base URL",
+   "url": "https://github.com/a2aproject/a2a-js/pull/859",
+   "created": "2026-12-06T10:33:20Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "a2aproject/a2a-python",
+   "number": 1598,
+   "title": "fix(compat): keep the safest OAuth2 flow when narrowing a v0.3 card",
+   "url": "https://github.com/a2aproject/a2a-python/pull/1598",
+   "created": "2026-12-06T10:33:10Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "google/mcp-security",
+   "number": 368,
+   "title": "fix(scc): report a truncated compliance search as incomplete",
+   "url": "https://github.com/google/mcp-security/pull/368",
+   "created": "2026-12-06T10:33:08Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 402,
+   "title": "Close the pipe's server end when CreateFileW fails on Windows",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/402",
+   "created": "2026-12-05T00:11:41Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 401,
+   "title": "Set the child's IDs with raw system calls on Linux",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/401",
+   "created": "2026-12-05T00:07:05Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "google/adk-go",
+   "number": 2797,
+   "title": "fix(llminternal): record a tool's recovered panic on a span",
+   "url": "https://github.com/google/adk-go/pull/2797",
+   "created": "2026-12-05T00:05:13Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 400,
+   "title": "Document that maxLineLength counts the line's separator",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/400",
+   "created": "2026-12-01T20:20:48Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 399,
+   "title": "Don't drop bytes when a read splits a UTF-16 or UTF-32 code unit",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/399",
+   "created": "2026-12-01T20:20:45Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "google/adk-go",
+   "number": 2732,
+   "title": "fix(plugininternal): turn a plugin callback panic into an error",
+   "url": "https://github.com/google/adk-go/pull/2732",
+   "created": "2026-12-01T05:45:24Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/containerization",
+   "number": 1033,
+   "title": "Fail registry requests that stop receiving data instead of hanging",
+   "url": "https://github.com/apple/containerization/pull/1033",
+   "created": "2026-11-26T22:02:38Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "google/adk-go",
+   "number": 2487,
+   "title": "test: pin the panic text that a failed tool keeps from the model",
+   "url": "https://github.com/google/adk-go/pull/2487",
+   "created": "2026-11-24T07:51:20Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "google/adk-go",
+   "number": 2485,
+   "title": "fix(llminternal): run the tool callbacks for streaming tools",
+   "url": "https://github.com/google/adk-go/pull/2485",
+   "created": "2026-11-24T03:56:08Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 648,
+   "title": "Advertise Better Auth's issuer as the MCP authorization server",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/648",
+   "created": "2026-11-24T03:20:06Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 396,
+   "title": "Don't let the fork/exec child inherit descriptors when /dev/fd is missing",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/396",
+   "created": "2026-11-19T20:11:55Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 395,
+   "title": "Reset child signal dispositions with rt_sigaction on Linux",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/395",
+   "created": "2026-11-19T18:11:40Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 577,
+   "title": "Deliver an OAuth loopback callback to one listener, once",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/577",
+   "created": "2026-11-19T18:11:37Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 576,
+   "title": "Close per-call vector stores so a build doesn't exhaust Postgres connections",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/576",
+   "created": "2026-11-19T18:11:33Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 871,
+   "title": "[TrailingElements] Deinitialize the header in TrailingPadding.withTemporaryValue",
+   "url": "https://github.com/apple/swift-collections/pull/871",
+   "created": "2026-11-18T21:40:07Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 394,
+   "title": "Close the created pipes when a later pipe can't be created",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/394",
+   "created": "2026-11-18T05:56:38Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "electrikmilk/cherri",
+   "number": 244,
+   "title": "Remove the unsigned Shortcut when signing to an -o path",
+   "url": "https://github.com/electrikmilk/cherri/pull/244",
+   "created": "2026-11-17T03:45:05Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 859,
+   "title": "[BigString] Document that < compares characters lexicographically",
+   "url": "https://github.com/apple/swift-collections/pull/859",
+   "created": "2026-11-17T03:05:02Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 858,
+   "title": "[Rope] Don't take the same-leaf fast path in distance(from:to:in:) for shared leaves",
+   "url": "https://github.com/apple/swift-collections/pull/858",
+   "created": "2026-11-17T03:04:59Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "huggingface/swift-jinja",
+   "number": 112,
+   "title": "Support the capitalize string method",
+   "url": "https://github.com/huggingface/swift-jinja/pull/112",
+   "created": "2026-11-16T22:51:08Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 540,
+   "title": "Ignore Enter while an IME is composing in chat and tag inputs",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/540",
+   "created": "2026-11-16T21:07:20Z",
+   "author": "sandeepvijayarao09",
+   "state": "closed"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 539,
+   "title": "Style chart category and unit labels so they show in dark mode",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/539",
+   "created": "2026-11-16T19:47:11Z",
+   "author": "sandeepvijayarao09",
+   "state": "closed"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 538,
+   "title": "Fail chat requests fast when the worker dies during startup",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/538",
+   "created": "2026-11-16T19:47:09Z",
+   "author": "sandeepvijayarao09",
+   "state": "closed"
+  },
+  {
+   "repo": "apple/coremltools",
+   "number": 2919,
+   "title": "Select the item when indexing a shape list in scripted torch models",
+   "url": "https://github.com/apple/coremltools/pull/2919",
+   "created": "2026-11-11T08:52:45Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 848,
+   "title": "[TrailingElements] Don't deinitialize elements when the initializer throws",
+   "url": "https://github.com/apple/swift-collections/pull/848",
+   "created": "2026-11-11T08:52:42Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 847,
+   "title": "[BitCollections] Don't trap on BitSet[members:] closed ranges ending at Int.max",
+   "url": "https://github.com/apple/swift-collections/pull/847",
+   "created": "2026-11-11T08:52:40Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 846,
+   "title": "[BitCollections] Don't keep sign extension bits in BitSet(bitPattern:)",
+   "url": "https://github.com/apple/swift-collections/pull/846",
+   "created": "2026-11-11T08:17:00Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 839,
+   "title": "[SortedCollections] Add differential fuzz tests for SortedDictionary and SortedSet",
+   "url": "https://github.com/apple/swift-collections/pull/839",
+   "created": "2026-11-06T03:20:37Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 838,
+   "title": "[BasicContainers] Don't resolve the hole before shrinking in UniqueDictionary",
+   "url": "https://github.com/apple/swift-collections/pull/838",
+   "created": "2026-11-06T03:20:34Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 837,
+   "title": "[BasicContainers] Add differential fuzz tests for the hashed containers",
+   "url": "https://github.com/apple/swift-collections/pull/837",
+   "created": "2026-11-06T03:20:31Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/coremltools",
+   "number": 2915,
+   "title": "Give each repeated PyTorch graph output its own Var",
+   "url": "https://github.com/apple/coremltools/pull/2915",
+   "created": "2026-11-06T03:20:28Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 836,
+   "title": "[BasicContainers] Fix double destroy in UniqueDictionary.updateValue(forKey:with:)",
+   "url": "https://github.com/apple/swift-collections/pull/836",
+   "created": "2026-11-06T01:56:23Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 835,
+   "title": "[BasicContainers] Fix memoizedValue returning another key's value",
+   "url": "https://github.com/apple/swift-collections/pull/835",
+   "created": "2026-11-06T01:56:21Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/swift-numerics",
+   "number": 363,
+   "title": "Enable the license header check in CI",
+   "url": "https://github.com/apple/swift-numerics/pull/363",
+   "created": "2026-11-05T23:56:01Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/swift-distributed-actors",
+   "number": 1251,
+   "title": "Allow Backoff.constant to have a random factor",
+   "url": "https://github.com/apple/swift-distributed-actors/pull/1251",
+   "created": "2026-11-05T23:55:58Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "NVIDIA/Personal-AI-Router",
+   "number": 199,
+   "title": "fix(proxy): label the local \"no node\" rejection as JSON",
+   "url": "https://github.com/NVIDIA/Personal-AI-Router/pull/199",
+   "created": "2026-11-05T23:54:20Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "NVIDIA-NeMo/Switchyard",
+   "number": 1240,
+   "title": "fix(escalation): fall through to capable when efficient overflows its context",
+   "url": "https://github.com/NVIDIA-NeMo/Switchyard/pull/1240",
+   "created": "2026-11-05T23:35:50Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "NVIDIA-AI-Blueprints/llm-router",
+   "number": 39,
+   "title": "fix(evaluate): keep free models and read trained checkpoint costs in cost map",
+   "url": "https://github.com/NVIDIA-AI-Blueprints/llm-router/pull/39",
+   "created": "2026-11-05T20:31:16Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/swift-distributed-actors",
+   "number": 1250,
+   "title": "Flush receptionist listings in insertion order instead of sorting",
+   "url": "https://github.com/apple/swift-distributed-actors/pull/1250",
+   "created": "2026-11-05T16:14:17Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 831,
+   "title": "Fix six small bugs in _CollectionsTestSupport",
+   "url": "https://github.com/apple/swift-collections/pull/831",
+   "created": "2026-11-05T15:58:03Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 50193,
+   "title": "fix(a2a): look up the agent card at the origin for sub-path endpoints",
+   "url": "https://github.com/BerriAI/litellm/pull/50193",
+   "created": "2026-11-05T08:07:18Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "open"
+  },
+  {
+   "repo": "Arize-ai/phoenix",
+   "number": 17661,
+   "title": "fix(evals): clear old scores when every row fails on re-evaluation",
+   "url": "https://github.com/Arize-ai/phoenix/pull/17661",
+   "created": "2026-11-05T07:39:38Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "apple/coremltools",
+   "number": 2914,
+   "title": "Support InstanceNorm3d in the PyTorch converter",
+   "url": "https://github.com/apple/coremltools/pull/2914",
+   "created": "2026-11-05T05:29:41Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "microsoft/onnxruntime",
+   "number": 33911,
+   "title": "Fix GeluFusion skipping the fusion when the GELU input is produced by Mul",
+   "url": "https://github.com/microsoft/onnxruntime/pull/33911",
+   "created": "2026-11-05T05:05:26Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "tensorflow/tflite-micro",
+   "number": 3973,
+   "title": "Use output zero point for SPACE_TO_BATCH_ND int8 padding",
+   "url": "https://github.com/tensorflow/tflite-micro/pull/3973",
+   "created": "2026-11-05T05:03:33Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 391,
+   "title": "Close the input writer when writing input fails",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/391",
+   "created": "2026-11-05T05:03:31Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "keras-team/keras",
+   "number": 24159,
+   "title": "Avoid UnitNormalization graph break in torch.compile",
+   "url": "https://github.com/keras-team/keras/pull/24159",
+   "created": "2026-11-05T05:03:29Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 419,
+   "title": "Withhold PII-tagged columns' sample values from text-to-SQL prompts",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/419",
+   "created": "2026-11-05T04:27:26Z",
+   "author": "sandeepvijayarao09",
+   "state": "closed"
+  },
+  {
+   "repo": "aurelio-labs/semantic-router",
+   "number": 827,
+   "title": "fix: let AutoEncoder build default-named encoders without a name",
+   "url": "https://github.com/aurelio-labs/semantic-router/pull/827",
+   "created": "2026-11-05T03:31:59Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "google-ai-edge/litert-torch",
+   "number": 1437,
+   "title": "[litert_lm_npu_compiler] Warn when no model in the package was compiled",
+   "url": "https://github.com/google-ai-edge/litert-torch/pull/1437",
+   "created": "2026-11-05T03:30:21Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "apple/swift-collections",
+   "number": 829,
+   "title": "[SortedCollections] Collapse an empty root after removing a root key through _modify",
+   "url": "https://github.com/apple/swift-collections/pull/829",
+   "created": "2026-11-05T03:29:13Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "argmaxinc/argmax-oss-swift",
+   "number": 561,
+   "title": "Add M5 and A19 devices to fallback model support config",
+   "url": "https://github.com/argmaxinc/argmax-oss-swift/pull/561",
+   "created": "2026-11-04T23:28:17Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "microsoft/onnxruntime-genai",
+   "number": 2869,
+   "title": "[Model Builder] Fix Gemma 3 local RoPE caches inheriting the global linear scaling",
+   "url": "https://github.com/microsoft/onnxruntime-genai/pull/2869",
+   "created": "2026-11-04T23:27:12Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "ml-explore/mlx-swift-lm",
+   "number": 764,
+   "title": "Fix GLM-OCR small images; match smart_resize rounding in QwenVL.targetSize",
+   "url": "https://github.com/ml-explore/mlx-swift-lm/pull/764",
+   "created": "2026-11-04T08:20:34Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "microsoft/onnxruntime",
+   "number": 33860,
+   "title": "[CoreML] Remove the ML Package from the model cache after compiling",
+   "url": "https://github.com/microsoft/onnxruntime/pull/33860",
+   "created": "2026-11-04T08:19:28Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 50027,
+   "title": "fix(anthropic): map provider errors raised while iterating a /v1/messages stream",
+   "url": "https://github.com/BerriAI/litellm/pull/50027",
+   "created": "2026-11-04T08:18:12Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "RunanywhereAI/runanywhere-sdks",
+   "number": 1265,
+   "title": "docs: relabel stale reserved_slot_2..9 comments in plugin entries",
+   "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1265",
+   "created": "2026-11-04T05:55:03Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "RunanywhereAI/runanywhere-sdks",
+   "number": 1264,
+   "title": "fix(commons): decode the directory-probe path as UTF-8 on Windows",
+   "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1264",
+   "created": "2026-11-04T05:54:12Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "RunanywhereAI/runanywhere-sdks",
+   "number": 1261,
+   "title": "feat(commons): expose rac_classify_null_directory_listing as public API",
+   "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1261",
+   "created": "2026-11-04T03:11:34Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "google-ai-edge/LiteRT",
+   "number": 11538,
+   "title": "Fix int16 comparison kernels (EQUAL/NOT_EQUAL/LESS/LESS_EQUAL/GREATER/GREATER_EQUAL)",
+   "url": "https://github.com/google-ai-edge/LiteRT/pull/11538",
+   "created": "2026-11-04T02:26:47Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "RunanywhereAI/runanywhere-sdks",
+   "number": 1260,
+   "title": "docs: v14 slot counts in rac_engine_unavailable.h; tidy RN fileListDirectory comment",
+   "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1260",
+   "created": "2026-11-04T02:15:36Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "ml-explore/mlx-swift",
+   "number": 522,
+   "title": "Fix asMTLBuffer crash on zero-size arrays",
+   "url": "https://github.com/ml-explore/mlx-swift/pull/522",
+   "created": "2026-11-03T19:57:50Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "RunanywhereAI/runanywhere-sdks",
+   "number": 1256,
+   "title": "fix(react-native): don't report an unreadable Android model folder as missing",
+   "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1256",
+   "created": "2026-11-03T19:18:37Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "huggingface/diffusers",
+   "number": 15174,
+   "title": "[docs] Fix 22 dead external links in docs/source/en",
+   "url": "https://github.com/huggingface/diffusers/pull/15174",
+   "created": "2026-11-03T19:09:44Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "RunanywhereAI/runanywhere-sdks",
+   "number": 1238,
+   "title": "docs: point remaining plugin ABI references at v14",
+   "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1238",
+   "created": "2026-11-03T07:33:01Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "RunanywhereAI/runanywhere-sdks",
+   "number": 1226,
+   "title": "docs(core): record segmentation confidence capability bit 40 in ABI history",
+   "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1226",
+   "created": "2026-11-02T19:39:19Z",
+   "author": "mlzerotoheroyoutube",
+   "state": "merged"
+  },
+  {
+   "repo": "Atharv-Girish-Chaudhary/CodeCorrect",
+   "number": 2,
+   "title": "Sandeep/naive memoized",
+   "url": "https://github.com/Atharv-Girish-Chaudhary/CodeCorrect/pull/2",
+   "created": "2026-03-27T21:49:11Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  }
+ ],
+ "stars": {
+  "googleapis/mcp-toolbox": 17205,
+  "a2aproject/A2A": 26935,
+  "google/agentmesh": 1924,
+  "swiftlang/swift-subprocess": 746,
+  "NVIDIA/auto-ontology": 19967,
+  "apple/container": 52315,
+  "apple/swift-collections": 4568,
+  "a2aproject/a2a-js": 664,
+  "a2aproject/a2a-python": 2280,
+  "google/mcp-security": 555,
+  "google/adk-go": 9079,
+  "apple/containerization": 9055,
+  "electrikmilk/cherri": 1733,
+  "huggingface/swift-jinja": 140,
+  "apple/coremltools": 5472,
+  "apple/swift-numerics": 1880,
+  "apple/swift-distributed-actors": 683,
+  "NVIDIA/Personal-AI-Router": 1837,
+  "NVIDIA-NeMo/Switchyard": 3876,
+  "NVIDIA-AI-Blueprints/llm-router": 363,
+  "BerriAI/litellm": 64983,
+  "Arize-ai/phoenix": 12631,
+  "microsoft/onnxruntime": 126,
+  "tensorflow/tflite-micro": 3187,
+  "keras-team/keras": 64477,
+  "aurelio-labs/semantic-router": 4076,
+  "google-ai-edge/litert-torch": 1121,
+  "argmaxinc/argmax-oss-swift": 6491,
+  "microsoft/onnxruntime-genai": 5,
+  "ml-explore/mlx-swift-lm": 899,
+  "RunanywhereAI/runanywhere-sdks": 10355,
+  "google-ai-edge/LiteRT": 3673,
+  "ml-explore/mlx-swift": 2110,
+  "huggingface/diffusers": 35090,
+  "Atharv-Girish-Chaudhary/CodeCorrect": 1
+ },
+ "totals": {
+  "merged": 50,
+  "open": 31,
+  "repos": 35,
+  "stars": 370502,
+  "commits": 61
+ }
+}

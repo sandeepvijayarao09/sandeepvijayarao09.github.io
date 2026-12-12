@@ -1,5 +1,5 @@
 {
- "at": 1797064163097,
+ "at": 1797064369926,
  "items": [
   {
    "repo": "googleapis/mcp-toolbox",
@@ -792,7 +792,7 @@
   "Arize-ai/phoenix": 12631,
   "microsoft/onnxruntime": 126,
   "tensorflow/tflite-micro": 3187,
-  "keras-team/keras": 64477,
+  "keras-team/keras": 64478,
   "aurelio-labs/semantic-router": 4076,
   "google-ai-edge/litert-torch": 1121,
   "argmaxinc/argmax-oss-swift": 6491,
@@ -801,14 +801,14 @@
   "RunanywhereAI/runanywhere-sdks": 10355,
   "google-ai-edge/LiteRT": 3673,
   "ml-explore/mlx-swift": 2110,
-  "huggingface/diffusers": 35090,
+  "huggingface/diffusers": 35091,
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "totals": {
   "merged": 50,
   "open": 31,
   "repos": 35,
-  "stars": 370502,
+  "stars": 370504,
   "commits": 61
  }
 }

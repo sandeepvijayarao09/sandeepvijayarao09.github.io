@@ -4,7 +4,7 @@ name: Refresh open-source stats
 # when something changed; the push redeploys the site.
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:

@@ -46,8 +46,11 @@ const repoNames = [...new Set(items.map((i) => i.repo))];
    commits when a visible number changes, not on every new star. */
 const shown = (n) => (n < 1000 ? n : n < 10000 ? Math.round(n / 100) * 100 : Math.round(n / 1000) * 1000);
 const stars = {};
+let starTotal = 0;
 for (const r of repoNames) {
-  stars[r] = shown(await get(`/repos/${r}`).then((d) => d.stargazers_count).catch(() => 0));
+  const n = await get(`/repos/${r}`).then((d) => d.stargazers_count).catch(() => 0);
+  stars[r] = shown(n);
+  starTotal += n;
 }
 
 /* Commits that landed in those upstream repos, so personal projects never
@@ -75,7 +78,7 @@ const data = {
     merged: items.filter((i) => i.state === "merged").length,
     open: items.filter((i) => i.state === "open").length,
     repos: repoNames.length,
-    stars: Object.values(stars).reduce((s, n) => s + n, 0),
+    stars: shown(starTotal),
     commits,
   },
 };

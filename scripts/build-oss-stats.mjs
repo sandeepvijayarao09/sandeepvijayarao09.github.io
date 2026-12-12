@@ -42,9 +42,12 @@ const items = raw.map((i) => ({
 }));
 
 const repoNames = [...new Set(items.map((i) => i.repo))];
+/* Stars are rounded to what the page shows ("17k"), so the hourly job only
+   commits when a visible number changes, not on every new star. */
+const shown = (n) => (n < 1000 ? n : n < 10000 ? Math.round(n / 100) * 100 : Math.round(n / 1000) * 1000);
 const stars = {};
 for (const r of repoNames) {
-  stars[r] = await get(`/repos/${r}`).then((d) => d.stargazers_count).catch(() => 0);
+  stars[r] = shown(await get(`/repos/${r}`).then((d) => d.stargazers_count).catch(() => 0));
 }
 
 /* Commits that landed in those upstream repos, so personal projects never

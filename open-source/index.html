@@ -52,7 +52,7 @@
     <header class="page-header container">
       <p class="status" data-reveal><span class="status-dot" aria-hidden="true"></span>Open to work</p>
       <h1>My open-source journey</h1>
-      <p class="lede">I started by fixing the tools that broke under my own projects. Now I read other people&rsquo;s codebases on purpose: on-device runtimes, model converters, LLM gateways and the Swift standard libraries, from Google, Microsoft, Apple, NVIDIA and Hugging Face. Every pull request below comes from GitHub, refreshed hourly, across both of my accounts, <a href="https://github.com/sandeepvijayarao09" target="_blank" rel="noopener">sandeepvijayarao09</a> and <a href="https://github.com/mlzerotoheroyoutube" target="_blank" rel="noopener">mlzerotoheroyoutube</a>.</p>
+      <p class="lede">I started by fixing the tools that broke under my own projects. Now I read other people&rsquo;s codebases on purpose: on-device runtimes, model tooling, LLM infrastructure and Swift libraries. Fixes have merged at Apple, Google, NVIDIA and Hugging Face, and more are open at Microsoft, NVIDIA and BerriAI. Every pull request below comes from GitHub, refreshed hourly, across both of my accounts, <a href="https://github.com/sandeepvijayarao09" target="_blank" rel="noopener">sandeepvijayarao09</a> and <a href="https://github.com/mlzerotoheroyoutube" target="_blank" rel="noopener">mlzerotoheroyoutube</a>.</p>
     </header>
 
     <section class="oss-strip" aria-label="Contribution totals">
@@ -63,27 +63,23 @@
         </div>
         <div class="stat" data-hue="product">
           <span class="stat-num" data-oss="open">&mdash;</span>
-          <span class="stat-label">PRs in review upstream</span>
+          <span class="stat-label">PRs open upstream</span>
         </div>
         <div class="stat" data-hue="vision">
           <span class="stat-num" data-oss="repos">&mdash;</span>
-          <span class="stat-label">upstream repos contributed to</span>
+          <span class="stat-label">upstream repos with a merged PR</span>
         </div>
         <div class="stat" data-hue="llm">
           <span class="stat-num" data-oss="stars">&mdash;</span>
           <span class="stat-label">combined stars of those repos</span>
         </div>
-        <div class="stat" data-hue="tools">
-          <span class="stat-num" data-oss="commits">&mdash;</span>
-          <span class="stat-label">commits merged into those repos</span>
-        </div>
       </div>
-      <p class="container oss-note">Totals cover both of my GitHub accounts, sandeepvijayarao09 and mlzerotoheroyoutube, counted from the GitHub API every hour.</p>
+      <p class="container oss-note">Totals cover both of my GitHub accounts, sandeepvijayarao09 and mlzerotoheroyoutube, counted from the GitHub API every hour. Repo and star totals include only repos where a maintainer merged my work.</p>
     </section>
 
     <section class="oss-areas container" aria-labelledby="oss-areas-title">
       <div class="section-head" data-reveal>
-        <h2 id="oss-areas-title">Where the work lands</h2>
+        <h2 id="oss-areas-title">Where I contribute</h2>
       </div>
       <div class="area-grid">
         <div class="area" data-reveal>
@@ -99,7 +95,7 @@
         <div class="area" data-reveal style="--d:.12s">
           <h3>LLM and agent infrastructure</h3>
           <p class="area-repos">LiteLLM &middot; NVIDIA auto-ontology &middot; Semantic Router</p>
-          <p>Error mapping for Anthropic streams in LiteLLM, keeping PII sample values out of text-to-SQL prompts, and encoder defaults in Semantic Router.</p>
+          <p>Error mapping for Anthropic streams in LiteLLM, vector-store and OAuth fixes in auto-ontology, and encoder defaults in Semantic Router.</p>
         </div>
         <div class="area" data-reveal style="--d:.18s">
           <h3>Swift and SDKs</h3>
@@ -128,7 +124,7 @@
         </li>
         <li data-reveal>
           <span class="journey-date">Now</span>
-          <div><strong>Going wider</strong><p>Fixes in review at Google, Microsoft, Apple, NVIDIA, ml-explore and BerriAI. Each one starts with a reproducible failing test.</p></div>
+          <div><strong>Going wider</strong><p>Fixes open at Google, Microsoft, Apple, NVIDIA and BerriAI. Each one starts with a reproducible failing test.</p></div>
         </li>
       </ol>
     </section>
@@ -142,7 +138,7 @@
       <div class="oss-filters" id="oss-filters" role="group" aria-label="Filter pull requests">
         <button type="button" data-filter="all" aria-pressed="true">All <span class="oss-count"></span></button>
         <button type="button" data-filter="merged" aria-pressed="false">Merged <span class="oss-count"></span></button>
-        <button type="button" data-filter="open" aria-pressed="false">In review <span class="oss-count"></span></button>
+        <button type="button" data-filter="open" aria-pressed="false">Open <span class="oss-count"></span></button>
       </div>
 
       <ol class="oss-list" id="oss-list" data-page="10" aria-live="polite">

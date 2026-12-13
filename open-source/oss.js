@@ -53,7 +53,7 @@
     setTimeout(() => { el.textContent = text; }, 1000);
   }
 
-  const LABEL = { merged: "Merged", open: "In review", closed: "Closed" };
+  const LABEL = { merged: "Merged", open: "Open", closed: "Closed" };
 
   function render(data) {
     current = data;

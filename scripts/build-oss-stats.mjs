@@ -42,6 +42,9 @@ const items = raw.map((i) => ({
 }));
 
 const repoNames = [...new Set(items.map((i) => i.repo))];
+/* Repos where a maintainer merged at least one PR. The headline repo and star
+   totals count only these, so an open or closed PR never inflates them. */
+const mergedRepos = new Set(items.filter((i) => i.state === "merged").map((i) => i.repo));
 /* Stars are rounded to what the page shows ("17k"), so the hourly job only
    commits when a visible number changes, not on every new star. */
 const shown = (n) => (n < 1000 ? n : n < 10000 ? Math.round(n / 100) * 100 : Math.round(n / 1000) * 1000);
@@ -50,24 +53,7 @@ let starTotal = 0;
 for (const r of repoNames) {
   const n = await get(`/repos/${r}`).then((d) => d.stargazers_count).catch(() => 0);
   stars[r] = shown(n);
-  starTotal += n;
-}
-
-/* Commits that landed in those upstream repos, so personal projects never
-   count. Commit search ignores a second author and caps q at 256 characters,
-   so query per account and in batches of repos. */
-const batches = [];
-for (const r of repoNames) {
-  const last = batches[batches.length - 1];
-  if (last && (last.join(" ") + ` repo:${r}`).length < 200) last.push(`repo:${r}`);
-  else batches.push([`repo:${r}`]);
-}
-let commits = 0;
-for (const u of USERS) {
-  for (const b of batches) {
-    const res = await get(`/search/commits?q=${encodeURIComponent(`author:${u} ${b.join(" ")}`)}&per_page=1`);
-    commits += res.total_count;
-  }
+  if (mergedRepos.has(r)) starTotal += n;
 }
 
 const data = {
@@ -77,9 +63,8 @@ const data = {
   totals: {
     merged: items.filter((i) => i.state === "merged").length,
     open: items.filter((i) => i.state === "open").length,
-    repos: repoNames.length,
+    repos: mergedRepos.size,
     stars: shown(starTotal),
-    commits,
   },
 };
 

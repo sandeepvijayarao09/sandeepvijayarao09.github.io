@@ -1,6 +1,15 @@
 {
- "at": 1797127102644,
+ "at": 1797127384886,
  "items": [
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 1031,
+   "title": "Keep a refused turn's vector when a conversation is re-ingested",
+   "url": "https://github.com/NVIDIA/auto-ontology/pull/1031",
+   "created": "2026-12-13T02:00:56Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
   {
    "repo": "googleapis/mcp-toolbox",
    "number": 4772,
@@ -768,11 +777,11 @@
   }
  ],
  "stars": {
+  "NVIDIA/auto-ontology": 20000,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
   "google/agentmesh": 1900,
   "swiftlang/swift-subprocess": 746,
-  "NVIDIA/auto-ontology": 20000,
   "apple/container": 52000,
   "apple/swift-collections": 4600,
   "a2aproject/a2a-js": 664,
@@ -806,8 +815,9 @@
  },
  "totals": {
   "merged": 50,
-  "open": 31,
+  "open": 32,
   "repos": 19,
-  "stars": 177000
+  "stars": 177000,
+  "commits": 61
  }
 }

@@ -56,6 +56,24 @@ for (const r of repoNames) {
   if (mergedRepos.has(r)) starTotal += n;
 }
 
+/* Commits that landed in those upstream repos, so personal projects never
+   count. Commit search only indexes default branches, so every commit it
+   finds reached main through a merged PR. It ignores a second author and caps
+   q at 256 characters, so query per account and in batches of repos. */
+const batches = [];
+for (const r of repoNames) {
+  const last = batches[batches.length - 1];
+  if (last && (last.join(" ") + ` repo:${r}`).length < 200) last.push(`repo:${r}`);
+  else batches.push([`repo:${r}`]);
+}
+let commits = 0;
+for (const u of USERS) {
+  for (const b of batches) {
+    const res = await get(`/search/commits?q=${encodeURIComponent(`author:${u} ${b.join(" ")}`)}&per_page=1`);
+    commits += res.total_count;
+  }
+}
+
 const data = {
   at: Date.now(),
   items,
@@ -65,6 +83,7 @@ const data = {
     open: items.filter((i) => i.state === "open").length,
     repos: mergedRepos.size,
     stars: shown(starTotal),
+    commits,
   },
 };
 

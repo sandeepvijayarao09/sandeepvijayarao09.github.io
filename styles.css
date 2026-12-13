@@ -932,7 +932,7 @@ section.next { padding-block: 5rem var(--section); }
 
 .oss-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 2.5rem 2rem;
   padding-block: 4.5rem;
 }
@@ -1240,7 +1240,7 @@ section.next { padding-block: 5rem var(--section); }
 
   .about-grid { grid-template-columns: 1fr; gap: 3rem; }
 
-  .oss-grid { grid-template-columns: repeat(2, 1fr); }
+  .oss-grid { grid-template-columns: repeat(3, 1fr); }
 
   .area-grid { grid-template-columns: 1fr; }
 }

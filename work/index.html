@@ -100,14 +100,28 @@
         </div>
       </a>
 
-      <a class="card card-featured" data-hue="tools" href="/work/agent-certifier/" data-reveal>
+      <a class="card card-featured" data-hue="agent" href="/work/devicecontrolslm/" data-reveal>
         <div class="card-featured-copy">
-          <h3>Agent Certifier</h3>
-          <p class="card-context">Grades agent code it did not write, without running it</p>
-          <p>A FastAPI and Next.js service that statically analyzes an AI agent codebase across 60 tests in 6 weighted categories, from security to ethics, and returns a certification level with a report of what failed and why.</p>
-          <ul class="tags" aria-label="Built with"><li>fastapi</li><li>next.js 14</li><li>sqlalchemy</li><li>docker</li></ul>
+          <h3>DeviceControlSlm</h3>
+          <p class="card-context">A language model built and trained from scratch</p>
+          <p>A ~4.1M-parameter transformer that turns requests like &ldquo;turn off Wi-Fi&rdquo; into device actions on iPhone, iPad and Mac, behind a confirmation gate the model cannot skip. Benchmarked against a LoRA-fine-tuned Qwen2.5 120x its size.</p>
+          <ul class="tags" aria-label="Built with">
+            <li>pytorch</li><li>transformers</li><li>lora</li><li>app intents</li>
+          </ul>
           <span class="card-link-hint">Case study<span class="ext" aria-hidden="true">&#8594;</span></span>
         </div>
+        <div class="card-featured-stats">
+          <div class="stat">
+            <span class="stat-num">67.2%</span>
+            <span class="stat-label">tasks solved on familiar phrasing, vs 51.6% for fine-tuned Qwen2.5-0.5B</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">0%</span>
+            <span class="stat-label">unsafe actions executed</span>
+          </div>
+        </div>
+      </a>
+      <a class="card card-featured card-featured-alt" data-hue="tools" href="/work/agent-certifier/" data-reveal>
         <div class="card-featured-stats">
           <div class="stat">
             <span class="stat-num">60</span>
@@ -118,7 +132,81 @@
             <span class="stat-label">languages supported</span>
           </div>
         </div>
+        <div class="card-featured-copy">
+          <h3>Agent Certifier</h3>
+          <p class="card-context">Grades agent code it did not write, without running it</p>
+          <p>A FastAPI and Next.js service that statically analyzes an AI agent codebase across 60 tests in 6 weighted categories, from security to ethics, and returns a certification level with a report of what failed and why.</p>
+          <ul class="tags" aria-label="Built with"><li>fastapi</li><li>next.js 14</li><li>sqlalchemy</li><li>docker</li></ul>
+          <span class="card-link-hint">Case study<span class="ext" aria-hidden="true">&#8594;</span></span>
+        </div>
       </a>
+
+      <h2 class="work-group" data-reveal>Evaluation and agent infrastructure</h2>
+      <div class="work-grid">
+        <a class="card span-3" data-hue="llm" href="https://github.com/sandeepvijayarao09/evals-portfolio" target="_blank" rel="noopener" data-reveal>
+          <h3>Evals Portfolio</h3>
+          <p>One place for how every system I build was evaluated: ten studies across on-device models, retrieval, routing, quantization, BCI decoding and agents. Each is graded Full, Partial or Planned by whether it has a held-out eval, a baseline and uncertainty, and null and negative results stay in.</p>
+          <p class="metric">10 studies &middot; every number links to its source repo</p>
+          <ul class="tags" aria-label="Built with"><li>evaluation</li><li>bootstrap cis</li><li>mcnemar</li><li>ci checks</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="tools" href="https://github.com/sandeepvijayarao09/coding-agent-eval-harness" target="_blank" rel="noopener" data-reveal>
+          <h3>Coding-Agent Eval Harness</h3>
+          <p>Runs coding agents on 107 tasks, each candidate inside Cellblock, graded on hidden tests. Bootstrap CIs and paired comparisons, replayable model calls, a CI gate that fails on a pass-rate drop, and a Next.js dashboard to compare runs.</p>
+          <p class="metric">129K gradings/h with 4 sandboxes</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>cellblock</li><li>next.js</li><li>typescript</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/long-task-agent-eval" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Long-Task Agent Eval</h3>
+          <p>A rubric-graded eval for long, multi-step agent tasks. The LLM judge is checked against executable labels before it is trusted, and a risk-based sampler picks which steps a reviewer reads. Claude Haiku 4.5 met every requirement in 92% of 3-step runs and 17% of 12-step runs.</p>
+          <p class="metric">judge agrees with executable labels on 91.7% of runs</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>llm-as-judge</li><li>rubrics</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/browser-computer-use-env" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>Browser Computer-Use Env</h3>
+          <p>A Gymnasium RL environment over sandboxed headless Chromium: screenshots plus the accessibility tree, 7 tasks with sparse rewards checked against seeded ground truth, and a validator that proves each task solvable, deterministic and not trivially hackable.</p>
+          <p class="metric">LLM agent 62% &middot; scripted 7% &middot; random 0% (Wilson CIs)</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>gymnasium</li><li>playwright</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="tools" href="https://github.com/sandeepvijayarao09/eval-orchestrator" target="_blank" rel="noopener" data-reveal>
+          <h3>Eval Orchestrator</h3>
+          <p>A multi-tenant service that runs large eval jobs on Courier, my Java job queue: per-team quotas and fair share, resumable runs, input-hash result caching, and regression alerts with confidence intervals.</p>
+          <p class="metric">492K tasks/h &middot; 0 of 6,000 tasks lost under injected faults</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>postgresql</li><li>courier</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/finetune-run-compare" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Finetune Run Compare</h3>
+          <p>Compares the eval results of two fine-tuning runs: per-metric deltas with paired bootstrap CIs, category regressions the overall score hides, and every example labelled improved, regressed or unchanged. It runs in the browser, so files are never uploaded.</p>
+          <p class="metric">live demo, client-side only</p>
+          <ul class="tags" aria-label="Built with"><li>typescript</li><li>react</li><li>bootstrap cis</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/omniq" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>Omniq</h3>
+          <p>A research system for governed organizational agents: role-specific agents answer from an ontology over the company&rsquo;s documents and databases, never reveal what the person may not see, and tune their own harness from usage without being able to weaken those rules.</p>
+          <p class="metric">20 role agents, permission-aware retrieval</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>ontology</li><li>hybrid retrieval</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/cs6120-provenance" target="_blank" rel="noopener" data-reveal>
+          <h3>Provenance</h3>
+          <p>Knowledge-graph RAG over 1,084 of my ML notes, answered by Gemma 4 12B that I serve on one L4 GPU. Every answer cites its notes and carries a confidence label, and questions the notes don&rsquo;t cover are declined before the model runs. CS 6120 final project.</p>
+          <p class="metric">95.1% faithfulness &middot; 92.5% correct or partly correct</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>graph rag</li><li>gemma</li><li>gcp</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="product" href="https://github.com/sandeepvijayarao09/contract-clause-review-audit" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Contract Clause Review</h3>
+          <p>Flags ten high-stakes clause types in public SEC contracts with an LLM. Every finding has a citation verified against the source, a confidence label whose precision is measured, a named reviewer&rsquo;s decision and a tamper-evident audit-log entry.</p>
+          <p class="metric">10/10 off-topic questions refused</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>fastapi</li><li>react</li><li>cuad</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
 
       <h2 class="work-group" data-reveal>More projects</h2>
       <div class="work-grid">
@@ -208,7 +296,67 @@
         </a>
       </div>
 
-      <h2 class="work-group" data-reveal>Systems and ML engineering</h2>
+      <h2 class="work-group" data-reveal>ML training and research</h2>
+      <div class="work-grid">
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/multi-gpu-training-scaling" target="_blank" rel="noopener" data-reveal>
+          <h3>Multi-GPU Training Scaling</h3>
+          <p>A small GPT trained with PyTorch DDP and FSDP2 under torchrun: a scaling table, sharded checkpoints that commit atomically and resume on their own, and recovery from a killed and a hung worker with an identical loss curve. Measured at laptop scale.</p>
+          <p class="metric">+9.3% tokens/s from a profiler-led fix</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>ddp</li><li>fsdp2</li><li>torchrun</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/attention-variants-bench" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Attention Variants Bench</h3>
+          <p>Multi-head, grouped-query and sliding-window attention in the same from-scratch transformer, trained at matched compute on a reproducible Wikipedia pipeline, with a chunked sliding-window kernel and a D3 attention visualizer.</p>
+          <p class="metric">sliding window 2.77x faster, &minus;64% activation memory at 2,048 tokens</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>transformers</li><li>d3</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/vllm-quant-bench" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>vLLM Quantization Bench</h3>
+          <p>The same model served in six weight formats through vLLM, measured for throughput, latency under load and accuracy on all 1,319 GSM8K questions, each tested against BF16 with McNemar&rsquo;s test. 8-bit cost nothing measurable; every 4-bit format lost accuracy.</p>
+          <p class="metric">6 formats &middot; paired significance tests</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>vllm</li><li>awq</li><li>gguf</li><li>mlx</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/protein-lm-distributed-finetune" target="_blank" rel="noopener" data-reveal>
+          <h3>Protein LM Fine-Tuning</h3>
+          <p>ESM-2 fine-tuned on the TAPE stability benchmark with PyTorch DDP: scaling tables, a data-size by objective ablation with bootstrap CIs, and shortcut probes that show which metrics a model can score well on without learning mutation effects.</p>
+          <p class="metric">4 &times; 4 ablation, 3 seeds</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>ddp</li><li>esm-2</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/screenshot-ui-grounding" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Screenshot UI Grounding</h3>
+          <p>A LoRA fine-tune of the 256M-parameter SmolVLM for GUI grounding on synthetic screenshots, split by layout so nothing leaks. It learns the layouts it trained on (0.1% to 60.6%) but reaches only 6.9% on layouts it never saw.</p>
+          <p class="metric">generalization gap measured, not hidden</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>lora</li><li>smolvlm</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/spike-edge" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>Spike Edge</h3>
+          <p>Spike detection under implant-like compute limits: an integer-only front end, a &minus;3&sigma; gate and a tiny int8 classifier, with a C port that matches Python bit for bit. Tested frozen on real paired ground truth.</p>
+          <p class="metric">more spikes recovered on 16 of 20 cells (p = 0.001)</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>c</li><li>int8</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card span-2" data-hue="vision" href="https://github.com/sandeepvijayarao09/closed-loop-bps" target="_blank" rel="noopener" data-reveal>
+          <h3>Closed-Loop BCI Decoders</h3>
+          <p>Does offline decoding accuracy predict closed-loop cursor control? Trains decoders on monkey motor-cortex recordings, scores them in bits per second in a simulated Webgrid task, and runs each one in a C++ real-time loop on 20 ms bins.</p>
+          <p class="metric">offline R&sup2; vs simulated bits/sec</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>c++</li><li>neural decoding</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/falcon-stability" target="_blank" rel="noopener" data-reveal>
+          <h3>BCI Decoder Stability</h3>
+          <p>Can a brain-computer interface decoder keep working across days without recalibration? Tested on the FALCON benchmark&rsquo;s human and monkey recordings, with a companion project, NeuroRecursion, that wraps a frozen decoder in label-free agents. Per-day normalisation was the label-free step that mattered, and labelled recalibration still won on every dataset.</p>
+          <p class="metric">FALCON H1, M1, M2 &middot; bootstrap CIs, negative results kept</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>pytorch</li><li>scipy</li><li>neural decoding</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+
+      <h2 class="work-group" data-reveal>Systems and backend</h2>
       <div class="work-grid">
         <a class="card" data-hue="tools" href="https://github.com/sandeepvijayarao09/courier-queue" target="_blank" rel="noopener" data-reveal>
           <h3>Courier</h3>
@@ -224,23 +372,16 @@
           <ul class="tags" aria-label="Built with"><li>rust</li><li>linux namespaces</li><li>cgroups v2</li><li>seccomp-bpf</li></ul>
           <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
         </a>
-        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/vllm-quant-bench" target="_blank" rel="noopener" data-reveal style="--d:.14s">
-          <h3>vLLM Quantization Bench</h3>
-          <p>The same model served in six weight formats through vLLM, measured for throughput, latency under load and accuracy on all 1,319 GSM8K questions, each tested against BF16 with McNemar&rsquo;s test. 8-bit cost nothing measurable; every 4-bit format lost accuracy.</p>
-          <p class="metric">6 formats &middot; paired significance tests</p>
-          <ul class="tags" aria-label="Built with"><li>python</li><li>vllm</li><li>awq</li><li>gguf</li><li>mlx</li></ul>
-          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
-        </a>
-        <a class="card span-3" data-hue="vision" href="https://github.com/sandeepvijayarao09/falcon-stability" target="_blank" rel="noopener" data-reveal>
-          <h3>BCI Decoder Stability</h3>
-          <p>Can a brain-computer interface decoder keep working across days without recalibration? Tested on the FALCON benchmark&rsquo;s human and monkey recordings, with a companion project, NeuroRecursion, that wraps a frozen decoder in label-free agents. Per-day normalisation was the label-free step that mattered, and labelled recalibration still won on every dataset.</p>
-          <p class="metric">FALCON H1, M1, M2 &middot; bootstrap CIs, negative results kept</p>
-          <ul class="tags" aria-label="Built with"><li>python</li><li>pytorch</li><li>scipy</li><li>neural decoding</li></ul>
+        <a class="card" data-hue="tools" href="https://github.com/sandeepvijayarao09/TaxiApp" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>TaxiApp</h3>
+          <p>A ride-hailing app and its dispatch server, both in Swift: a SwiftUI client with real MapKit routing, and a Vapor server that runs matching and the ride lifecycle over a simulated fleet.</p>
+          <p class="metric">36 server tests</p>
+          <ul class="tags" aria-label="Built with"><li>swift</li><li>swiftui</li><li>vapor</li><li>mapkit</li></ul>
           <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
         </a>
       </div>
 
-      <h2 class="work-group" data-reveal>Mobile and wearables</h2>
+      <h2 class="work-group" data-reveal>Mobile, desktop and wearables</h2>
       <div class="work-grid">
         <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/Android_ANU" target="_blank" rel="noopener" data-reveal>
           <h3>Anu for Android</h3>
@@ -261,6 +402,20 @@
           <p>One voice agent and one live session across Apple Watch, Ray-Ban Meta glasses, iPhone and Mac. Say &ldquo;Hey Muse&rdquo; and one sentence gets done across your apps, with receipts and undo.</p>
           <p class="metric">437 tests &middot; runnable Docker sandbox</p>
           <ul class="tags" aria-label="Built with"><li>typescript</li><li>mcp</li><li>apple watch</li><li>meta glasses</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card span-2" data-hue="product" href="https://github.com/sandeepvijayarao09/Autodoc" target="_blank" rel="noopener" data-reveal>
+          <h3>Autodoc</h3>
+          <p>A native Swift 6 menu-bar app that keeps a running work log per project. A local Gemma vision model reads each screen capture, raw records are encrypted, and credentials are scrubbed before anything is stored.</p>
+          <p class="metric">126 tests &middot; nothing leaves the Mac</p>
+          <ul class="tags" aria-label="Built with"><li>swift 6</li><li>swiftui</li><li>screencapturekit</li><li>gemma</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/corebot" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Corebot</h3>
+          <p>A personal AI companion that runs on your own computer: voice, chat and meeting notes, with history and facts kept in one local folder, and replies from Claude through your own login.</p>
+          <p class="metric">about 1,400 lines, standard library only</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>claude</li><li>voice</li></ul>
           <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
         </a>
       </div>

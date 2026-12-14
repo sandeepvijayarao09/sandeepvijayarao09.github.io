@@ -1292,7 +1292,6 @@ section.next { padding-block: 5rem var(--section); }
   .oss-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
   .oss { padding-top: 3.5rem; }
   .oss-pr { padding: 1.2rem 1.25rem; }
-  .status-more { display: none; }
   .area { padding: 1.5rem; border-radius: 22px; }
   .hire-card { padding: 2rem 1.5rem; border-radius: 22px; }
   .journey-list li { grid-template-columns: 1fr; }
@@ -1335,3 +1334,32 @@ section.next { padding-block: 5rem var(--section); }
 
 .oss-more-wrap { display: flex; justify-content: center; margin-top: 1.5rem; }
 .oss-more[hidden] { display: none; }
+
+/* ---------- small-screen safety net ---------- */
+/* long single words (DeviceControlSlm) never push the page sideways */
+.hero h1, .page-header h1, .card h3 { overflow-wrap: anywhere; }
+.h-word { max-width: 100%; }
+img, svg, video, canvas, iframe { max-width: 100%; }
+pre, table { max-width: 100%; }
+
+@media (max-width: 640px) {
+  /* the five live open-source numbers: two roomy columns on every phone */
+  .oss-grid { grid-template-columns: 1fr 1fr; gap: 2rem 1.25rem; padding-block: 3rem; }
+  .oss-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  /* the status pill keeps its role line on phones and wraps instead */
+  .status { flex-wrap: wrap; max-width: 100%; border-radius: 1.1rem; row-gap: 0.15rem; }
+  .status-more { flex-basis: 100%; padding-left: calc(9px + 0.55rem); text-align: left; font-weight: 400; color: var(--muted); }
+  .status-sep { display: none; }
+}
+
+@media (max-width: 400px) {
+  .page-header h1 { font-size: clamp(2.1rem, 10.5vw, 2.75rem); }
+}
+
+@media (max-width: 360px) {
+  .nav-inner { gap: 0.5rem; }
+  .nav-end { gap: 0.35rem; }
+  .nav nav { gap: 0.6rem; }
+  .nav nav a { font-size: 0.8rem; }
+  .theme-toggle { width: 2rem; height: 2rem; margin-right: -0.25rem; }
+}

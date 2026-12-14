@@ -52,7 +52,7 @@
     <header class="page-header container">
       <h1>Dual-LLM Personalization System</h1>
       <p class="case-context">Final project for Northeastern&rsquo;s graduate Generative AI course, written up as a NeurIPS-format paper</p>
-      <p class="lede">Most queries sent to a frontier model do not need one. This three-layer router sends each query to the model it actually needs, decides 85.3% of queries with the local router alone, without an extra classifier call, and personalizes both paths.</p>
+      <p class="lede">Most queries sent to a frontier model do not need one. This three-layer router sends each query to the model it actually needs, with 92.6% routing accuracy from the local router alone and 95.8% from the full cascade, against 89.7% for a one-line word-count rule, and personalizes both paths.</p>
     </header>
 
     <section class="case-strip" aria-label="Key numbers">
@@ -62,10 +62,10 @@
           <span class="stat-label">router-alone routing accuracy (word-count rule: 89.7%)</span>
         </div>
         <div class="stat" data-reveal style="--d:.07s">
-          <span class="stat-num">85.3%</span>
-          <span class="stat-label">of queries decided by the local router alone</span>
+          <span class="stat-num">95.8%</span>
+          <span class="stat-label">full-cascade routing accuracy (95% CI 94.6&ndash;97.0)</span>
         </div>
-        <div class="stat" data-reveal style="--d:.014s">
+        <div class="stat" data-reveal style="--d:.14s">
           <span class="stat-num">0.922</span>
           <span class="stat-label">F1 on the 1,000-case eval</span>
         </div>
@@ -75,10 +75,10 @@
     <article class="case-body container">
       <h2 data-reveal>Overview</h2>
       <p data-reveal>Most LLM applications send every query to the most expensive model available, including &ldquo;hi&rdquo; and &ldquo;what is 2+2&rdquo;. The dollar cost is obvious; the latency cost is the one people miss.</p>
-      <p data-reveal>This system decides per query through a three-layer cascade. It was evaluated on 1,500 labeled cases across two eval sets, and on the 1,000-case set it reaches 92.6% routing accuracy at a 14.7% cascade rate.</p>
+      <p data-reveal>This system decides per query through a three-layer cascade. It was evaluated on 1,500 labeled cases across two eval sets, and on the 1,000-case set it reaches 92.6% routing accuracy with the router alone and 95.8% with the full cascade.</p>
       <h2 data-reveal>The three layers</h2>
       <ul class="case-list" data-reveal>
-        <li><strong>Layer 1: local ML router.</strong> TF-IDF over a tag-augmented encoding of the query, classified by logistic regression. No network call, no added latency, and it resolves 85.3% of traffic on its own.</li>
+        <li><strong>Layer 1: local ML router.</strong> TF-IDF over a tag-augmented encoding of the query, classified by logistic regression. No network call and no added latency.</li>
         <li><strong>Layer 2: LLM fallback classifier.</strong> Only low-confidence queries reach a GPT-4o-mini JSON classifier, and they reach it <em>before</em> any answer is generated, so a routing decision never wastes a completion.</li>
         <li><strong>Layer 3: answer.</strong> GPT-4o-mini answers simple queries; only complex ones escalate to GPT-4o.</li>
       </ul>
@@ -92,11 +92,9 @@
       </ul>
       <h2 data-reveal>Measured results</h2>
       <ul class="case-list" data-reveal>
-        <li>92.6% routing accuracy for the ML router alone on the 1,000-case eval (95% CI 90.9–94.2), against 89.7% for a one-line word-count rule. The full cascade, with local Gemma deciding the uncertain ~15%, reaches 95.8%.</li>
+        <li>92.6% routing accuracy for the ML router alone on the 1,000-case eval (95% CI 90.9–94.2), against 89.7% for a one-line word-count rule. The full cascade, with local Gemma deciding the low-confidence queries, reaches 95.8% (95% CI 94.6&ndash;97.0).</li>
         <li>Precision 0.885, recall 0.963, F1 0.922 (TP 438, FN 17, FP 57, TN 488).</li>
-        <li>14.7% cascade rate: the share of queries that also get one small-model classifier call.</li>
         <li>Mean routing confidence up from 0.706 to 0.764.</li>
-        <li>85.3% of queries decided by the local ML router alone, with no extra classifier call.</li>
       </ul>
       <h2 data-reveal>Stack</h2>
       <ul class="tags case-tags" aria-label="Built with" data-reveal>

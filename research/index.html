@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Sandeep Vijayarao</title>
+  <meta name="description" content="Research by Sandeep Vijayarao: an IEEE AISP 2024 publication, brain-computer interface decoding, LLM evaluation and training, and agent grounding, with baselines and confidence intervals.">
+  <link rel="canonical" href="https://sandeepvijayarao.com/research/">
+  <meta property="og:title" content="Research | Sandeep Vijayarao">
+  <meta property="og:description" content="Research by Sandeep Vijayarao: an IEEE AISP 2024 publication, brain-computer interface decoding, LLM evaluation and training, and agent grounding.">
+  <meta property="og:url" content="https://sandeepvijayarao.com/research/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Sandeep Vijayarao">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://sandeepvijayarao.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sandeep Vijayarao | Applied AI/ML Engineer">
+  <meta name="twitter:image" content="https://sandeepvijayarao.com/assets/og.png">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="/styles.css?v=20261201b">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="top-sentinel" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="nav-name" href="/">Sandeep<span class="nav-last"> Vijayarao</span></a>
+      <div class="nav-end">
+        <nav aria-label="Primary">
+          <a href="/work/">Work</a>
+          <a href="/open-source/"><span class="nav-full">Open source</span><span class="nav-short">OSS</span></a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Use dark theme" data-theme-toggle><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.1A8.5 8.5 0 0 1 9.9 3.5a8.5 8.5 0 1 0 10.6 10.6Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <header class="page-header container">
+      <h1>Research</h1>
+      <p class="lede">One publication and a set of research projects in brain&ndash;computer interfaces, LLM evaluation and training, and agent grounding. Most have a held-out evaluation, a baseline and confidence intervals, and null results stay in. The <a href="https://github.com/sandeepvijayarao09/evals-portfolio" target="_blank" rel="noopener">evals portfolio</a> grades every study and links each number to its source.</p>
+    </header>
+
+    <section class="work container" aria-label="Research projects">
+
+      <h2 class="work-group" data-reveal>Publication</h2>
+      <div class="work-grid">
+        <a class="card card-grid-bg span-3" data-hue="vision" href="/work/pose-estimation/" data-reveal>
+          <h3>Real-time Human Pose Estimation</h3>
+          <p>Published at the IEEE International Conference on Artificial Intelligence and Signal Processing (AISP) 2024, co-authored with five others. MediaPipe landmark priors with a lightweight keypoint head for joint angles and rep counting, plus LSTM activity recognition across 11 activities.</p>
+          <p class="metric">DOI 10.1109/AISP61711.2024.10870725</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>mediapipe</li><li>lstm</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
+
+      <h2 class="work-group" data-reveal>Brain&ndash;computer interfaces</h2>
+      <div class="work-grid">
+        <a class="card span-3" data-hue="vision" href="https://github.com/sandeepvijayarao09/neurorecursion" target="_blank" rel="noopener" data-reveal>
+          <h3>NeuroRecursion</h3>
+          <p>Can a brain-computer interface decoder keep working from day to day without recalibration? The decoder is trained once and frozen, and label-free agents adapt the signal around it, tested on FALCON H1 human intracortical data. The agents beat the frozen decoder on 6 of 7 days, but the gain is not significant and simpler baselines do better, so the repo reports it that way.</p>
+          <p class="metric">closes about 43% of the gap to recalibration on unseen sessions, with zero labels</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>pytorch</li><li>falcon h1</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/falcon-stability" target="_blank" rel="noopener" data-reveal>
+          <h3>BCI Decoder Stability</h3>
+          <p>Can a brain-computer interface decoder keep working across days without recalibration? Tested on the FALCON benchmark&rsquo;s human and monkey recordings, with a companion project, NeuroRecursion, that wraps a frozen decoder in label-free agents. Per-day normalisation was the label-free step that mattered, and labelled recalibration still won on every dataset.</p>
+          <p class="metric">FALCON H1, M1, M2 &middot; bootstrap CIs, negative results kept</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>pytorch</li><li>scipy</li><li>neural decoding</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/closed-loop-bps" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Closed-Loop BCI Decoders</h3>
+          <p>Does offline decoding accuracy predict closed-loop cursor control? Trains decoders on monkey motor-cortex recordings, scores them in bits per second in a simulated Webgrid task, and runs each one in a C++ real-time loop on 20 ms bins.</p>
+          <p class="metric">offline R&sup2; vs simulated bits/sec</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>c++</li><li>neural decoding</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/spike-edge" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>Spike Edge</h3>
+          <p>Spike detection under implant-like compute limits: an integer-only front end, a &minus;3&sigma; gate and a tiny int8 classifier, with a C port that matches Python bit for bit. Tested frozen on real paired ground truth.</p>
+          <p class="metric">more spikes recovered on 16 of 20 cells (p = 0.001)</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>c</li><li>int8</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+
+      <h2 class="work-group" data-reveal>LLM evaluation, efficiency and training</h2>
+      <div class="work-grid">
+        <a class="card span-3" data-hue="llm" href="https://github.com/sandeepvijayarao09/evals-portfolio" target="_blank" rel="noopener" data-reveal>
+          <h3>Evals Portfolio</h3>
+          <p>One place for how every system I build was evaluated: ten studies across on-device models, retrieval, routing, quantization, BCI decoding and agents. Each is graded Full, Partial or Planned by whether it has a held-out eval, a baseline and uncertainty, and null and negative results stay in.</p>
+          <p class="metric">10 studies &middot; every number links to its source repo</p>
+          <ul class="tags" aria-label="Built with"><li>evaluation</li><li>bootstrap cis</li><li>mcnemar</li><li>ci checks</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="llm" href="/RAG/" data-reveal>
+          <h3>RAG from Scratch</h3>
+          <p>RAG built with no frameworks on BEIR SciFact, every technique re-tested with paired, Holm-corrected significance tests. A strong reranker was the clear win.</p>
+          <p class="metric">+0.110 nDCG@10 on BM25, +0.044 on dense</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>beir</li><li>ndcg@10</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+        <a class="card" data-hue="llm" href="/work/dual-llm/" data-reveal style="--d:.07s">
+          <h3>Dual-LLM Router</h3>
+          <p>A cost-aware three-layer router that sends each query to the model it needs, evaluated on labelled held-out sets with confidence intervals.</p>
+          <p class="metric">92.6% router alone, 95.8% full cascade, vs 89.7% word-count baseline</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>scikit-learn</li><li>ollama</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+        <a class="card" data-hue="agent" href="/work/devicecontrolslm/" data-reveal style="--d:.14s">
+          <h3>DeviceControlSlm</h3>
+          <p>A ~4.1M-parameter model trained from scratch for on-device iPhone and Mac control, benchmarked against a LoRA-fine-tuned Qwen2.5 about 120x its size.</p>
+          <p class="metric">67.2% vs 51.6% on familiar phrasing, 0% unsafe actions</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>transformers</li><li>lora</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/vllm-quant-bench" target="_blank" rel="noopener" data-reveal>
+          <h3>vLLM Quantization Bench</h3>
+          <p>The same model served in six weight formats through vLLM, measured for throughput, latency under load and accuracy on all 1,319 GSM8K questions, each tested against BF16 with McNemar&rsquo;s test. 8-bit cost nothing measurable; every 4-bit format lost accuracy.</p>
+          <p class="metric">6 formats &middot; paired significance tests</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>vllm</li><li>awq</li><li>gguf</li><li>mlx</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/attention-variants-bench" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Attention Variants Bench</h3>
+          <p>Multi-head, grouped-query and sliding-window attention in the same from-scratch transformer, trained at matched compute on a reproducible Wikipedia pipeline, with a chunked sliding-window kernel and a D3 attention visualizer.</p>
+          <p class="metric">sliding window 2.77x faster, &minus;64% activation memory at 2,048 tokens</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>transformers</li><li>d3</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/multi-gpu-training-scaling" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+          <h3>Multi-GPU Training Scaling</h3>
+          <p>A small GPT trained with PyTorch DDP and FSDP2 under torchrun: a scaling table, sharded checkpoints that commit atomically and resume on their own, and recovery from a killed and a hung worker with an identical loss curve. Measured at laptop scale.</p>
+          <p class="metric">+9.3% tokens/s from a profiler-led fix</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>ddp</li><li>fsdp2</li><li>torchrun</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/protein-lm-distributed-finetune" target="_blank" rel="noopener" data-reveal>
+          <h3>Protein LM Fine-Tuning</h3>
+          <p>ESM-2 fine-tuned on the TAPE stability benchmark with PyTorch DDP: scaling tables, a data-size by objective ablation with bootstrap CIs, and shortcut probes that show which metrics a model can score well on without learning mutation effects.</p>
+          <p class="metric">4 &times; 4 ablation, 3 seeds</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>ddp</li><li>esm-2</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <div class="card span-2" data-hue="llm" data-reveal style="--d:.07s">
+          <h3>LLM Eval and Fine-Tuning</h3>
+          <p>An evaluation harness for LLaMA and Mistral on instruction-following, factual accuracy, commonsense and hallucination, with DPO fine-tuning on LoRA adapters and INT8/INT4 quantization for deployment.</p>
+          <p class="metric">4 benchmarks, DPO + quantization</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>hugging face</li><li>peft</li><li>dpo</li></ul>
+          <span class="card-private">Private repo &middot; code on request</span>
+        </div>
+      </div>
+
+      <h2 class="work-group" data-reveal>Agents, grounding and vision</h2>
+      <div class="work-grid">
+        <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/browser-computer-use-env" target="_blank" rel="noopener" data-reveal>
+          <h3>Browser Computer-Use Env</h3>
+          <p>A Gymnasium RL environment over sandboxed headless Chromium: screenshots plus the accessibility tree, 7 tasks with sparse rewards checked against seeded ground truth, and a validator that proves each task solvable, deterministic and not trivially hackable.</p>
+          <p class="metric">LLM agent 62% &middot; scripted 7% &middot; random 0% (Wilson CIs)</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>gymnasium</li><li>playwright</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="https://github.com/sandeepvijayarao09/screenshot-ui-grounding" target="_blank" rel="noopener" data-reveal style="--d:.07s">
+          <h3>Screenshot UI Grounding</h3>
+          <p>A LoRA fine-tune of the 256M-parameter SmolVLM for GUI grounding on synthetic screenshots, split by layout so nothing leaks. It learns the layouts it trained on (0.1% to 60.6%) but reaches only 6.9% on layouts it never saw.</p>
+          <p class="metric">generalization gap measured, not hidden</p>
+          <ul class="tags" aria-label="Built with"><li>pytorch</li><li>lora</li><li>smolvlm</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="card" data-hue="vision" href="/work/vision-language-grounding/" data-reveal style="--d:.14s">
+          <h3>Vision-Language Grounding</h3>
+          <p>Zero-shot CLIP grounding with attention rollout to show where the model looks, Stable Diffusion generation and embedding-space analysis.</p>
+          <p class="metric">89.5% zero-shot on 1,000 CIFAR-10 test images</p>
+          <ul class="tags" aria-label="Built with"><li>openclip</li><li>stable diffusion</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+        <a class="card span-3" data-hue="llm" href="https://github.com/sandeepvijayarao09/cs6120-provenance" target="_blank" rel="noopener" data-reveal>
+          <h3>Provenance</h3>
+          <p>Knowledge-graph RAG over 1,084 of my ML notes, answered by Gemma 4 12B that I serve on one L4 GPU. Every answer cites its notes and carries a confidence label, and questions the notes don&rsquo;t cover are declined before the model runs. CS 6120 final project.</p>
+          <p class="metric">95.1% faithfulness &middot; 92.5% correct or partly correct</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>graph rag</li><li>gemma</li><li>gcp</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+
+    </section>
+
+    <section class="next container" aria-label="Keep exploring">
+      <a class="next-link" href="/work/" data-reveal>
+        <div>
+          <strong>All projects</strong><br>
+          <span>Case studies and repos across agents, evals, ML training, systems and mobile</span>
+        </div>
+        <span class="ext" aria-hidden="true">&#8594;</span>
+      </a>
+      <a class="next-link" href="/contact/" data-reveal style="--d:.07s">
+        <div>
+          <strong>Contact</strong><br>
+          <span>Email, LinkedIn, and resume</span>
+        </div>
+        <span class="ext" aria-hidden="true">&#8594;</span>
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Sandeep Vijayarao, San Jose, California</span>
+      <span class="footer-links">
+        <a href="https://github.com/sandeepvijayarao09" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sandeepvijayarao/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:sandeepvijayarao09@gmail.com">Email</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=20261104d" defer></script>
+</body>
+</html>

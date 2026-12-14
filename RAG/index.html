@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Building RAG from scratch | Sandeep Vijayarao</title>
-  <meta name="description" content="Ten RAG techniques measured on one benchmark with paired significance tests: query rewriting hurt, a strong reranker helped, most made no difference.">
+  <meta name="description" content="RAG built from scratch with no frameworks and measured with paired significance tests on BEIR SciFact: a strong reranker added +0.110 nDCG@10 on keyword search and +0.044 on dense search.">
   <link rel="canonical" href="https://sandeepvijayarao.com/RAG/">
   <meta property="og:title" content="Building RAG from scratch | Sandeep Vijayarao">
-  <meta property="og:description" content="Ten RAG techniques measured on one benchmark with paired significance tests: query rewriting hurt, a strong reranker helped, most made no difference.">
+  <meta property="og:description" content="RAG built from scratch with no frameworks and measured with paired significance tests on BEIR SciFact: a strong reranker added +0.110 nDCG@10 on keyword search and +0.044 on dense search.">
   <meta property="og:url" content="https://sandeepvijayarao.com/RAG/">
   <meta property="og:type" content="article">
   <meta name="twitter:card" content="summary">
@@ -18,7 +18,7 @@
   <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="/styles.css?v=20261201b">
-  <link rel="stylesheet" href="/RAG/rag.css?v=20261201a">
+  <link rel="stylesheet" href="/RAG/rag.css?v=20261213a">
 </head>
 <body data-hue="agent">
   <a class="skip" href="#main">Skip to content</a>
@@ -42,10 +42,11 @@
   <main id="main">
     <header class="page-header container">
       <h1>Building RAG from scratch</h1>
-      <p class="lede">I built a twelve-stage RAG ladder and measured each technique on the same
-      benchmark, then re-tested every result with paired significance tests. LLM query
-      rewriting made retrieval worse, a strong reranker made it better, and most of the rest
-      made no detectable difference.</p>
+      <p class="lede">A strong reranker was the clear win: +0.110 nDCG@10 on keyword search and
+      +0.044 on dense search. I built the ladder from scratch with no frameworks: 15 levels,
+      12 of them built and measured. Every technique was scored on BEIR SciFact and re-tested
+      with paired significance tests, which also showed which popular techniques don&rsquo;t pay
+      off on a strong baseline.</p>
       <div class="case-actions">
         <a class="btn btn-primary" href="/RAG/learn/">Read the guide</a>
         <a class="btn btn-ghost" href="https://github.com/sandeepvijayarao09/rag-from-scratch" target="_blank" rel="noopener">Code</a>
@@ -55,12 +56,12 @@
     <article class="case-body rag-prose container">
       <div class="rag-split">
         <div>
-          <h3 class="rag-h">Significantly worse</h3>
-          <ul class="rag-scores rag-lost"><li><span>Query decomposition</span><em>-0.087</em></li><li><span>HyDE</span><em>-0.040</em></li><li><span>Step-back prompting</span><em>-0.039</em></li><li><span>CRAG relevance grading</span><em>chance</em></li></ul>
+          <h3 class="rag-h">Significantly better</h3>
+          <ul class="rag-scores rag-won"><li><span>Reranking on BM25, Qwen3-Reranker-4B</span><em>+0.110</em></li><li><span>Reranking on dense, Qwen3-Reranker-4B</span><em>+0.044</em></li><li><span>Reranking on BM25, bge-reranker-base</span><em>+0.041</em></li></ul>
         </div>
         <div>
-          <h3 class="rag-h">Significantly better</h3>
-          <ul class="rag-scores rag-won"><li><span>Reranking on dense, Qwen3-Reranker-4B</span><em>+0.044</em></li><li><span>Reranking on BM25, bge-reranker-base</span><em>+0.041</em></li><li><span>Reranking on BM25, Qwen3-Reranker-4B</span><em>+0.110</em></li></ul>
+          <h3 class="rag-h">Significantly worse on a strong baseline</h3>
+          <ul class="rag-scores rag-lost"><li><span>Query decomposition</span><em>-0.087</em></li><li><span>HyDE</span><em>-0.040</em></li><li><span>Step-back prompting</span><em>-0.039</em></li><li><span>CRAG relevance grading</span><em>chance</em></li></ul>
         </div>
       </div>
       <h3 class="rag-h">No detectable difference</h3>
@@ -75,7 +76,7 @@
       <a href="https://github.com/sandeepvijayarao09/rag-from-scratch/blob/main/results/v2/RESULTS.md">Full results</a>.</p>
 
       <h2>The levels</h2>
-      <p>Levels 1 to 12 are built and measured. 13 to 15 are roadmap notes.</p>
+      <p>Levels 1 to 12 are built and measured. 13 to 15 are planned next, each with a design note.</p>
       <div class="rag-rows"><a class="rag-row" href="/RAG/level-01/"><span class="rag-row-n">1</span><span class="rag-row-t">Naive RAG</span></a><a class="rag-row" href="/RAG/level-02/"><span class="rag-row-n">2</span><span class="rag-row-t">Measure first</span></a><a class="rag-row" href="/RAG/level-03/"><span class="rag-row-n">3</span><span class="rag-row-t">Move to a real benchmark</span></a><a class="rag-row" href="/RAG/level-04/"><span class="rag-row-n">4</span><span class="rag-row-t">Chunking</span></a><a class="rag-row" href="/RAG/level-05/"><span class="rag-row-n">5</span><span class="rag-row-t">Keyword search (BM25)</span></a><a class="rag-row" href="/RAG/level-06/"><span class="rag-row-n">6</span><span class="rag-row-t">Hybrid retrieval</span></a><a class="rag-row" href="/RAG/level-07/"><span class="rag-row-n">7</span><span class="rag-row-t">Cross-encoder reranking</span></a><a class="rag-row" href="/RAG/level-08/"><span class="rag-row-n">8</span><span class="rag-row-t">Query rewriting</span></a><a class="rag-row" href="/RAG/level-09/"><span class="rag-row-n">9</span><span class="rag-row-t">Context enrichment</span></a><a class="rag-row" href="/RAG/level-10/"><span class="rag-row-n">10</span><span class="rag-row-t">Multi-vector / late interaction</span></a><a class="rag-row" href="/RAG/level-11/"><span class="rag-row-n">11</span><span class="rag-row-t">Grounded generation</span></a><a class="rag-row" href="/RAG/level-12/"><span class="rag-row-n">12</span><span class="rag-row-t">Self-correction (CRAG, Self-RAG)</span></a><a class="rag-row is-wip" href="/RAG/level-13/"><span class="rag-row-n">13</span><span class="rag-row-t">Agentic / multi-hop retrieval</span></a><a class="rag-row is-wip" href="/RAG/level-14/"><span class="rag-row-n">14</span><span class="rag-row-t">GraphRAG</span></a><a class="rag-row is-wip" href="/RAG/level-15/"><span class="rag-row-n">15</span><span class="rag-row-t">Production scale</span></a></div>
 
       <h2>More</h2>

@@ -1,3 +1,7 @@
+/* gains green, lower results slate grey (matches the rag-from-scratch README) */
+:root { --rag-low: #64748b; }
+[data-theme="dark"] { --rag-low: #94a3b8; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --rag-low: #94a3b8; } }
 /* /RAG guide. Extends styles.css; adds only what the site does not already style. */
 .rag-shell > * { min-width: 0; }
 .rag-shell { display: grid; grid-template-columns: 220px minmax(0,1fr); gap: 3rem;
@@ -57,8 +61,8 @@
   white-space: nowrap; }
 .rag-results em { color: var(--muted); font-style: normal; font-size: .82rem; }
 /* negative results read as findings, not errors: neutral, not red */
-.rag-bad td:last-child { color: var(--muted); }
-.rag-good td:last-child { color: var(--accent); }
+.rag-bad td:last-child { color: var(--rag-low); }
+.rag-good td:last-child { color: var(--green); }
 .rag-good td:first-child { font-weight: 500; }
 
 
@@ -71,10 +75,10 @@
 .rag-scores li:last-child { border-bottom: none; }
 .rag-scores span { color: var(--text); }
 .rag-scores em { font-family: var(--mono); font-size: .8rem; font-style: normal; white-space: nowrap; }
-.rag-lost em { color: var(--muted); }
+.rag-lost em { color: var(--rag-low); }
 .rag-flat { margin-bottom: 1.6rem; }
 .rag-flat em { color: var(--muted); }
-.rag-won em { color: var(--accent); }
+.rag-won em { color: var(--green); }
 .rag-won span { font-weight: 500; }
 
 .rag-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; margin: 1rem 0 1.6rem; }

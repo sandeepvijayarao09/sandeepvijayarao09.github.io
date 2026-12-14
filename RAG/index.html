@@ -18,7 +18,7 @@
   <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="/styles.css?v=20261201b">
-  <link rel="stylesheet" href="/RAG/rag.css?v=20261213a">
+  <link rel="stylesheet" href="/RAG/rag.css?v=20261213b">
 </head>
 <body data-hue="agent">
   <a class="skip" href="#main">Skip to content</a>
@@ -43,8 +43,8 @@
     <header class="page-header container">
       <h1>Building RAG from scratch</h1>
       <p class="lede">A strong reranker was the clear win: +0.110 nDCG@10 on keyword search and
-      +0.044 on dense search. I built the ladder from scratch with no frameworks: 15 levels,
-      12 of them built and measured. Every technique was scored on BEIR SciFact and re-tested
+      +0.044 on dense search. I built the ladder from scratch with no frameworks: 12 measured
+      stages, with 3 more planned. Every technique was scored on BEIR SciFact and re-tested
       with paired significance tests, which also showed which popular techniques don&rsquo;t pay
       off on a strong baseline.</p>
       <div class="case-actions">

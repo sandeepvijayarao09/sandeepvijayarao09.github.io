@@ -1,5 +1,5 @@
 {
- "at": 1797263557033,
+ "at": 1797339087115,
  "items": [
   {
    "repo": "NVIDIA/auto-ontology",
@@ -647,7 +647,7 @@
    "url": "https://github.com/microsoft/onnxruntime-genai/pull/2869",
    "created": "2026-11-04T23:27:12Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "closed"
   },
   {
    "repo": "ml-explore/mlx-swift-lm",
@@ -781,7 +781,7 @@
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
   "google/agentmesh": 2000,
-  "swiftlang/swift-subprocess": 746,
+  "swiftlang/swift-subprocess": 747,
   "apple/container": 52000,
   "apple/swift-collections": 4600,
   "a2aproject/a2a-js": 664,
@@ -796,16 +796,16 @@
   "apple/swift-distributed-actors": 683,
   "NVIDIA/Personal-AI-Router": 1800,
   "NVIDIA-NeMo/Switchyard": 3900,
-  "NVIDIA-AI-Blueprints/llm-router": 363,
+  "NVIDIA-AI-Blueprints/llm-router": 364,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 172,
+  "microsoft/onnxruntime": 185,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 64000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
-  "microsoft/onnxruntime-genai": 7,
+  "microsoft/onnxruntime-genai": 9,
   "ml-explore/mlx-swift-lm": 903,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "google-ai-edge/LiteRT": 3700,
@@ -815,7 +815,7 @@
  },
  "totals": {
   "merged": 50,
-  "open": 32,
+  "open": 31,
   "repos": 19,
   "stars": 177000,
   "commits": 61

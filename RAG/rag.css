@@ -110,3 +110,6 @@
   .rag-levelnav { position: static; border-bottom: 1px solid var(--line-soft); padding-bottom: 1rem; }
   .rag-levelnav ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px,1fr)); }
 }
+
+/* RAG Learn: part headings (one h1 per page) */
+.rag-prose h2.rag-part { font-size: 2.125rem; letter-spacing: -0.003em; line-height: 1.3; margin-top: 3.2rem; }

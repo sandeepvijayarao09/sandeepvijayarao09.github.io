@@ -4,13 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Learning RAG, basic to advanced | Sandeep Vijayarao</title>
-  <meta name="description" content="A guided path through building RAG systems, basic to advanced.">
+  <meta name="description" content="A guided path through building RAG systems, basic to advanced, by Sandeep Vijayarao: measurement, chunking, hybrid search, reranking and query rewriting.">
   <link rel="canonical" href="https://sandeepvijayarao.com/RAG/learn/">
   <meta property="og:title" content="Learning RAG, basic to advanced | Sandeep Vijayarao">
-  <meta property="og:description" content="A guided path through building RAG systems, basic to advanced.">
+  <meta property="og:description" content="A guided path through building RAG systems, basic to advanced, by Sandeep Vijayarao: measurement, chunking, hybrid search, reranking and query rewriting.">
   <meta property="og:url" content="https://sandeepvijayarao.com/RAG/learn/">
   <meta property="og:type" content="article">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://sandeepvijayarao.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sandeep Vijayarao | AI Engineer, Applied AI/ML">
+  <meta name="twitter:image" content="https://sandeepvijayarao.com/assets/og.png">
   <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
@@ -18,7 +23,33 @@
   <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="/styles.css?v=20261214a">
-  <link rel="stylesheet" href="/RAG/rag.css?v=20261213b">
+  <link rel="stylesheet" href="/RAG/rag.css?v=20261215a">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Sandeep Vijayarao",
+        "item": "https://sandeepvijayarao.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "RAG from Scratch",
+        "item": "https://sandeepvijayarao.com/RAG/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Learning RAG, basic to advanced",
+        "item": "https://sandeepvijayarao.com/RAG/learn/"
+      }
+    ]
+  }
+  </script>
 </head>
 <body data-hue="agent">
   <a class="skip" href="#main">Skip to content</a>
@@ -138,7 +169,7 @@ dense was not significantly worse; with a stronger reranker
 below has a short note.</p>
 </blockquote>
 <hr />
-<h1 id="part-1-what-rag-is-and-what-breaks">Part 1, What RAG is, and what breaks</h1>
+<h2 class="rag-part" id="part-1-what-rag-is-and-what-breaks">Part 1, What RAG is, and what breaks</h2>
 <h2 id="the-idea">The idea</h2>
 <p>A language model knows what was in its training data. It does not know your
 documents. RAG fixes that the dumbest way possible: find the relevant documents
@@ -217,7 +248,7 @@ retrieval is nearly trivial, and <code>readlines()</code> passes for an ingestio
 <p><strong>Take away:</strong> most RAG tutorials are demonstrations on data chosen so the
 demonstration succeeds.</p>
 <hr />
-<h1 id="part-2-measurement-the-part-everyone-skips">Part 2, Measurement, the part everyone skips</h1>
+<h2 class="rag-part" id="part-2-measurement-the-part-everyone-skips">Part 2, Measurement, the part everyone skips</h2>
 <p>This is the most important part of the guide. Skip it and everything after is
 guesswork.</p>
 <h2 id="the-idea_1">The idea</h2>
@@ -278,7 +309,7 @@ python<span class="w"> </span>concepts/02_measure_first/03_measure_baseline.py<s
 for each. Ten is enough to catch a catastrophic regression. Most teams have
 zero.</p>
 <hr />
-<h1 id="part-3-check-that-your-pipeline-is-correct">Part 3, Check that your pipeline is correct</h1>
+<h2 class="rag-part" id="part-3-check-that-your-pipeline-is-correct">Part 3, Check that your pipeline is correct</h2>
 <h2 id="the-idea_2">The idea</h2>
 <p>You now have a number. Is it the <em>right</em> number? A bug in your normalisation or
 your nDCG would produce plausible-looking scores and silently corrupt every
@@ -306,7 +337,7 @@ have not run one.</p>
 </code></pre></div>
 
 <hr />
-<h1 id="part-4-chunking-and-when-not-to">Part 4, Chunking, and when not to</h1>
+<h2 class="rag-part" id="part-4-chunking-and-when-not-to">Part 4, Chunking, and when not to</h2>
 <h2 id="the-idea_3">The idea</h2>
 <p>Real documents are longer than the encoder's input window. <code>bge-base</code> accepts
 512 tokens. Longer input is not rejected, it is <strong>silently truncated</strong>: you get
@@ -364,7 +395,7 @@ python<span class="w"> </span>concepts/04_chunking/02_chunking_sweep.py<span cla
 <p>Run the truncation check on your own corpus first. If under 5% of documents
 overflow and they are single-topic, do not chunk.</p>
 <hr />
-<h1 id="part-5-keyword-search-and-combining-it-with-vectors">Part 5, Keyword search, and combining it with vectors</h1>
+<h2 class="rag-part" id="part-5-keyword-search-and-combining-it-with-vectors">Part 5, Keyword search, and combining it with vectors</h2>
 <h2 id="the-idea_4">The idea</h2>
 <p>Embeddings are bad at exact terms. A product SKU, an error code, a gene name, a
 rare proper noun: a 768-dimensional vector trained on general text has no
@@ -429,7 +460,7 @@ python<span class="w"> </span>concepts/06_hybrid_search/02_hybrid_eval.py
 </code></pre></div>
 
 <hr />
-<h1 id="part-6-reranking-and-the-rule-that-took-three-tries">Part 6, Reranking, and the rule that took three tries</h1>
+<h2 class="rag-part" id="part-6-reranking-and-the-rule-that-took-three-tries">Part 6, Reranking, and the rule that took three tries</h2>
 <h2 id="the-idea_5">The idea</h2>
 <p>Everything so far is a <strong>bi-encoder</strong>: query and document are embedded
 <em>separately</em>, then compared with a dot product. That is what lets you precompute
@@ -492,7 +523,7 @@ python<span class="w"> </span>concepts/07_reranking/04_convergence.py
 </code></pre></div>
 
 <hr />
-<h1 id="part-7-query-rewriting-and-the-generation-half">Part 7, Query rewriting, and the generation half</h1>
+<h2 class="rag-part" id="part-7-query-rewriting-and-the-generation-half">Part 7, Query rewriting, and the generation half</h2>
 <h2 id="fixing-the-query-instead-of-the-index">Fixing the query instead of the index</h2>
 <p>Part 2 proved the failure mode is real: paraphrasing the queries dropped
 recall@1 from 0.927 to 0.680 with the corpus untouched. So rewrite the query.</p>
@@ -560,7 +591,7 @@ python<span class="w"> </span>concepts/11_grounded_generation/02_claim_verificat
 </code></pre></div>
 
 <hr />
-<h1 id="part-8-advanced-multi-vector-self-correction-and-scale">Part 8, Advanced: multi-vector, self-correction, and scale</h1>
+<h2 class="rag-part" id="part-8-advanced-multi-vector-self-correction-and-scale">Part 8, Advanced: multi-vector, self-correction, and scale</h2>
 <h2 id="late-interaction">Late interaction</h2>
 <p>One vector per <em>token</em> instead of per document. Each query token finds its best
 match anywhere in the document, and those maxima are summed.</p>
@@ -620,7 +651,7 @@ where it is expertise.</strong></p>
 a few hundred thousand vectors in tens of milliseconds. People adopt a vector
 database one to two orders of magnitude before they need one.</p>
 <hr />
-<h1 id="common-misconceptions-collected">Common misconceptions, collected</h1>
+<h2 class="rag-part" id="common-misconceptions-collected">Common misconceptions, collected</h2>
 <table>
 <thead>
 <tr>
@@ -663,7 +694,7 @@ database one to two orders of magnitude before they need one.</p>
 the condition is almost always whether your current pipeline is already good at
 the thing the technique fixes.</p>
 <hr />
-<h1 id="where-to-go-next">Where to go next</h1>
+<h2 class="rag-part" id="where-to-go-next">Where to go next</h2>
 <ul>
 <li><a href="/RAG/flow/">FLOW.md</a>, the same material as a decision procedure, once you know
   the techniques and need to choose between them</li>
@@ -686,8 +717,8 @@ and a significant −0.040 from HyDE.</p>
     <div class="container footer-inner">
       <span>&copy; 2026 Sandeep Vijayarao, San Jose, California</span>
       <span class="footer-links">
-        <a href="https://github.com/sandeepvijayarao09" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/sandeepvijayarao/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/sandeepvijayarao09" target="_blank" rel="me noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sandeepvijayarao/" target="_blank" rel="me noopener">LinkedIn</a>
         <a href="mailto:sandeepvijayarao09@gmail.com">Email</a>
       </span>
     </div>

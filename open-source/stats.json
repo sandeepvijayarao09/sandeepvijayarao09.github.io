@@ -1,6 +1,24 @@
 {
- "at": 1797339087115,
+ "at": 1797403262743,
  "items": [
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3013,
+   "title": "fix(operator): create a PodDisruptionBudget for podgroup-controller",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3013",
+   "created": "2026-12-16T01:08:53Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "microsoft/onnxruntime-genai",
+   "number": 3071,
+   "title": "[Model Builder] Fix Gemma 3 local RoPE caches inheriting the global linear scaling",
+   "url": "https://github.com/microsoft/onnxruntime-genai/pull/3071",
+   "created": "2026-12-15T19:50:57Z",
+   "author": "sandeepvijayarao09",
+   "state": "closed"
+  },
   {
    "repo": "NVIDIA/auto-ontology",
    "number": 1031,
@@ -17,7 +35,7 @@
    "url": "https://github.com/googleapis/mcp-toolbox/pull/4772",
    "created": "2026-12-10T08:32:34Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "merged"
   },
   {
    "repo": "a2aproject/A2A",
@@ -777,6 +795,8 @@
   }
  ],
  "stars": {
+  "kai-scheduler/KAI-Scheduler": 1700,
+  "microsoft/onnxruntime-genai": 11,
   "NVIDIA/auto-ontology": 20000,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
@@ -796,16 +816,15 @@
   "apple/swift-distributed-actors": 683,
   "NVIDIA/Personal-AI-Router": 1800,
   "NVIDIA-NeMo/Switchyard": 3900,
-  "NVIDIA-AI-Blueprints/llm-router": 364,
+  "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 185,
+  "microsoft/onnxruntime": 194,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 64000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
-  "microsoft/onnxruntime-genai": 9,
   "ml-explore/mlx-swift-lm": 903,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "google-ai-edge/LiteRT": 3700,
@@ -814,10 +833,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "totals": {
-  "merged": 50,
+  "merged": 51,
   "open": 31,
   "repos": 19,
   "stars": 177000,
-  "commits": 61
+  "commits": 62
  }
 }

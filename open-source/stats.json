@@ -1,10 +1,10 @@
 {
- "at": 1797403262743,
+ "at": 1797444520631,
  "items": [
   {
    "repo": "kai-scheduler/KAI-Scheduler",
    "number": 3013,
-   "title": "fix(operator): create a PodDisruptionBudget for podgroup-controller",
+   "title": "feat(operator): add a PodDisruptionBudget for podgroup-controller",
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3013",
    "created": "2026-12-16T01:08:53Z",
    "author": "sandeepvijayarao09",
@@ -98,7 +98,7 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/981",
    "created": "2026-12-09T01:03:06Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "merged"
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -116,7 +116,7 @@
    "url": "https://github.com/googleapis/mcp-toolbox/pull/4745",
    "created": "2026-12-08T16:45:35Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "merged"
   },
   {
    "repo": "apple/container",
@@ -314,7 +314,7 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/576",
    "created": "2026-11-19T18:11:33Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "merged"
   },
   {
    "repo": "apple/swift-collections",
@@ -796,7 +796,7 @@
  ],
  "stars": {
   "kai-scheduler/KAI-Scheduler": 1700,
-  "microsoft/onnxruntime-genai": 11,
+  "microsoft/onnxruntime-genai": 12,
   "NVIDIA/auto-ontology": 20000,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
@@ -804,9 +804,9 @@
   "swiftlang/swift-subprocess": 747,
   "apple/container": 52000,
   "apple/swift-collections": 4600,
-  "a2aproject/a2a-js": 664,
+  "a2aproject/a2a-js": 665,
   "a2aproject/a2a-python": 2300,
-  "google/mcp-security": 555,
+  "google/mcp-security": 554,
   "google/adk-go": 9100,
   "apple/containerization": 9100,
   "electrikmilk/cherri": 1700,
@@ -819,13 +819,13 @@
   "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 194,
+  "microsoft/onnxruntime": 201,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 64000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
-  "ml-explore/mlx-swift-lm": 903,
+  "ml-explore/mlx-swift-lm": 904,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "google-ai-edge/LiteRT": 3700,
   "ml-explore/mlx-swift": 2100,
@@ -833,10 +833,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "totals": {
-  "merged": 51,
-  "open": 31,
-  "repos": 19,
-  "stars": 177000,
-  "commits": 62
+  "merged": 54,
+  "open": 28,
+  "repos": 20,
+  "stars": 198000,
+  "commits": 65
  }
 }

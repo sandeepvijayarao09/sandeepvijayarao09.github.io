@@ -1,6 +1,132 @@
 {
- "at": 1797514237224,
+ "at": 1797534538470,
  "items": [
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3063,
+   "title": "docs(scheduler): document the subgrouporder plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3063",
+   "created": "2026-12-17T18:20:51Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3062,
+   "title": "docs(scheduler): document the podaffinity plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3062",
+   "created": "2026-12-17T18:20:49Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3061,
+   "title": "docs(scheduler): document the nodeassignment plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3061",
+   "created": "2026-12-17T18:20:46Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3060,
+   "title": "docs(scheduler): document the nodelocalgreedy plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3060",
+   "created": "2026-12-17T18:20:44Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3059,
+   "title": "docs(scheduler): document the multinodegang plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3059",
+   "created": "2026-12-17T18:20:41Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 542,
+   "title": "docs(streamer): add a runnable C example for the public C API",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/542",
+   "created": "2026-12-17T18:10:10Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 541,
+   "title": "docs: describe how a model load works, with a data-flow diagram",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/541",
+   "created": "2026-12-17T18:10:08Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 540,
+   "title": "docs: add a troubleshooting page organised by error message",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/540",
+   "created": "2026-12-17T18:10:06Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 539,
+   "title": "docs(examples): stream a safetensors file into a state_dict with key remapping",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/539",
+   "created": "2026-12-17T18:10:03Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 538,
+   "title": "feat(py): raise RunaiStreamerError with the native response code",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/538",
+   "created": "2026-12-17T18:04:08Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 537,
+   "title": "fix(streamer): return FileAccessError when a local directory cannot be listed",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/537",
+   "created": "2026-12-17T18:04:06Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 536,
+   "title": "fix(config): name the variable when the streamer configuration is rejected",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/536",
+   "created": "2026-12-17T18:04:03Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 535,
+   "title": "build(py): skip the torch download when torch 2.6 or later is installed",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/535",
+   "created": "2026-12-17T18:01:02Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 534,
+   "title": "test(common): unit tests for the untested common/ modules, and fix the three defects they find",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/534",
+   "created": "2026-12-17T17:59:46Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
   {
    "repo": "kai-scheduler/gpu-fractioning",
    "number": 215,
@@ -926,7 +1052,7 @@
    "url": "https://github.com/google-ai-edge/LiteRT/pull/11538",
    "created": "2026-11-04T02:26:47Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "closed"
   },
   {
    "repo": "RunanywhereAI/runanywhere-sdks",
@@ -993,11 +1119,11 @@
   }
  ],
  "stars": {
-  "kai-scheduler/gpu-fractioning": 62,
   "kai-scheduler/KAI-Scheduler": 1700,
   "dsx-ai-factory/model-streamer": 421,
+  "kai-scheduler/gpu-fractioning": 62,
   "ai-dynamo/grove": 302,
-  "microsoft/onnxruntime-genai": 12,
+  "microsoft/onnxruntime-genai": 13,
   "NVIDIA/auto-ontology": 20000,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
@@ -1007,7 +1133,7 @@
   "apple/swift-collections": 4600,
   "a2aproject/a2a-js": 665,
   "a2aproject/a2a-python": 2300,
-  "google/mcp-security": 556,
+  "google/mcp-security": 558,
   "google/adk-go": 9100,
   "apple/containerization": 9100,
   "electrikmilk/cherri": 1700,
@@ -1020,13 +1146,13 @@
   "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 207,
+  "microsoft/onnxruntime": 210,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 64000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
-  "ml-explore/mlx-swift-lm": 904,
+  "ml-explore/mlx-swift-lm": 905,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "google-ai-edge/LiteRT": 3700,
   "ml-explore/mlx-swift": 2100,
@@ -1035,7 +1161,7 @@
  },
  "totals": {
   "merged": 56,
-  "open": 48,
+  "open": 61,
   "repos": 21,
   "stars": 198000,
   "commits": 67

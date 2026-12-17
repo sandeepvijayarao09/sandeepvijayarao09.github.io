@@ -1,5 +1,5 @@
 {
- "at": 1797488258885,
+ "at": 1797514237224,
  "items": [
   {
    "repo": "kai-scheduler/gpu-fractioning",
@@ -197,7 +197,7 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/508",
    "created": "2026-12-16T18:25:25Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "merged"
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -1020,7 +1020,7 @@
   "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 202,
+  "microsoft/onnxruntime": 207,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 64000,
   "aurelio-labs/semantic-router": 4100,
@@ -1034,10 +1034,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "totals": {
-  "merged": 55,
-  "open": 49,
+  "merged": 56,
+  "open": 48,
   "repos": 21,
   "stars": 198000,
-  "commits": 66
+  "commits": 67
  }
 }

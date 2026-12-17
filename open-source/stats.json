@@ -1,6 +1,204 @@
 {
- "at": 1797444520631,
+ "at": 1797466939679,
  "items": [
+  {
+   "repo": "kai-scheduler/gpu-fractioning",
+   "number": 215,
+   "title": "docs: add a troubleshooting page for install and runtime problems",
+   "url": "https://github.com/kai-scheduler/gpu-fractioning/pull/215",
+   "created": "2026-12-16T20:26:01Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3033,
+   "title": "docs(scheduler): document the nodeavailability plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3033",
+   "created": "2026-12-16T20:25:36Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3031,
+   "title": "docs(scheduler): document the nominatednode plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3031",
+   "created": "2026-12-16T20:25:32Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3030,
+   "title": "docs(scheduler): document the gpusharingorder plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3030",
+   "created": "2026-12-16T20:25:28Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "kai-scheduler/KAI-Scheduler",
+   "number": 3029,
+   "title": "docs(scheduler): document the gpujoborder plugin",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3029",
+   "created": "2026-12-16T20:25:24Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 529,
+   "title": "docs(env-vars): document the S3 tuning, endpoint override, GCS anonymous and logging variables",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/529",
+   "created": "2026-12-16T20:23:31Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 528,
+   "title": "docs(py): state current behaviour in comments, without history or timings",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/528",
+   "created": "2026-12-16T20:22:14Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 527,
+   "title": "docs(examples): fix stream_chunks_from_file.ipynb for the FileStreamer API",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/527",
+   "created": "2026-12-16T20:20:47Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 526,
+   "title": "docs(s3): document S3Credentials and test that its two copies match",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/526",
+   "created": "2026-12-16T20:19:57Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 525,
+   "title": "fix(py): report native errors as text and point to the streamer log",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/525",
+   "created": "2026-12-16T20:16:44Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 524,
+   "title": "chore(py): clear the pyflakes findings and test the s3_utils helpers",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/524",
+   "created": "2026-12-16T20:15:13Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 523,
+   "title": "test(azure): add unit tests for the Azure credentials module",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/523",
+   "created": "2026-12-16T20:13:33Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 522,
+   "title": "test(safetensors): assert the tensor_names error messages",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/522",
+   "created": "2026-12-16T20:12:27Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 521,
+   "title": "fix(py): correct the get_tensors return type and use typing.Any in __exit__",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/521",
+   "created": "2026-12-16T20:10:51Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "ai-dynamo/grove",
+   "number": 1092,
+   "title": "test(scheduler): cover the Volcano backend helper branches",
+   "url": "https://github.com/ai-dynamo/grove/pull/1092",
+   "created": "2026-12-16T19:30:19Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "ai-dynamo/grove",
+   "number": 1091,
+   "title": "test(scheduler): add table tests for the LPX selection package",
+   "url": "https://github.com/ai-dynamo/grove/pull/1091",
+   "created": "2026-12-16T19:30:16Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "ai-dynamo/grove",
+   "number": 1090,
+   "title": "fix(webhook): report only the reason when a scheduler backend rejects a PodCliqueSet",
+   "url": "https://github.com/ai-dynamo/grove/pull/1090",
+   "created": "2026-12-16T19:30:13Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "ai-dynamo/grove",
+   "number": 1089,
+   "title": "test(scheduler): cover Kueue Topology sync and drift detection",
+   "url": "https://github.com/ai-dynamo/grove/pull/1089",
+   "created": "2026-12-16T19:30:10Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "ai-dynamo/grove",
+   "number": 1088,
+   "title": "refactor(scheduler): build backends from a constructor table",
+   "url": "https://github.com/ai-dynamo/grove/pull/1088",
+   "created": "2026-12-16T19:30:06Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 514,
+   "title": "perf(azure): download pull_files blobs concurrently",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/514",
+   "created": "2026-12-16T19:16:58Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 509,
+   "title": "fix(safetensors): sort list_safetensors results and escape the directory name",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/509",
+   "created": "2026-12-16T18:25:29Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged"
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 508,
+   "title": "perf(assigner): spread whole blocks evenly across workers",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/508",
+   "created": "2026-12-16T18:25:25Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
    "number": 3013,
@@ -795,7 +993,10 @@
   }
  ],
  "stars": {
+  "kai-scheduler/gpu-fractioning": 62,
   "kai-scheduler/KAI-Scheduler": 1700,
+  "dsx-ai-factory/model-streamer": 421,
+  "ai-dynamo/grove": 302,
   "microsoft/onnxruntime-genai": 12,
   "NVIDIA/auto-ontology": 20000,
   "googleapis/mcp-toolbox": 17000,
@@ -806,7 +1007,7 @@
   "apple/swift-collections": 4600,
   "a2aproject/a2a-js": 665,
   "a2aproject/a2a-python": 2300,
-  "google/mcp-security": 554,
+  "google/mcp-security": 556,
   "google/adk-go": 9100,
   "apple/containerization": 9100,
   "electrikmilk/cherri": 1700,
@@ -833,10 +1034,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "totals": {
-  "merged": 54,
-  "open": 28,
-  "repos": 20,
+  "merged": 55,
+  "open": 49,
+  "repos": 21,
   "stars": 198000,
-  "commits": 65
+  "commits": 66
  }
 }

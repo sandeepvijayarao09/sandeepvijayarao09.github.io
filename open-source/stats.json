@@ -1,6 +1,48 @@
 {
- "at": 1797611076508,
+ "at": 1797626627179,
  "items": [
+  {
+   "repo": "kai-scheduler/kai-resource-management",
+   "number": 273,
+   "title": "docs: add a ManagedNodesConfig section to the troubleshooting guide",
+   "url": "https://github.com/kai-scheduler/kai-resource-management/pull/273",
+   "created": "2026-12-18T18:41:40Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 148,
+   "deletions": 0,
+   "files": 1
+  },
+  {
+   "repo": "dsx-ai-factory/model-streamer",
+   "number": 544,
+   "title": "fix(mock): read files_to_tensors_metadata and total_size from the real streamer",
+   "url": "https://github.com/dsx-ai-factory/model-streamer/pull/544",
+   "created": "2026-12-18T18:14:42Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 38,
+   "deletions": 5,
+   "files": 2
+  },
+  {
+   "repo": "apple/coreai-models",
+   "number": 640,
+   "title": "ToolCallParser: keep out-of-range decimal arguments as strings instead of crashing",
+   "url": "https://github.com/apple/coreai-models/pull/640",
+   "created": "2026-12-18T17:42:14Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 33,
+   "deletions": 1,
+   "files": 3
+  },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
    "number": 3063,
@@ -879,9 +921,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 917,
-   "deletions": 11,
-   "files": 7
+   "additions": 1079,
+   "deletions": 20,
+   "files": 8
   },
   {
    "repo": "apple/containerization",
@@ -1740,6 +1782,15 @@
  ],
  "issues": [
   {
+   "repo": "kai-scheduler/kai-resource-management",
+   "number": 274,
+   "title": "Cordon on a node waiting for exclusion is undone by the node pool reconcile",
+   "url": "https://github.com/kai-scheduler/kai-resource-management/issues/274",
+   "created": "2026-12-18T18:46:04Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
    "repo": "google-ai-edge/LiteRT",
    "number": 13343,
    "title": "MAXIMUM/MINIMUM and SELECT kernels skip the same-scale quantization check that CONCATENATION and PACK enforce",
@@ -1822,8 +1873,10 @@
   }
  ],
  "stars": {
-  "kai-scheduler/KAI-Scheduler": 1700,
+  "kai-scheduler/kai-resource-management": 49,
   "dsx-ai-factory/model-streamer": 421,
+  "apple/coreai-models": 2400,
+  "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 63,
   "ai-dynamo/grove": 302,
   "microsoft/onnxruntime-genai": 13,
@@ -1849,13 +1902,13 @@
   "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 218,
+  "microsoft/onnxruntime": 220,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 64000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
-  "ml-explore/mlx-swift-lm": 905,
+  "ml-explore/mlx-swift-lm": 906,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "google-ai-edge/LiteRT": 3700,
   "ml-explore/mlx-swift": 2100,
@@ -1863,8 +1916,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "languages": {
-  "kai-scheduler/KAI-Scheduler": "Go",
+  "kai-scheduler/kai-resource-management": "Go",
   "dsx-ai-factory/model-streamer": "C++",
+  "apple/coreai-models": "Swift",
+  "kai-scheduler/KAI-Scheduler": "Go",
   "kai-scheduler/gpu-fractioning": "Go",
   "ai-dynamo/grove": "Go",
   "microsoft/onnxruntime-genai": "C++",
@@ -1905,7 +1960,7 @@
  },
  "totals": {
   "merged": 56,
-  "open": 61,
+  "open": 64,
   "repos": 21,
   "stars": 198000,
   "commits": 67

@@ -1359,9 +1359,20 @@ pre, table { max-width: 100%; }
 }
 
 @media (max-width: 360px) {
-  .nav-inner { gap: 0.5rem; }
-  .nav-end { gap: 0.35rem; }
-  .nav nav { gap: 0.6rem; }
-  .nav nav a { font-size: 0.8rem; }
+  .nav-inner { gap: 0.4rem; }
+  .nav-end { gap: 0.3rem; }
+  .nav nav { gap: 0.5rem; }
+  .nav nav a { font-size: 0.76rem; }
+  .nav-name { font-size: 0.86rem; }
   .theme-toggle { width: 2rem; height: 2rem; margin-right: -0.25rem; }
 }
+
+/* ---------- blog ---------- */
+.blog-list { display: grid; gap: 1.25rem; padding-block: 1rem var(--section); }
+.blog-list > .blog-card { max-width: 52rem; }
+.blog-card { display: block; }
+.blog-date { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); letter-spacing: 0.02em; margin-bottom: 0.6rem; }
+.blog-title { font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 0.7rem; color: var(--text); }
+.blog-card p:not(.blog-date) { color: var(--muted); }
+.blog-card .card-link-hint { display: inline-block; margin-top: 1.1rem; }
+.blog-post .case-list { margin-top: 1rem; }

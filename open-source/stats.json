@@ -1,5 +1,5 @@
 {
- "at": 1797561063525,
+ "at": 1797573798835,
  "items": [
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -8,7 +8,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3063",
    "created": "2026-12-17T18:20:51Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 83,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -17,7 +22,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3062",
    "created": "2026-12-17T18:20:49Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 99,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -26,7 +36,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3061",
    "created": "2026-12-17T18:20:46Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 114,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -35,7 +50,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3060",
    "created": "2026-12-17T18:20:44Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 97,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -44,7 +64,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3059",
    "created": "2026-12-17T18:20:41Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 100,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -53,7 +78,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/542",
    "created": "2026-12-17T18:10:10Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 443,
+   "deletions": 0,
+   "files": 5
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -62,7 +92,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/541",
    "created": "2026-12-17T18:10:08Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 83,
+   "deletions": 0,
+   "files": 1
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -71,7 +106,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/540",
    "created": "2026-12-17T18:10:06Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 202,
+   "deletions": 0,
+   "files": 4
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -80,7 +120,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/539",
    "created": "2026-12-17T18:10:03Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 97,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -89,7 +134,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/538",
    "created": "2026-12-17T18:04:08Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 198,
+   "deletions": 46,
+   "files": 6
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -98,7 +148,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/537",
    "created": "2026-12-17T18:04:06Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 127,
+   "deletions": 10,
+   "files": 4
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -107,7 +162,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/536",
    "created": "2026-12-17T18:04:03Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 214,
+   "deletions": 30,
+   "files": 9
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -116,7 +176,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/535",
    "created": "2026-12-17T18:01:02Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 13,
+   "deletions": 4,
+   "files": 1
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -125,7 +190,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/534",
    "created": "2026-12-17T17:59:46Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 473,
+   "deletions": 11,
+   "files": 15
   },
   {
    "repo": "kai-scheduler/gpu-fractioning",
@@ -134,7 +204,12 @@
    "url": "https://github.com/kai-scheduler/gpu-fractioning/pull/215",
    "created": "2026-12-16T20:26:01Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 336,
+   "deletions": 0,
+   "files": 3
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -143,7 +218,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3033",
    "created": "2026-12-16T20:25:36Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 82,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -152,7 +232,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3031",
    "created": "2026-12-16T20:25:32Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 73,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -161,7 +246,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3030",
    "created": "2026-12-16T20:25:28Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 91,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -170,7 +260,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3029",
    "created": "2026-12-16T20:25:24Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 70,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -179,7 +274,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/529",
    "created": "2026-12-16T20:23:31Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 148,
+   "deletions": 0,
+   "files": 1
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -188,7 +288,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/528",
    "created": "2026-12-16T20:22:14Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 54,
+   "deletions": 53,
+   "files": 6
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -197,7 +302,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/527",
    "created": "2026-12-16T20:20:47Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 18,
+   "deletions": 15,
+   "files": 1
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -206,7 +316,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/526",
    "created": "2026-12-16T20:19:57Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 88,
+   "deletions": 0,
+   "files": 4
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -215,7 +330,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/525",
    "created": "2026-12-16T20:16:44Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 147,
+   "deletions": 9,
+   "files": 4
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -224,7 +344,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/524",
    "created": "2026-12-16T20:15:13Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 133,
+   "deletions": 18,
+   "files": 11
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -233,7 +358,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/523",
    "created": "2026-12-16T20:13:33Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 145,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -242,7 +372,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/522",
    "created": "2026-12-16T20:12:27Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 49,
+   "deletions": 2,
+   "files": 1
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -251,7 +386,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/521",
    "created": "2026-12-16T20:10:51Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 9,
+   "deletions": 6,
+   "files": 3
   },
   {
    "repo": "ai-dynamo/grove",
@@ -260,7 +400,12 @@
    "url": "https://github.com/ai-dynamo/grove/pull/1092",
    "created": "2026-12-16T19:30:19Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 195,
+   "deletions": 0,
+   "files": 1
   },
   {
    "repo": "ai-dynamo/grove",
@@ -269,7 +414,12 @@
    "url": "https://github.com/ai-dynamo/grove/pull/1091",
    "created": "2026-12-16T19:30:16Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 228,
+   "deletions": 0,
+   "files": 1
   },
   {
    "repo": "ai-dynamo/grove",
@@ -278,7 +428,12 @@
    "url": "https://github.com/ai-dynamo/grove/pull/1090",
    "created": "2026-12-16T19:30:13Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 53,
+   "deletions": 2,
+   "files": 2
   },
   {
    "repo": "ai-dynamo/grove",
@@ -287,7 +442,12 @@
    "url": "https://github.com/ai-dynamo/grove/pull/1089",
    "created": "2026-12-16T19:30:10Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 210,
+   "deletions": 0,
+   "files": 1
   },
   {
    "repo": "ai-dynamo/grove",
@@ -296,7 +456,12 @@
    "url": "https://github.com/ai-dynamo/grove/pull/1088",
    "created": "2026-12-16T19:30:06Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 53,
+   "deletions": 21,
+   "files": 2
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -305,7 +470,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/514",
    "created": "2026-12-16T19:16:58Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 148,
+   "deletions": 8,
+   "files": 2
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -314,7 +484,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/509",
    "created": "2026-12-16T18:25:29Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-16T20:15:23Z",
+   "draft": false,
+   "additions": 63,
+   "deletions": 4,
+   "files": 2
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -323,7 +498,12 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/508",
    "created": "2026-12-16T18:25:25Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-17T08:09:59Z",
+   "draft": false,
+   "additions": 119,
+   "deletions": 7,
+   "files": 3
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -332,7 +512,12 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3013",
    "created": "2026-12-16T01:08:53Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 226,
+   "deletions": 7,
+   "files": 9
   },
   {
    "repo": "microsoft/onnxruntime-genai",
@@ -341,7 +526,12 @@
    "url": "https://github.com/microsoft/onnxruntime-genai/pull/3071",
    "created": "2026-12-15T19:50:57Z",
    "author": "sandeepvijayarao09",
-   "state": "closed"
+   "state": "closed",
+   "closed": "2026-12-15T19:51:51Z",
+   "draft": false,
+   "additions": 92,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -350,7 +540,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/1031",
    "created": "2026-12-13T02:00:56Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 361,
+   "deletions": 16,
+   "files": 5
   },
   {
    "repo": "googleapis/mcp-toolbox",
@@ -359,7 +554,12 @@
    "url": "https://github.com/googleapis/mcp-toolbox/pull/4772",
    "created": "2026-12-10T08:32:34Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-15T22:33:07Z",
+   "draft": false,
+   "additions": 21,
+   "deletions": 1,
+   "files": 1
   },
   {
    "repo": "a2aproject/A2A",
@@ -368,7 +568,12 @@
    "url": "https://github.com/a2aproject/A2A/pull/2597",
    "created": "2026-12-10T08:31:28Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 8,
+   "deletions": 8,
+   "files": 2
   },
   {
    "repo": "google/agentmesh",
@@ -377,7 +582,12 @@
    "url": "https://github.com/google/agentmesh/pull/1059",
    "created": "2026-12-09T18:39:07Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-10T10:39:13Z",
+   "draft": false,
+   "additions": 91,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "google/agentmesh",
@@ -386,7 +596,12 @@
    "url": "https://github.com/google/agentmesh/pull/1058",
    "created": "2026-12-09T18:20:49Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-10T10:41:34Z",
+   "draft": false,
+   "additions": 93,
+   "deletions": 2,
+   "files": 2
   },
   {
    "repo": "google/agentmesh",
@@ -395,7 +610,12 @@
    "url": "https://github.com/google/agentmesh/pull/1055",
    "created": "2026-12-09T09:44:40Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-09T10:09:50Z",
+   "draft": false,
+   "additions": 86,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -404,7 +624,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/406",
    "created": "2026-12-09T04:35:43Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 62,
+   "deletions": 9,
+   "files": 2
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -413,7 +638,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/405",
    "created": "2026-12-09T01:25:01Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 74,
+   "deletions": 6,
+   "files": 3
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -422,7 +652,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/981",
    "created": "2026-12-09T01:03:06Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-16T08:01:49Z",
+   "draft": false,
+   "additions": 1061,
+   "deletions": 29,
+   "files": 9
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -431,7 +666,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/404",
    "created": "2026-12-08T18:29:26Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-08T22:08:24Z",
+   "draft": false,
+   "additions": 45,
+   "deletions": 5,
+   "files": 2
   },
   {
    "repo": "googleapis/mcp-toolbox",
@@ -440,7 +680,12 @@
    "url": "https://github.com/googleapis/mcp-toolbox/pull/4745",
    "created": "2026-12-08T16:45:35Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-16T14:40:54Z",
+   "draft": false,
+   "additions": 152,
+   "deletions": 19,
+   "files": 4
   },
   {
    "repo": "apple/container",
@@ -449,7 +694,12 @@
    "url": "https://github.com/apple/container/pull/2613",
    "created": "2026-12-08T04:04:38Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 56,
+   "deletions": 22,
+   "files": 4
   },
   {
    "repo": "googleapis/mcp-toolbox",
@@ -458,7 +708,12 @@
    "url": "https://github.com/googleapis/mcp-toolbox/pull/4718",
    "created": "2026-12-06T10:52:14Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 100,
+   "deletions": 3,
+   "files": 3
   },
   {
    "repo": "googleapis/mcp-toolbox",
@@ -467,7 +722,12 @@
    "url": "https://github.com/googleapis/mcp-toolbox/pull/4717",
    "created": "2026-12-06T10:52:04Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-10T22:20:06Z",
+   "draft": false,
+   "additions": 110,
+   "deletions": 14,
+   "files": 4
   },
   {
    "repo": "google/agentmesh",
@@ -476,7 +736,12 @@
    "url": "https://github.com/google/agentmesh/pull/1021",
    "created": "2026-12-06T10:51:31Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-06T19:39:03Z",
+   "draft": false,
+   "additions": 130,
+   "deletions": 0,
+   "files": 3
   },
   {
    "repo": "apple/swift-collections",
@@ -485,7 +750,12 @@
    "url": "https://github.com/apple/swift-collections/pull/893",
    "created": "2026-12-06T10:43:42Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-12T01:40:13Z",
+   "draft": false,
+   "additions": 470,
+   "deletions": 0,
+   "files": 1
   },
   {
    "repo": "a2aproject/a2a-js",
@@ -494,7 +764,12 @@
    "url": "https://github.com/a2aproject/a2a-js/pull/859",
    "created": "2026-12-06T10:33:20Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 68,
+   "deletions": 4,
+   "files": 2
   },
   {
    "repo": "a2aproject/a2a-python",
@@ -503,7 +778,12 @@
    "url": "https://github.com/a2aproject/a2a-python/pull/1598",
    "created": "2026-12-06T10:33:10Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 170,
+   "deletions": 27,
+   "files": 2
   },
   {
    "repo": "google/mcp-security",
@@ -512,7 +792,12 @@
    "url": "https://github.com/google/mcp-security/pull/368",
    "created": "2026-12-06T10:33:08Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-09T15:59:16Z",
+   "draft": false,
+   "additions": 121,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -521,7 +806,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/402",
    "created": "2026-12-05T00:11:41Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-07T20:55:35Z",
+   "draft": false,
+   "additions": 5,
+   "deletions": 1,
+   "files": 1
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -530,7 +820,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/401",
    "created": "2026-12-05T00:07:05Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-07T21:26:50Z",
+   "draft": false,
+   "additions": 84,
+   "deletions": 3,
+   "files": 2
   },
   {
    "repo": "google/adk-go",
@@ -539,7 +834,12 @@
    "url": "https://github.com/google/adk-go/pull/2797",
    "created": "2026-12-05T00:05:13Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 435,
+   "deletions": 4,
+   "files": 3
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -548,7 +848,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/400",
    "created": "2026-12-01T20:20:48Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-09T03:39:48Z",
+   "draft": false,
+   "additions": 3,
+   "deletions": 1,
+   "files": 1
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -557,7 +862,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/399",
    "created": "2026-12-01T20:20:45Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-05T00:59:41Z",
+   "draft": false,
+   "additions": 81,
+   "deletions": 13,
+   "files": 2
   },
   {
    "repo": "google/adk-go",
@@ -566,7 +876,12 @@
    "url": "https://github.com/google/adk-go/pull/2732",
    "created": "2026-12-01T05:45:24Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 999,
+   "deletions": 14,
+   "files": 7
   },
   {
    "repo": "apple/containerization",
@@ -575,7 +890,12 @@
    "url": "https://github.com/apple/containerization/pull/1033",
    "created": "2026-11-26T22:02:38Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 114,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "google/adk-go",
@@ -584,7 +904,12 @@
    "url": "https://github.com/google/adk-go/pull/2487",
    "created": "2026-11-24T07:51:20Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-25T09:15:33Z",
+   "draft": false,
+   "additions": 373,
+   "deletions": 39,
+   "files": 4
   },
   {
    "repo": "google/adk-go",
@@ -593,7 +918,12 @@
    "url": "https://github.com/google/adk-go/pull/2485",
    "created": "2026-11-24T03:56:08Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-04T11:28:14Z",
+   "draft": false,
+   "additions": 551,
+   "deletions": 17,
+   "files": 2
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -602,7 +932,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/648",
    "created": "2026-11-24T03:20:06Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 82,
+   "deletions": 15,
+   "files": 5
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -611,7 +946,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/396",
    "created": "2026-11-19T20:11:55Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-03T19:53:37Z",
+   "draft": false,
+   "additions": 106,
+   "deletions": 22,
+   "files": 2
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -620,7 +960,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/395",
    "created": "2026-11-19T18:11:40Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-05T01:00:12Z",
+   "draft": false,
+   "additions": 110,
+   "deletions": 2,
+   "files": 2
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -629,7 +974,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/577",
    "created": "2026-11-19T18:11:37Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 69,
+   "deletions": 24,
+   "files": 2
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -638,7 +988,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/576",
    "created": "2026-11-19T18:11:33Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-16T12:47:45Z",
+   "draft": false,
+   "additions": 581,
+   "deletions": 120,
+   "files": 6
   },
   {
    "repo": "apple/swift-collections",
@@ -647,7 +1002,12 @@
    "url": "https://github.com/apple/swift-collections/pull/871",
    "created": "2026-11-18T21:40:07Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-12T01:46:05Z",
+   "draft": false,
+   "additions": 47,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -656,7 +1016,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/394",
    "created": "2026-11-18T05:56:38Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-05T01:00:43Z",
+   "draft": false,
+   "additions": 74,
+   "deletions": 3,
+   "files": 5
   },
   {
    "repo": "electrikmilk/cherri",
@@ -665,7 +1030,12 @@
    "url": "https://github.com/electrikmilk/cherri/pull/244",
    "created": "2026-11-17T03:45:05Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-21T02:49:37Z",
+   "draft": false,
+   "additions": 5,
+   "deletions": 2,
+   "files": 1
   },
   {
    "repo": "apple/swift-collections",
@@ -674,7 +1044,12 @@
    "url": "https://github.com/apple/swift-collections/pull/859",
    "created": "2026-11-17T03:05:02Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-12T01:34:41Z",
+   "draft": false,
+   "additions": 57,
+   "deletions": 10,
+   "files": 3
   },
   {
    "repo": "apple/swift-collections",
@@ -683,7 +1058,12 @@
    "url": "https://github.com/apple/swift-collections/pull/858",
    "created": "2026-11-17T03:04:59Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-18T20:07:46Z",
+   "draft": false,
+   "additions": 83,
+   "deletions": 1,
+   "files": 4
   },
   {
    "repo": "huggingface/swift-jinja",
@@ -692,7 +1072,12 @@
    "url": "https://github.com/huggingface/swift-jinja/pull/112",
    "created": "2026-11-16T22:51:08Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-17T12:34:56Z",
+   "draft": false,
+   "additions": 50,
+   "deletions": 2,
+   "files": 3
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -701,7 +1086,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/540",
    "created": "2026-11-16T21:07:20Z",
    "author": "sandeepvijayarao09",
-   "state": "closed"
+   "state": "closed",
+   "closed": "2026-11-24T10:02:13Z",
+   "draft": false,
+   "additions": 22,
+   "deletions": 0,
+   "files": 3
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -710,7 +1100,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/539",
    "created": "2026-11-16T19:47:11Z",
    "author": "sandeepvijayarao09",
-   "state": "closed"
+   "state": "closed",
+   "closed": "2026-11-24T10:06:15Z",
+   "draft": false,
+   "additions": 15,
+   "deletions": 2,
+   "files": 2
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -719,7 +1114,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/538",
    "created": "2026-11-16T19:47:09Z",
    "author": "sandeepvijayarao09",
-   "state": "closed"
+   "state": "closed",
+   "closed": "2026-11-24T12:05:35Z",
+   "draft": false,
+   "additions": 228,
+   "deletions": 12,
+   "files": 2
   },
   {
    "repo": "apple/coremltools",
@@ -728,7 +1128,12 @@
    "url": "https://github.com/apple/coremltools/pull/2919",
    "created": "2026-11-11T08:52:45Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 43,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "apple/swift-collections",
@@ -737,7 +1142,12 @@
    "url": "https://github.com/apple/swift-collections/pull/848",
    "created": "2026-11-11T08:52:42Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-21T22:50:20Z",
+   "draft": false,
+   "additions": 129,
+   "deletions": 15,
+   "files": 4
   },
   {
    "repo": "apple/swift-collections",
@@ -746,7 +1156,12 @@
    "url": "https://github.com/apple/swift-collections/pull/847",
    "created": "2026-11-11T08:52:40Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-16T22:06:28Z",
+   "draft": false,
+   "additions": 41,
+   "deletions": 1,
+   "files": 3
   },
   {
    "repo": "apple/swift-collections",
@@ -755,7 +1170,12 @@
    "url": "https://github.com/apple/swift-collections/pull/846",
    "created": "2026-11-11T08:17:00Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-16T22:27:25Z",
+   "draft": false,
+   "additions": 46,
+   "deletions": 2,
+   "files": 4
   },
   {
    "repo": "apple/swift-collections",
@@ -764,7 +1184,12 @@
    "url": "https://github.com/apple/swift-collections/pull/839",
    "created": "2026-11-06T03:20:37Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-06T22:33:31Z",
+   "draft": false,
+   "additions": 326,
+   "deletions": 0,
+   "files": 1
   },
   {
    "repo": "apple/swift-collections",
@@ -773,7 +1198,12 @@
    "url": "https://github.com/apple/swift-collections/pull/838",
    "created": "2026-11-06T03:20:34Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-06T22:02:59Z",
+   "draft": false,
+   "additions": 22,
+   "deletions": 8,
+   "files": 2
   },
   {
    "repo": "apple/swift-collections",
@@ -782,7 +1212,12 @@
    "url": "https://github.com/apple/swift-collections/pull/837",
    "created": "2026-11-06T03:20:31Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-06T22:33:12Z",
+   "draft": false,
+   "additions": 445,
+   "deletions": 0,
+   "files": 1
   },
   {
    "repo": "apple/coremltools",
@@ -791,7 +1226,12 @@
    "url": "https://github.com/apple/coremltools/pull/2915",
    "created": "2026-11-06T03:20:28Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 67,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "apple/swift-collections",
@@ -800,7 +1240,12 @@
    "url": "https://github.com/apple/swift-collections/pull/836",
    "created": "2026-11-06T01:56:23Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-06T02:50:37Z",
+   "draft": false,
+   "additions": 50,
+   "deletions": 1,
+   "files": 3
   },
   {
    "repo": "apple/swift-collections",
@@ -809,7 +1254,12 @@
    "url": "https://github.com/apple/swift-collections/pull/835",
    "created": "2026-11-06T01:56:21Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-06T02:30:15Z",
+   "draft": false,
+   "additions": 58,
+   "deletions": 6,
+   "files": 4
   },
   {
    "repo": "apple/swift-numerics",
@@ -818,7 +1268,12 @@
    "url": "https://github.com/apple/swift-numerics/pull/363",
    "created": "2026-11-05T23:56:01Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 73,
+   "deletions": 54,
+   "files": 55
   },
   {
    "repo": "apple/swift-distributed-actors",
@@ -827,7 +1282,12 @@
    "url": "https://github.com/apple/swift-distributed-actors/pull/1251",
    "created": "2026-11-05T23:55:58Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 44,
+   "deletions": 4,
+   "files": 2
   },
   {
    "repo": "NVIDIA/Personal-AI-Router",
@@ -836,7 +1296,12 @@
    "url": "https://github.com/NVIDIA/Personal-AI-Router/pull/199",
    "created": "2026-11-05T23:54:20Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-16T20:49:19Z",
+   "draft": false,
+   "additions": 39,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "NVIDIA-NeMo/Switchyard",
@@ -845,7 +1310,12 @@
    "url": "https://github.com/NVIDIA-NeMo/Switchyard/pull/1240",
    "created": "2026-11-05T23:35:50Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 47,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "NVIDIA-AI-Blueprints/llm-router",
@@ -854,7 +1324,12 @@
    "url": "https://github.com/NVIDIA-AI-Blueprints/llm-router/pull/39",
    "created": "2026-11-05T20:31:16Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 65,
+   "deletions": 5,
+   "files": 2
   },
   {
    "repo": "apple/swift-distributed-actors",
@@ -863,7 +1338,12 @@
    "url": "https://github.com/apple/swift-distributed-actors/pull/1250",
    "created": "2026-11-05T16:14:17Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 35,
+   "deletions": 4,
+   "files": 2
   },
   {
    "repo": "apple/swift-collections",
@@ -872,7 +1352,12 @@
    "url": "https://github.com/apple/swift-collections/pull/831",
    "created": "2026-11-05T15:58:03Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-05T22:13:02Z",
+   "draft": false,
+   "additions": 76,
+   "deletions": 47,
+   "files": 11
   },
   {
    "repo": "BerriAI/litellm",
@@ -881,7 +1366,12 @@
    "url": "https://github.com/BerriAI/litellm/pull/50193",
    "created": "2026-11-05T08:07:18Z",
    "author": "mlzerotoheroyoutube",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 118,
+   "deletions": 8,
+   "files": 2
   },
   {
    "repo": "Arize-ai/phoenix",
@@ -890,7 +1380,12 @@
    "url": "https://github.com/Arize-ai/phoenix/pull/17661",
    "created": "2026-11-05T07:39:38Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-03T23:41:48Z",
+   "draft": false,
+   "additions": 54,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "apple/coremltools",
@@ -899,7 +1394,12 @@
    "url": "https://github.com/apple/coremltools/pull/2914",
    "created": "2026-11-05T05:29:41Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 76,
+   "deletions": 7,
+   "files": 2
   },
   {
    "repo": "microsoft/onnxruntime",
@@ -908,7 +1408,12 @@
    "url": "https://github.com/microsoft/onnxruntime/pull/33911",
    "created": "2026-11-05T05:05:26Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 92,
+   "deletions": 16,
+   "files": 2
   },
   {
    "repo": "tensorflow/tflite-micro",
@@ -917,7 +1422,12 @@
    "url": "https://github.com/tensorflow/tflite-micro/pull/3973",
    "created": "2026-11-05T05:03:33Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-05T22:47:19Z",
+   "draft": false,
+   "additions": 28,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -926,7 +1436,12 @@
    "url": "https://github.com/swiftlang/swift-subprocess/pull/391",
    "created": "2026-11-05T05:03:31Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-01T07:53:16Z",
+   "draft": false,
+   "additions": 35,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "keras-team/keras",
@@ -935,7 +1450,12 @@
    "url": "https://github.com/keras-team/keras/pull/24159",
    "created": "2026-11-05T05:03:29Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-17T18:47:12Z",
+   "draft": false,
+   "additions": 20,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -944,7 +1464,12 @@
    "url": "https://github.com/NVIDIA/auto-ontology/pull/419",
    "created": "2026-11-05T04:27:26Z",
    "author": "sandeepvijayarao09",
-   "state": "closed"
+   "state": "closed",
+   "closed": "2026-11-19T13:58:06Z",
+   "draft": false,
+   "additions": 15888,
+   "deletions": 24875,
+   "files": 221
   },
   {
    "repo": "aurelio-labs/semantic-router",
@@ -953,7 +1478,12 @@
    "url": "https://github.com/aurelio-labs/semantic-router/pull/827",
    "created": "2026-11-05T03:31:59Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-09T02:32:53Z",
+   "draft": false,
+   "additions": 25,
+   "deletions": 6,
+   "files": 2
   },
   {
    "repo": "google-ai-edge/litert-torch",
@@ -962,7 +1492,12 @@
    "url": "https://github.com/google-ai-edge/litert-torch/pull/1437",
    "created": "2026-11-05T03:30:21Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 59,
+   "deletions": 0,
+   "files": 2
   },
   {
    "repo": "apple/swift-collections",
@@ -971,7 +1506,12 @@
    "url": "https://github.com/apple/swift-collections/pull/829",
    "created": "2026-11-05T03:29:13Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-05T21:57:08Z",
+   "draft": false,
+   "additions": 29,
+   "deletions": 13,
+   "files": 2
   },
   {
    "repo": "argmaxinc/argmax-oss-swift",
@@ -980,7 +1520,12 @@
    "url": "https://github.com/argmaxinc/argmax-oss-swift/pull/561",
    "created": "2026-11-04T23:28:17Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-12-11T06:14:26Z",
+   "draft": false,
+   "additions": 47,
+   "deletions": 7,
+   "files": 3
   },
   {
    "repo": "microsoft/onnxruntime-genai",
@@ -989,7 +1534,12 @@
    "url": "https://github.com/microsoft/onnxruntime-genai/pull/2869",
    "created": "2026-11-04T23:27:12Z",
    "author": "sandeepvijayarao09",
-   "state": "closed"
+   "state": "closed",
+   "closed": "2026-12-15T06:27:48Z",
+   "draft": false,
+   "additions": 92,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "ml-explore/mlx-swift-lm",
@@ -998,7 +1548,12 @@
    "url": "https://github.com/ml-explore/mlx-swift-lm/pull/764",
    "created": "2026-11-04T08:20:34Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-16T23:45:21Z",
+   "draft": false,
+   "additions": 119,
+   "deletions": 14,
+   "files": 3
   },
   {
    "repo": "microsoft/onnxruntime",
@@ -1007,7 +1562,12 @@
    "url": "https://github.com/microsoft/onnxruntime/pull/33860",
    "created": "2026-11-04T08:19:28Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 132,
+   "deletions": 2,
+   "files": 3
   },
   {
    "repo": "BerriAI/litellm",
@@ -1016,7 +1576,12 @@
    "url": "https://github.com/BerriAI/litellm/pull/50027",
    "created": "2026-11-04T08:18:12Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 114,
+   "deletions": 10,
+   "files": 3
   },
   {
    "repo": "RunanywhereAI/runanywhere-sdks",
@@ -1025,7 +1590,12 @@
    "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1265",
    "created": "2026-11-04T05:55:03Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-04T07:33:12Z",
+   "draft": false,
+   "additions": 40,
+   "deletions": 40,
+   "files": 8
   },
   {
    "repo": "RunanywhereAI/runanywhere-sdks",
@@ -1034,7 +1604,12 @@
    "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1264",
    "created": "2026-11-04T05:54:12Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-04T08:00:01Z",
+   "draft": false,
+   "additions": 72,
+   "deletions": 5,
+   "files": 5
   },
   {
    "repo": "RunanywhereAI/runanywhere-sdks",
@@ -1043,7 +1618,12 @@
    "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1261",
    "created": "2026-11-04T03:11:34Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-04T04:53:30Z",
+   "draft": false,
+   "additions": 71,
+   "deletions": 27,
+   "files": 7
   },
   {
    "repo": "google-ai-edge/LiteRT",
@@ -1052,7 +1632,12 @@
    "url": "https://github.com/google-ai-edge/LiteRT/pull/11538",
    "created": "2026-11-04T02:26:47Z",
    "author": "sandeepvijayarao09",
-   "state": "closed"
+   "state": "closed",
+   "closed": "2026-12-17T18:12:32Z",
+   "draft": false,
+   "additions": 113,
+   "deletions": 8,
+   "files": 2
   },
   {
    "repo": "RunanywhereAI/runanywhere-sdks",
@@ -1061,7 +1646,12 @@
    "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1260",
    "created": "2026-11-04T02:15:36Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-04T05:01:16Z",
+   "draft": false,
+   "additions": 26,
+   "deletions": 18,
+   "files": 3
   },
   {
    "repo": "ml-explore/mlx-swift",
@@ -1070,7 +1660,12 @@
    "url": "https://github.com/ml-explore/mlx-swift/pull/522",
    "created": "2026-11-03T19:57:50Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-17T23:25:27Z",
+   "draft": false,
+   "additions": 27,
+   "deletions": 1,
+   "files": 2
   },
   {
    "repo": "RunanywhereAI/runanywhere-sdks",
@@ -1079,7 +1674,12 @@
    "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1256",
    "created": "2026-11-03T19:18:37Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-03T22:15:37Z",
+   "draft": false,
+   "additions": 19,
+   "deletions": 3,
+   "files": 1
   },
   {
    "repo": "huggingface/diffusers",
@@ -1088,7 +1688,12 @@
    "url": "https://github.com/huggingface/diffusers/pull/15174",
    "created": "2026-11-03T19:09:44Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-04T07:09:35Z",
+   "draft": false,
+   "additions": 21,
+   "deletions": 21,
+   "files": 15
   },
   {
    "repo": "RunanywhereAI/runanywhere-sdks",
@@ -1097,7 +1702,12 @@
    "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1238",
    "created": "2026-11-03T07:33:01Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-04T02:10:13Z",
+   "draft": false,
+   "additions": 27,
+   "deletions": 23,
+   "files": 6
   },
   {
    "repo": "RunanywhereAI/runanywhere-sdks",
@@ -1106,7 +1716,12 @@
    "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1226",
    "created": "2026-11-02T19:39:19Z",
    "author": "mlzerotoheroyoutube",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-11-03T07:17:16Z",
+   "draft": false,
+   "additions": 34,
+   "deletions": 4,
+   "files": 2
   },
   {
    "repo": "Atharv-Girish-Chaudhary/CodeCorrect",
@@ -1115,7 +1730,95 @@
    "url": "https://github.com/Atharv-Girish-Chaudhary/CodeCorrect/pull/2",
    "created": "2026-03-27T21:49:11Z",
    "author": "sandeepvijayarao09",
-   "state": "merged"
+   "state": "merged",
+   "closed": "2026-03-27T21:52:19Z",
+   "draft": false,
+   "additions": 764,
+   "deletions": 54,
+   "files": 6
+  }
+ ],
+ "issues": [
+  {
+   "repo": "google-ai-edge/LiteRT",
+   "number": 13343,
+   "title": "MAXIMUM/MINIMUM and SELECT kernels skip the same-scale quantization check that CONCATENATION and PACK enforce",
+   "url": "https://github.com/google-ai-edge/LiteRT/issues/13343",
+   "created": "2026-12-17T19:25:55Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "google/adk-go",
+   "number": 2929,
+   "title": "`RunOnAgentErrorCallback` records a plugin's panic value on the span whatever the content-capture setting is",
+   "url": "https://github.com/google/adk-go/issues/2929",
+   "created": "2026-12-13T03:18:42Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 1028,
+   "title": "Reconcile semantic embeddings against stored state, as catalog_embed_sync does for the data tier",
+   "url": "https://github.com/NVIDIA/auto-ontology/issues/1028",
+   "created": "2026-12-12T03:10:52Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "a2aproject/A2A",
+   "number": 2596,
+   "title": "[Bug]: Migration docs describe v0.3 file parts with the gRPC field names",
+   "url": "https://github.com/a2aproject/A2A/issues/2596",
+   "created": "2026-12-10T08:31:20Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "a2aproject/A2A",
+   "number": 2595,
+   "title": "[Bug]: v0.3 never says what the gRPC file_with_bytes field carries, and the SDKs split 3-1",
+   "url": "https://github.com/a2aproject/A2A/issues/2595",
+   "created": "2026-12-10T08:31:11Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "number": 1016,
+   "title": "Fail a catalog build when the vector store or catalog can't be reached",
+   "url": "https://github.com/NVIDIA/auto-ontology/issues/1016",
+   "created": "2026-12-10T08:17:57Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "a2aproject/a2a-python",
+   "number": 1599,
+   "title": "[Bug]: v0.3 compat gRPC writes base64 text into the raw-bytes file field, and crashes on binary from a conformant peer",
+   "url": "https://github.com/a2aproject/a2a-python/issues/1599",
+   "created": "2026-12-06T10:44:56Z",
+   "author": "sandeepvijayarao09",
+   "state": "closed"
+  },
+  {
+   "repo": "google/adk-go",
+   "number": 2730,
+   "title": "runner: a panicking plugin callback unwinds the caller of Runner.Run instead of failing the run",
+   "url": "https://github.com/google/adk-go/issues/2730",
+   "created": "2026-12-01T01:03:12Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "aurelio-labs/semantic-router",
+   "number": 826,
+   "title": "AutoEncoder fails when encoder name is omitted for fastembed/huggingface/local",
+   "url": "https://github.com/aurelio-labs/semantic-router/issues/826",
+   "created": "2026-11-05T03:30:52Z",
+   "author": "sandeepvijayarao09",
+   "state": "closed"
   }
  ],
  "stars": {
@@ -1158,6 +1861,47 @@
   "ml-explore/mlx-swift": 2100,
   "huggingface/diffusers": 35000,
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
+ },
+ "languages": {
+  "kai-scheduler/KAI-Scheduler": "Go",
+  "dsx-ai-factory/model-streamer": "C++",
+  "kai-scheduler/gpu-fractioning": "Go",
+  "ai-dynamo/grove": "Go",
+  "microsoft/onnxruntime-genai": "C++",
+  "NVIDIA/auto-ontology": "Python",
+  "googleapis/mcp-toolbox": "Go",
+  "a2aproject/A2A": "Shell",
+  "google/agentmesh": "Go",
+  "swiftlang/swift-subprocess": "Swift",
+  "apple/container": "Swift",
+  "apple/swift-collections": "Swift",
+  "a2aproject/a2a-js": "TypeScript",
+  "a2aproject/a2a-python": "Python",
+  "google/mcp-security": "Python",
+  "google/adk-go": "Go",
+  "apple/containerization": "Swift",
+  "electrikmilk/cherri": "Go",
+  "huggingface/swift-jinja": "Swift",
+  "apple/coremltools": "Python",
+  "apple/swift-numerics": "Swift",
+  "apple/swift-distributed-actors": "Swift",
+  "NVIDIA/Personal-AI-Router": "Go",
+  "NVIDIA-NeMo/Switchyard": "Rust",
+  "NVIDIA-AI-Blueprints/llm-router": "Jupyter Notebook",
+  "BerriAI/litellm": "Python",
+  "Arize-ai/phoenix": "Python",
+  "microsoft/onnxruntime": "C++",
+  "tensorflow/tflite-micro": "C++",
+  "keras-team/keras": "Python",
+  "aurelio-labs/semantic-router": "Python",
+  "google-ai-edge/litert-torch": "Python",
+  "argmaxinc/argmax-oss-swift": "Swift",
+  "ml-explore/mlx-swift-lm": "Swift",
+  "RunanywhereAI/runanywhere-sdks": "C++",
+  "google-ai-edge/LiteRT": "C++",
+  "ml-explore/mlx-swift": "C++",
+  "huggingface/diffusers": "Python",
+  "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
   "merged": 56,

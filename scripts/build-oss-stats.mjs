@@ -39,6 +39,30 @@ const items = raw.map((i) => ({
   created: i.created_at,
   author: i.user.login,
   state: i.pull_request && i.pull_request.merged_at ? "merged" : i.state === "open" ? "open" : "closed",
+  /* the dashboard's extra fields: when it was decided, draft, and its size */
+  closed: (i.pull_request && i.pull_request.merged_at) || i.closed_at || null,
+  draft: Boolean(i.draft),
+}));
+
+/* Lines and files changed come only from the pull itself, one call per PR. */
+for (const it of items) {
+  const pr = await get(`/repos/${it.repo}/pulls/${it.number}`).catch(() => null);
+  if (!pr) continue;
+  it.additions = pr.additions;
+  it.deletions = pr.deletions;
+  it.files = pr.changed_files;
+}
+
+/* Bug reports filed upstream, for the dashboard's issues table. */
+const iq = encodeURIComponent(`is:issue ${authors} ${owners}`);
+const issues = (await get(`/search/issues?q=${iq}&sort=created&order=desc&per_page=100`)).items.map((i) => ({
+  repo: i.repository_url.split("/repos/")[1],
+  number: i.number,
+  title: i.title,
+  url: i.html_url,
+  created: i.created_at,
+  author: i.user.login,
+  state: i.state,
 }));
 
 const repoNames = [...new Set(items.map((i) => i.repo))];
@@ -49,9 +73,12 @@ const mergedRepos = new Set(items.filter((i) => i.state === "merged").map((i) =>
    commits when a visible number changes, not on every new star. */
 const shown = (n) => (n < 1000 ? n : n < 10000 ? Math.round(n / 100) * 100 : Math.round(n / 1000) * 1000);
 const stars = {};
+const languages = {};
 let starTotal = 0;
 for (const r of repoNames) {
-  const n = await get(`/repos/${r}`).then((d) => d.stargazers_count).catch(() => 0);
+  const d = await get(`/repos/${r}`).catch(() => ({}));
+  const n = d.stargazers_count || 0;
+  languages[r] = d.language || null;
   stars[r] = shown(n);
   if (mergedRepos.has(r)) starTotal += n;
 }
@@ -77,7 +104,9 @@ for (const u of USERS) {
 const data = {
   at: Date.now(),
   items,
+  issues,
   stars,
+  languages,
   totals: {
     merged: items.filter((i) => i.state === "merged").length,
     open: items.filter((i) => i.state === "open").length,

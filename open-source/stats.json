@@ -1,5 +1,5 @@
 {
- "at": 1797626627179,
+ "at": 1797641076329,
  "items": [
   {
    "repo": "kai-scheduler/kai-resource-management",
@@ -36,8 +36,8 @@
    "url": "https://github.com/apple/coreai-models/pull/640",
    "created": "2026-12-18T17:42:14Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-18T22:30:39Z",
    "draft": false,
    "additions": 33,
    "deletions": 1,
@@ -1879,7 +1879,7 @@
   "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 63,
   "ai-dynamo/grove": 302,
-  "microsoft/onnxruntime-genai": 13,
+  "microsoft/onnxruntime-genai": 14,
   "NVIDIA/auto-ontology": 21000,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
@@ -1959,10 +1959,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 56,
-  "open": 64,
-  "repos": 21,
-  "stars": 198000,
-  "commits": 67
+  "merged": 57,
+  "open": 63,
+  "repos": 22,
+  "stars": 201000,
+  "commits": 68
  }
 }

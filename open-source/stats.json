@@ -1,6 +1,34 @@
 {
- "at": 1797773782763,
+ "at": 1797792024629,
  "items": [
+  {
+   "repo": "dsx-ai-factory/run-ai",
+   "number": 8441,
+   "title": "feat(workloads): add scaleWindowSeconds to inference autoscaling",
+   "url": "https://github.com/dsx-ai-factory/run-ai/pull/8441",
+   "created": "2026-12-20T18:35:02Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 2617,
+   "deletions": 0,
+   "files": 96
+  },
+  {
+   "repo": "google/adk-go",
+   "number": 3051,
+   "title": "fix(adka2a): carry a file URI's video metadata over A2A",
+   "url": "https://github.com/google/adk-go/pull/3051",
+   "created": "2026-12-20T18:30:55Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 121,
+   "deletions": 19,
+   "files": 2
+  },
   {
    "repo": "google/adk-go",
    "number": 3047,
@@ -2189,6 +2217,15 @@
  "issues": [
   {
    "repo": "google/adk-go",
+   "number": 3049,
+   "title": "adka2a: a file URI's video metadata is dropped on the wire",
+   "url": "https://github.com/google/adk-go/issues/3049",
+   "created": "2026-12-20T18:17:06Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "google/adk-go",
    "number": 3046,
    "title": "adka2a: integers above 2^53 are rounded on the A2A wire",
    "url": "https://github.com/google/adk-go/issues/3046",
@@ -2396,6 +2433,7 @@
   }
  ],
  "stars": {
+  "dsx-ai-factory/run-ai": 822,
   "google/adk-go": 9100,
   "apple/coreai-optimization": 168,
   "NVIDIA/auto-ontology": 21000,
@@ -2405,7 +2443,7 @@
   "google/agentmesh": 2000,
   "google-ai-edge/LiteRT": 3800,
   "kai-scheduler/kai-resource-management": 49,
-  "dsx-ai-factory/model-streamer": 421,
+  "dsx-ai-factory/model-streamer": 422,
   "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 63,
   "ai-dynamo/grove": 302,
@@ -2428,7 +2466,7 @@
   "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 231,
+  "microsoft/onnxruntime": 234,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 65000,
   "aurelio-labs/semantic-router": 4100,
@@ -2441,6 +2479,7 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "languages": {
+  "dsx-ai-factory/run-ai": "Go",
   "google/adk-go": "Go",
   "apple/coreai-optimization": "Python",
   "NVIDIA/auto-ontology": "Python",
@@ -2487,7 +2526,7 @@
  },
  "totals": {
   "merged": 62,
-  "open": 87,
+  "open": 89,
   "repos": 22,
   "stars": 201000,
   "commits": 78

@@ -1,5 +1,5 @@
 {
- "at": 1797729301915,
+ "at": 1797748818464,
  "items": [
   {
    "repo": "google/mcp-security",
@@ -319,7 +319,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 462,
+   "additions": 471,
    "deletions": 0,
    "files": 5
   },
@@ -2115,7 +2115,7 @@
   "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 63,
   "ai-dynamo/grove": 302,
-  "microsoft/onnxruntime-genai": 14,
+  "microsoft/onnxruntime-genai": 15,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
   "swiftlang/swift-subprocess": 747,
@@ -2135,7 +2135,7 @@
   "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 228,
+  "microsoft/onnxruntime": 229,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 64000,
   "aurelio-labs/semantic-router": 4100,

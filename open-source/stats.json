@@ -1,5 +1,5 @@
 {
- "at": 1797819835047,
+ "at": 1797844874287,
  "items": [
   {
    "repo": "dsx-ai-factory/run-ai",
@@ -11,7 +11,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 882,
+   "additions": 902,
    "deletions": 262,
    "files": 37
   },
@@ -333,9 +333,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 51,
+   "additions": 71,
    "deletions": 1,
-   "files": 2
+   "files": 3
   },
   {
    "repo": "google/mcp-security",
@@ -1002,8 +1002,8 @@
    "url": "https://github.com/ai-dynamo/grove/pull/1090",
    "created": "2026-12-16T19:30:13Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-21T04:27:47Z",
    "draft": false,
    "additions": 53,
    "deletions": 2,
@@ -1884,8 +1884,8 @@
    "url": "https://github.com/NVIDIA-NeMo/Switchyard/pull/1240",
    "created": "2026-11-05T23:35:50Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "closed",
+   "closed": "2026-12-21T07:52:33Z",
    "draft": false,
    "additions": 47,
    "deletions": 1,
@@ -2066,8 +2066,8 @@
    "url": "https://github.com/google-ai-edge/litert-torch/pull/1437",
    "created": "2026-11-05T03:30:21Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "closed",
+   "closed": "2026-12-21T07:53:16Z",
    "draft": false,
    "additions": 59,
    "deletions": 0,
@@ -2531,7 +2531,7 @@
   }
  ],
  "stars": {
-  "dsx-ai-factory/run-ai": 822,
+  "dsx-ai-factory/run-ai": 823,
   "apple/coreai-optimization": 169,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
@@ -2540,7 +2540,7 @@
   "apple/embedding-atlas": 5100,
   "apple/coreai-models": 2400,
   "google-ai-edge/LiteRT": 3800,
-  "kai-scheduler/kai-resource-management": 49,
+  "kai-scheduler/kai-resource-management": 50,
   "dsx-ai-factory/model-streamer": 422,
   "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 63,
@@ -2564,7 +2564,7 @@
   "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 235,
+  "microsoft/onnxruntime": 237,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 65000,
   "aurelio-labs/semantic-router": 4100,
@@ -2623,10 +2623,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 62,
-  "open": 96,
-  "repos": 22,
+  "merged": 63,
+  "open": 93,
+  "repos": 23,
   "stars": 201000,
-  "commits": 78
+  "commits": 79
  }
 }

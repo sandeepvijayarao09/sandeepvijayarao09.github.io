@@ -1,6 +1,62 @@
 {
- "at": 1797806190660,
+ "at": 1797819835047,
  "items": [
+  {
+   "repo": "dsx-ai-factory/run-ai",
+   "number": 8568,
+   "title": "feat(metrics): p50, p95 and p99 latency for standard inference workloads",
+   "url": "https://github.com/dsx-ai-factory/run-ai/pull/8568",
+   "created": "2026-12-20T23:34:30Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 882,
+   "deletions": 262,
+   "files": 37
+  },
+  {
+   "repo": "dsx-ai-factory/run-ai",
+   "number": 8567,
+   "title": "feat(workloads): add response-start and idle timeouts to inference serving configuration",
+   "url": "https://github.com/dsx-ai-factory/run-ai/pull/8567",
+   "created": "2026-12-20T23:34:27Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 2126,
+   "deletions": 1,
+   "files": 54
+  },
+  {
+   "repo": "dsx-ai-factory/run-ai",
+   "number": 8566,
+   "title": "feat(workloads): expose the vLLM request failure rate as a workload and pod metric",
+   "url": "https://github.com/dsx-ai-factory/run-ai/pull/8566",
+   "created": "2026-12-20T23:34:25Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 215,
+   "deletions": 17,
+   "files": 25
+  },
+  {
+   "repo": "dsx-ai-factory/run-ai",
+   "number": 8565,
+   "title": "fix(assets-service): use the caller's context for the inference workload-volume capability check",
+   "url": "https://github.com/dsx-ai-factory/run-ai/pull/8565",
+   "created": "2026-12-20T23:34:22Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 102,
+   "deletions": 1,
+   "files": 2
+  },
   {
    "repo": "apple/coreai-optimization",
    "number": 214,
@@ -921,7 +977,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 195,
+   "additions": 207,
    "deletions": 0,
    "files": 1
   },
@@ -2475,9 +2531,9 @@
   }
  ],
  "stars": {
+  "dsx-ai-factory/run-ai": 822,
   "apple/coreai-optimization": 169,
   "google/agentmesh": 2000,
-  "dsx-ai-factory/run-ai": 822,
   "google/adk-go": 9100,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 558,
@@ -2521,9 +2577,9 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "languages": {
+  "dsx-ai-factory/run-ai": "Go",
   "apple/coreai-optimization": "Python",
   "google/agentmesh": "Go",
-  "dsx-ai-factory/run-ai": "Go",
   "google/adk-go": "Go",
   "NVIDIA/auto-ontology": "Python",
   "google/mcp-security": "Python",
@@ -2568,7 +2624,7 @@
  },
  "totals": {
   "merged": 62,
-  "open": 92,
+  "open": 96,
   "repos": 22,
   "stars": 201000,
   "commits": 78

@@ -1,6 +1,76 @@
 {
- "at": 1797903633759,
+ "at": 1797958900908,
  "items": [
+  {
+   "repo": "google/agentmesh",
+   "number": 1119,
+   "title": "fix(llmgateway): trace a stop reason the gateway does not map",
+   "url": "https://github.com/google/agentmesh/pull/1119",
+   "created": "2026-12-22T15:59:20Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 134,
+   "deletions": 0,
+   "files": 4
+  },
+  {
+   "repo": "google/adk-go",
+   "number": 3096,
+   "title": "test(adkrest): pin the plugin panic redaction on both /run_live close paths",
+   "url": "https://github.com/google/adk-go/pull/3096",
+   "created": "2026-12-22T15:19:25Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 208,
+   "deletions": 0,
+   "files": 1
+  },
+  {
+   "repo": "google/agentmesh",
+   "number": 1118,
+   "title": "fix(llmgateway): report a paused Anthropic turn as cut short",
+   "url": "https://github.com/google/agentmesh/pull/1118",
+   "created": "2026-12-22T14:45:45Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 81,
+   "deletions": 0,
+   "files": 2
+  },
+  {
+   "repo": "apple/coreai-models",
+   "number": 685,
+   "title": "ToolCallParser: coerce only JSON number literals in XML parameters",
+   "url": "https://github.com/apple/coreai-models/pull/685",
+   "created": "2026-12-22T08:55:14Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 46,
+   "deletions": 0,
+   "files": 2
+  },
+  {
+   "repo": "microsoft/onnxruntime",
+   "number": 34788,
+   "title": "Fix GeluFusion skipping the fusion when the GELU input is produced by Mul",
+   "url": "https://github.com/microsoft/onnxruntime/pull/34788",
+   "created": "2026-12-22T07:16:43Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 90,
+   "deletions": 14,
+   "files": 2
+  },
   {
    "repo": "dsx-ai-factory/run-ai",
    "number": 8568,
@@ -11,7 +81,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 1065,
+   "additions": 1162,
    "deletions": 262,
    "files": 37
   },
@@ -25,9 +95,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 2126,
+   "additions": 2128,
    "deletions": 1,
-   "files": 54
+   "files": 55
   },
   {
    "repo": "dsx-ai-factory/run-ai",
@@ -109,9 +179,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 2716,
+   "additions": 2787,
    "deletions": 0,
-   "files": 98
+   "files": 101
   },
   {
    "repo": "google/adk-go",
@@ -442,8 +512,8 @@
    "url": "https://github.com/apple/coreai-models/pull/651",
    "created": "2026-12-19T07:24:39Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-22T08:29:16Z",
    "draft": false,
    "additions": 29,
    "deletions": 0,
@@ -540,8 +610,8 @@
    "url": "https://github.com/kai-scheduler/kai-resource-management/pull/273",
    "created": "2026-12-18T18:41:40Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-22T11:59:45Z",
    "draft": false,
    "additions": 133,
    "deletions": 0,
@@ -778,8 +848,8 @@
    "url": "https://github.com/kai-scheduler/gpu-fractioning/pull/215",
    "created": "2026-12-16T20:26:01Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-22T07:28:24Z",
    "draft": false,
    "additions": 336,
    "deletions": 0,
@@ -865,8 +935,8 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 53,
-   "deletions": 53,
+   "additions": 70,
+   "deletions": 72,
    "files": 6
   },
   {
@@ -876,8 +946,8 @@
    "url": "https://github.com/dsx-ai-factory/model-streamer/pull/527",
    "created": "2026-12-16T20:20:47Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-22T10:05:44Z",
    "draft": false,
    "additions": 18,
    "deletions": 15,
@@ -949,7 +1019,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 49,
+   "additions": 50,
    "deletions": 2,
    "files": 1
   },
@@ -1355,9 +1425,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 170,
-   "deletions": 27,
-   "files": 2
+   "additions": 148,
+   "deletions": 17,
+   "files": 4
   },
   {
    "repo": "google/mcp-security",
@@ -1411,9 +1481,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 435,
+   "additions": 427,
    "deletions": 4,
-   "files": 3
+   "files": 4
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -1450,12 +1520,12 @@
    "url": "https://github.com/google/adk-go/pull/2732",
    "created": "2026-12-01T05:45:24Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-22T14:41:27Z",
    "draft": false,
-   "additions": 1079,
+   "additions": 1265,
    "deletions": 20,
-   "files": 8
+   "files": 9
   },
   {
    "repo": "apple/containerization",
@@ -1509,9 +1579,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 84,
-   "deletions": 17,
-   "files": 6
+   "additions": 120,
+   "deletions": 25,
+   "files": 8
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -1982,8 +2052,8 @@
    "url": "https://github.com/microsoft/onnxruntime/pull/33911",
    "created": "2026-11-05T05:05:26Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "closed",
+   "closed": "2026-12-22T04:46:57Z",
    "draft": false,
    "additions": 92,
    "deletions": 16,
@@ -2315,6 +2385,15 @@
  "issues": [
   {
    "repo": "google/adk-go",
+   "number": 3089,
+   "title": "server/adkrest: nothing pins plugin-panic redaction on the two /run_live close frames",
+   "url": "https://github.com/google/adk-go/issues/3089",
+   "created": "2026-12-22T08:56:08Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "google/adk-go",
    "number": 3049,
    "title": "adka2a: a file URI's video metadata is dropped on the wire",
    "url": "https://github.com/google/adk-go/issues/3049",
@@ -2338,7 +2417,7 @@
    "url": "https://github.com/google/adk-go/issues/3044",
    "created": "2026-12-20T07:54:30Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "closed"
   },
   {
    "repo": "NVIDIA/auto-ontology",
@@ -2518,7 +2597,7 @@
    "url": "https://github.com/google/adk-go/issues/2730",
    "created": "2026-12-01T01:03:12Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "closed"
   },
   {
    "repo": "aurelio-labs/semantic-router",
@@ -2531,14 +2610,15 @@
   }
  ],
  "stars": {
-  "dsx-ai-factory/run-ai": 823,
-  "apple/coreai-optimization": 169,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
+  "apple/coreai-models": 2400,
+  "microsoft/onnxruntime": 259,
+  "dsx-ai-factory/run-ai": 824,
+  "apple/coreai-optimization": 170,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 558,
   "apple/embedding-atlas": 5100,
-  "apple/coreai-models": 2400,
   "google-ai-edge/LiteRT": 3800,
   "kai-scheduler/kai-resource-management": 51,
   "dsx-ai-factory/model-streamer": 423,
@@ -2551,7 +2631,7 @@
   "swiftlang/swift-subprocess": 747,
   "apple/container": 53000,
   "apple/swift-collections": 4600,
-  "a2aproject/a2a-js": 665,
+  "a2aproject/a2a-js": 666,
   "a2aproject/a2a-python": 2300,
   "apple/containerization": 9100,
   "electrikmilk/cherri": 1700,
@@ -2562,29 +2642,29 @@
   "NVIDIA/Personal-AI-Router": 1900,
   "NVIDIA-NeMo/Switchyard": 3900,
   "NVIDIA-AI-Blueprints/llm-router": 365,
-  "BerriAI/litellm": 65000,
+  "BerriAI/litellm": 66000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 244,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 65000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
-  "ml-explore/mlx-swift-lm": 909,
+  "ml-explore/mlx-swift-lm": 910,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "ml-explore/mlx-swift": 2100,
   "huggingface/diffusers": 35000,
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "languages": {
-  "dsx-ai-factory/run-ai": "Go",
-  "apple/coreai-optimization": "Python",
   "google/agentmesh": "Go",
   "google/adk-go": "Go",
+  "apple/coreai-models": "Swift",
+  "microsoft/onnxruntime": "C++",
+  "dsx-ai-factory/run-ai": "Go",
+  "apple/coreai-optimization": "Python",
   "NVIDIA/auto-ontology": "Python",
   "google/mcp-security": "Python",
   "apple/embedding-atlas": "TypeScript",
-  "apple/coreai-models": "Swift",
   "google-ai-edge/LiteRT": "C++",
   "kai-scheduler/kai-resource-management": "Go",
   "dsx-ai-factory/model-streamer": "C++",
@@ -2610,7 +2690,6 @@
   "NVIDIA-AI-Blueprints/llm-router": "Jupyter Notebook",
   "BerriAI/litellm": "Python",
   "Arize-ai/phoenix": "Python",
-  "microsoft/onnxruntime": "C++",
   "tensorflow/tflite-micro": "C++",
   "keras-team/keras": "Python",
   "aurelio-labs/semantic-router": "Python",
@@ -2623,10 +2702,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 66,
-  "open": 89,
-  "repos": 23,
+  "merged": 71,
+  "open": 88,
+  "repos": 25,
   "stars": 202000,
-  "commits": 82
+  "commits": 87
  }
 }

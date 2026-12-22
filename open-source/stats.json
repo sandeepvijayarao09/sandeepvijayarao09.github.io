@@ -1,6 +1,20 @@
 {
- "at": 1797958900908,
+ "at": 1797977657520,
  "items": [
+  {
+   "repo": "google/agentmesh",
+   "number": 1120,
+   "title": "fix(sdk/python): follow biscuit-python 0.5, which removed KeyPair",
+   "url": "https://github.com/google/agentmesh/pull/1120",
+   "created": "2026-12-22T20:26:04Z",
+   "author": "sandeepvijayarao09",
+   "state": "merged",
+   "closed": "2026-12-22T21:21:30Z",
+   "draft": false,
+   "additions": 23,
+   "deletions": 23,
+   "files": 7
+  },
   {
    "repo": "google/agentmesh",
    "number": 1119,
@@ -11,7 +25,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 134,
+   "additions": 138,
    "deletions": 0,
    "files": 4
   },
@@ -501,7 +515,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 115,
+   "additions": 116,
    "deletions": 13,
    "files": 4
   },
@@ -2613,15 +2627,15 @@
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
   "apple/coreai-models": 2400,
-  "microsoft/onnxruntime": 259,
-  "dsx-ai-factory/run-ai": 824,
-  "apple/coreai-optimization": 170,
+  "microsoft/onnxruntime": 262,
+  "dsx-ai-factory/run-ai": 825,
+  "apple/coreai-optimization": 171,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 558,
   "apple/embedding-atlas": 5100,
   "google-ai-edge/LiteRT": 3800,
   "kai-scheduler/kai-resource-management": 51,
-  "dsx-ai-factory/model-streamer": 423,
+  "dsx-ai-factory/model-streamer": 425,
   "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 64,
   "ai-dynamo/grove": 302,
@@ -2702,10 +2716,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 71,
+  "merged": 72,
   "open": 88,
   "repos": 25,
   "stars": 202000,
-  "commits": 87
+  "commits": 88
  }
 }

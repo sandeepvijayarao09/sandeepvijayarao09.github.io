@@ -1,5 +1,5 @@
 {
- "at": 1797880608181,
+ "at": 1797903633759,
  "items": [
   {
    "repo": "dsx-ai-factory/run-ai",
@@ -11,7 +11,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 1042,
+   "additions": 1065,
    "deletions": 262,
    "files": 37
   },
@@ -134,8 +134,8 @@
    "url": "https://github.com/google/adk-go/pull/3047",
    "created": "2026-12-20T09:22:39Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-21T23:06:11Z",
    "draft": false,
    "additions": 321,
    "deletions": 4,
@@ -148,8 +148,8 @@
    "url": "https://github.com/google/adk-go/pull/3045",
    "created": "2026-12-20T07:55:13Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "closed",
+   "closed": "2026-12-21T23:07:10Z",
    "draft": false,
    "additions": 104,
    "deletions": 0,
@@ -711,8 +711,8 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 198,
-   "deletions": 46,
+   "additions": 194,
+   "deletions": 42,
    "files": 6
   },
   {
@@ -865,7 +865,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 54,
+   "additions": 53,
    "deletions": 53,
    "files": 6
   },
@@ -963,7 +963,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 9,
+   "additions": 8,
    "deletions": 6,
    "files": 3
   },
@@ -1509,9 +1509,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 82,
-   "deletions": 15,
-   "files": 5
+   "additions": 84,
+   "deletions": 17,
+   "files": 6
   },
   {
    "repo": "swiftlang/swift-subprocess",
@@ -2329,7 +2329,7 @@
    "url": "https://github.com/google/adk-go/issues/3046",
    "created": "2026-12-20T08:06:24Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "closed"
   },
   {
    "repo": "google/adk-go",
@@ -2540,16 +2540,16 @@
   "apple/embedding-atlas": 5100,
   "apple/coreai-models": 2400,
   "google-ai-edge/LiteRT": 3800,
-  "kai-scheduler/kai-resource-management": 50,
+  "kai-scheduler/kai-resource-management": 51,
   "dsx-ai-factory/model-streamer": 423,
   "kai-scheduler/KAI-Scheduler": 1700,
-  "kai-scheduler/gpu-fractioning": 63,
+  "kai-scheduler/gpu-fractioning": 64,
   "ai-dynamo/grove": 302,
   "microsoft/onnxruntime-genai": 15,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
   "swiftlang/swift-subprocess": 747,
-  "apple/container": 52000,
+  "apple/container": 53000,
   "apple/swift-collections": 4600,
   "a2aproject/a2a-js": 665,
   "a2aproject/a2a-python": 2300,
@@ -2564,9 +2564,9 @@
   "NVIDIA-AI-Blueprints/llm-router": 365,
   "BerriAI/litellm": 65000,
   "Arize-ai/phoenix": 13000,
-  "microsoft/onnxruntime": 242,
+  "microsoft/onnxruntime": 244,
   "tensorflow/tflite-micro": 3200,
-  "keras-team/keras": 64000,
+  "keras-team/keras": 65000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
@@ -2623,10 +2623,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 65,
-  "open": 91,
+  "merged": 66,
+  "open": 89,
   "repos": 23,
-  "stars": 201000,
-  "commits": 81
+  "stars": 202000,
+  "commits": 82
  }
 }

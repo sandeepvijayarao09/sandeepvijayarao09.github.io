@@ -1,5 +1,5 @@
 {
- "at": 1797993568243,
+ "at": 1798021895249,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -1100,8 +1100,8 @@
    "url": "https://github.com/ai-dynamo/grove/pull/1089",
    "created": "2026-12-16T19:30:10Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-23T08:48:43Z",
    "draft": false,
    "additions": 210,
    "deletions": 0,
@@ -1170,8 +1170,8 @@
    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3013",
    "created": "2026-12-16T01:08:53Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-23T09:23:17Z",
    "draft": false,
    "additions": 294,
    "deletions": 7,
@@ -2627,18 +2627,18 @@
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
   "apple/coreai-models": 2400,
-  "microsoft/onnxruntime": 268,
+  "microsoft/onnxruntime": 271,
   "dsx-ai-factory/run-ai": 826,
   "apple/coreai-optimization": 171,
   "NVIDIA/auto-ontology": 21000,
-  "google/mcp-security": 558,
+  "google/mcp-security": 557,
   "apple/embedding-atlas": 5100,
   "google-ai-edge/LiteRT": 3800,
   "kai-scheduler/kai-resource-management": 51,
   "dsx-ai-factory/model-streamer": 425,
   "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 65,
-  "ai-dynamo/grove": 302,
+  "ai-dynamo/grove": 303,
   "microsoft/onnxruntime-genai": 15,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
@@ -2716,10 +2716,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 72,
-  "open": 88,
-  "repos": 25,
-  "stars": 202000,
-  "commits": 88
+  "merged": 74,
+  "open": 86,
+  "repos": 26,
+  "stars": 204000,
+  "commits": 90
  }
 }

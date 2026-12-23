@@ -1,5 +1,5 @@
 {
- "at": 1798048850471,
+ "at": 1798067895341,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -50,8 +50,8 @@
    "url": "https://github.com/google/agentmesh/pull/1118",
    "created": "2026-12-22T14:45:45Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-23T18:32:54Z",
    "draft": false,
    "additions": 81,
    "deletions": 0,
@@ -162,8 +162,8 @@
    "url": "https://github.com/google/agentmesh/pull/1109",
    "created": "2026-12-20T20:50:28Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-23T18:28:36Z",
    "draft": false,
    "additions": 219,
    "deletions": 0,
@@ -442,8 +442,8 @@
    "url": "https://github.com/google/agentmesh/pull/1104",
    "created": "2026-12-19T07:37:23Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-23T18:33:24Z",
    "draft": false,
    "additions": 152,
    "deletions": 0,
@@ -2627,15 +2627,15 @@
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
   "apple/coreai-models": 2400,
-  "microsoft/onnxruntime": 276,
-  "dsx-ai-factory/run-ai": 826,
+  "microsoft/onnxruntime": 279,
+  "dsx-ai-factory/run-ai": 827,
   "apple/coreai-optimization": 171,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
   "apple/embedding-atlas": 5100,
   "google-ai-edge/LiteRT": 3800,
   "kai-scheduler/kai-resource-management": 51,
-  "dsx-ai-factory/model-streamer": 425,
+  "dsx-ai-factory/model-streamer": 426,
   "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 65,
   "ai-dynamo/grove": 303,
@@ -2663,7 +2663,7 @@
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
-  "ml-explore/mlx-swift-lm": 910,
+  "ml-explore/mlx-swift-lm": 911,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "ml-explore/mlx-swift": 2100,
   "huggingface/diffusers": 35000,
@@ -2716,10 +2716,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 75,
-  "open": 85,
+  "merged": 78,
+  "open": 82,
   "repos": 27,
   "stars": 206000,
-  "commits": 91
+  "commits": 94
  }
 }

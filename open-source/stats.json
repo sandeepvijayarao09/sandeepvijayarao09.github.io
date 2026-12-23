@@ -1,5 +1,5 @@
 {
- "at": 1798021895249,
+ "at": 1798048850471,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -1436,8 +1436,8 @@
    "url": "https://github.com/a2aproject/a2a-python/pull/1598",
    "created": "2026-12-06T10:33:10Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-23T11:53:01Z",
    "draft": false,
    "additions": 148,
    "deletions": 17,
@@ -2627,7 +2627,7 @@
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
   "apple/coreai-models": 2400,
-  "microsoft/onnxruntime": 271,
+  "microsoft/onnxruntime": 276,
   "dsx-ai-factory/run-ai": 826,
   "apple/coreai-optimization": 171,
   "NVIDIA/auto-ontology": 21000,
@@ -2645,7 +2645,7 @@
   "swiftlang/swift-subprocess": 747,
   "apple/container": 53000,
   "apple/swift-collections": 4600,
-  "a2aproject/a2a-js": 666,
+  "a2aproject/a2a-js": 667,
   "a2aproject/a2a-python": 2300,
   "apple/containerization": 9100,
   "electrikmilk/cherri": 1700,
@@ -2716,10 +2716,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 74,
-  "open": 86,
-  "repos": 26,
-  "stars": 204000,
-  "commits": 90
+  "merged": 75,
+  "open": 85,
+  "repos": 27,
+  "stars": 206000,
+  "commits": 91
  }
 }

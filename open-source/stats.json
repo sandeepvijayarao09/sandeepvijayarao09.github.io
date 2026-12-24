@@ -1,5 +1,5 @@
 {
- "at": 1798083100251,
+ "at": 1798112753165,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -22,8 +22,8 @@
    "url": "https://github.com/google/agentmesh/pull/1119",
    "created": "2026-12-22T15:59:20Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-24T08:23:39Z",
    "draft": false,
    "additions": 164,
    "deletions": 0,
@@ -176,8 +176,8 @@
    "url": "https://github.com/google/agentmesh/pull/1108",
    "created": "2026-12-20T19:43:51Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-24T08:24:22Z",
    "draft": false,
    "additions": 147,
    "deletions": 4,
@@ -512,8 +512,8 @@
    "url": "https://github.com/apple/coreai-models/pull/652",
    "created": "2026-12-19T07:24:41Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-24T06:15:58Z",
    "draft": false,
    "additions": 116,
    "deletions": 13,
@@ -2627,7 +2627,7 @@
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
   "apple/coreai-models": 2400,
-  "microsoft/onnxruntime": 284,
+  "microsoft/onnxruntime": 290,
   "dsx-ai-factory/run-ai": 827,
   "apple/coreai-optimization": 171,
   "NVIDIA/auto-ontology": 21000,
@@ -2639,10 +2639,10 @@
   "kai-scheduler/KAI-Scheduler": 1700,
   "kai-scheduler/gpu-fractioning": 65,
   "ai-dynamo/grove": 303,
-  "microsoft/onnxruntime-genai": 15,
+  "microsoft/onnxruntime-genai": 16,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
-  "swiftlang/swift-subprocess": 747,
+  "swiftlang/swift-subprocess": 748,
   "apple/container": 53000,
   "apple/swift-collections": 4600,
   "a2aproject/a2a-js": 667,
@@ -2716,10 +2716,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 78,
-  "open": 82,
+  "merged": 81,
+  "open": 79,
   "repos": 27,
   "stars": 206000,
-  "commits": 94
+  "commits": 97
  }
 }

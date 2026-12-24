@@ -1,5 +1,5 @@
 {
- "at": 1798138798380,
+ "at": 1798155522944,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -2626,10 +2626,10 @@
  "stars": {
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "apple/coreai-models": 2400,
+  "apple/coreai-models": 2500,
   "microsoft/onnxruntime": 292,
   "dsx-ai-factory/run-ai": 827,
-  "apple/coreai-optimization": 171,
+  "apple/coreai-optimization": 172,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
   "apple/embedding-atlas": 5100,

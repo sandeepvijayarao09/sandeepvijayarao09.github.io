@@ -1,6 +1,20 @@
 {
- "at": 1798180397770,
+ "at": 1798210626376,
  "items": [
+  {
+   "repo": "a2aproject/a2a-js",
+   "number": 923,
+   "title": "fix(client): deliver an SSE event whose data field is empty",
+   "url": "https://github.com/a2aproject/a2a-js/pull/923",
+   "created": "2026-12-25T06:40:48Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 106,
+   "deletions": 12,
+   "files": 2
+  },
   {
    "repo": "huggingface/swift-jinja",
    "number": 126,
@@ -2595,6 +2609,51 @@
  "issues": [
   {
    "repo": "pytorch/executorch",
+   "number": 27302,
+   "title": "[MLX] upsample_nearest2d picks a different source pixel than eager at some sizes",
+   "url": "https://github.com/pytorch/executorch/issues/27302",
+   "created": "2026-12-25T06:38:21Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "pytorch/executorch",
+   "number": 27301,
+   "title": "[MLX] rms_norm uses eps=1e-5 when eps is omitted, unlike eager",
+   "url": "https://github.com/pytorch/executorch/issues/27301",
+   "created": "2026-12-25T06:38:20Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "pytorch/executorch",
+   "number": 27300,
+   "title": "[MLX] constant_pad_nd with negative (cropping) pads fails at run time",
+   "url": "https://github.com/pytorch/executorch/issues/27300",
+   "created": "2026-12-25T06:38:19Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "pytorch/executorch",
+   "number": 27299,
+   "title": "[MLX] FP16 and BF16 sum accumulates in the input dtype and differs from eager",
+   "url": "https://github.com/pytorch/executorch/issues/27299",
+   "created": "2026-12-25T06:38:18Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "pytorch/executorch",
+   "number": 27298,
+   "title": "[MLX] floor_divide on floats differs from eager where a / b rounds up to an integer",
+   "url": "https://github.com/pytorch/executorch/issues/27298",
+   "created": "2026-12-25T06:38:17Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "pytorch/executorch",
    "number": 27296,
    "title": "[MLX] scatter_add gives wrong values when index is smaller than self",
    "url": "https://github.com/pytorch/executorch/issues/27296",
@@ -2991,16 +3050,17 @@
   }
  ],
  "stars": {
+  "a2aproject/a2a-js": 668,
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 692,
+  "xai-org/xai-sdk-python": 693,
   "apple/coreai-optimization": 172,
   "apple/coreai-models": 2500,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 295,
-  "dsx-ai-factory/run-ai": 827,
+  "microsoft/onnxruntime": 302,
+  "dsx-ai-factory/run-ai": 828,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
   "apple/embedding-atlas": 5100,
@@ -3016,10 +3076,9 @@
   "swiftlang/swift-subprocess": 749,
   "apple/container": 53000,
   "apple/swift-collections": 4600,
-  "a2aproject/a2a-js": 667,
   "a2aproject/a2a-python": 2300,
   "apple/containerization": 9100,
-  "electrikmilk/cherri": 1700,
+  "electrikmilk/cherri": 1800,
   "apple/coremltools": 5500,
   "apple/swift-numerics": 1900,
   "apple/swift-distributed-actors": 683,
@@ -3040,6 +3099,7 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "languages": {
+  "a2aproject/a2a-js": "TypeScript",
   "huggingface/swift-jinja": "Swift",
   "meta/idb": "Swift",
   "anthropics/claude-agent-sdk-python": "Python",
@@ -3065,7 +3125,6 @@
   "swiftlang/swift-subprocess": "Swift",
   "apple/container": "Swift",
   "apple/swift-collections": "Swift",
-  "a2aproject/a2a-js": "TypeScript",
   "a2aproject/a2a-python": "Python",
   "apple/containerization": "Swift",
   "electrikmilk/cherri": "Go",
@@ -3090,7 +3149,7 @@
  },
  "totals": {
   "merged": 81,
-  "open": 93,
+  "open": 94,
   "repos": 27,
   "stars": 206000,
   "commits": 97

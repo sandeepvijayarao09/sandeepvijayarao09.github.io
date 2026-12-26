@@ -1,5 +1,5 @@
 {
- "at": 1798300097952,
+ "at": 1798316071728,
  "items": [
   {
    "repo": "a2aproject/a2a-js",
@@ -137,8 +137,8 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 38,
-   "deletions": 1,
+   "additions": 68,
+   "deletions": 3,
    "files": 4
   },
   {
@@ -3059,7 +3059,7 @@
   "apple/coreai-models": 2500,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 316,
+  "microsoft/onnxruntime": 317,
   "dsx-ai-factory/run-ai": 829,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
@@ -3068,7 +3068,7 @@
   "kai-scheduler/kai-resource-management": 51,
   "dsx-ai-factory/model-streamer": 426,
   "kai-scheduler/KAI-Scheduler": 1700,
-  "kai-scheduler/gpu-fractioning": 65,
+  "kai-scheduler/gpu-fractioning": 66,
   "ai-dynamo/grove": 303,
   "microsoft/onnxruntime-genai": 16,
   "googleapis/mcp-toolbox": 17000,
@@ -3081,7 +3081,7 @@
   "electrikmilk/cherri": 1800,
   "apple/coremltools": 5500,
   "apple/swift-numerics": 1900,
-  "apple/swift-distributed-actors": 683,
+  "apple/swift-distributed-actors": 684,
   "NVIDIA/Personal-AI-Router": 1900,
   "NVIDIA-NeMo/Switchyard": 3900,
   "NVIDIA-AI-Blueprints/llm-router": 365,

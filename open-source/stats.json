@@ -1,5 +1,5 @@
 {
- "at": 1798248318163,
+ "at": 1798275085051,
  "items": [
   {
    "repo": "a2aproject/a2a-js",
@@ -246,12 +246,12 @@
    "url": "https://github.com/google/adk-go/pull/3096",
    "created": "2026-12-22T15:19:25Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-26T08:34:37Z",
    "draft": false,
-   "additions": 208,
-   "deletions": 0,
-   "files": 1
+   "additions": 240,
+   "deletions": 4,
+   "files": 2
   },
   {
    "repo": "google/agentmesh",
@@ -2830,7 +2830,7 @@
    "url": "https://github.com/google/adk-go/issues/3089",
    "created": "2026-12-22T08:56:08Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "closed"
   },
   {
    "repo": "google/adk-go",
@@ -3054,12 +3054,12 @@
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 693,
+  "xai-org/xai-sdk-python": 695,
   "apple/coreai-optimization": 172,
   "apple/coreai-models": 2500,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 306,
+  "microsoft/onnxruntime": 313,
   "dsx-ai-factory/run-ai": 829,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
@@ -3148,10 +3148,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 81,
-  "open": 94,
+  "merged": 82,
+  "open": 93,
   "repos": 27,
   "stars": 206000,
-  "commits": 97
+  "commits": 98
  }
 }

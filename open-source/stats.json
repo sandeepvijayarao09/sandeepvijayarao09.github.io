@@ -1,5 +1,5 @@
 {
- "at": 1798231398823,
+ "at": 1798248318163,
  "items": [
   {
    "repo": "a2aproject/a2a-js",
@@ -977,7 +977,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 210,
+   "additions": 214,
    "deletions": 0,
    "files": 4
   },
@@ -3059,8 +3059,8 @@
   "apple/coreai-models": 2500,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 304,
-  "dsx-ai-factory/run-ai": 828,
+  "microsoft/onnxruntime": 306,
+  "dsx-ai-factory/run-ai": 829,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
   "apple/embedding-atlas": 5100,

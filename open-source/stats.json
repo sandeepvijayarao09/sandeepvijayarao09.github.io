@@ -1,5 +1,5 @@
 {
- "at": 1798275085051,
+ "at": 1798300097952,
  "items": [
   {
    "repo": "a2aproject/a2a-js",
@@ -1702,8 +1702,8 @@
    "url": "https://github.com/google/adk-go/pull/2797",
    "created": "2026-12-05T00:05:13Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-26T10:07:56Z",
    "draft": false,
    "additions": 427,
    "deletions": 4,
@@ -3054,12 +3054,12 @@
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 695,
+  "xai-org/xai-sdk-python": 697,
   "apple/coreai-optimization": 172,
   "apple/coreai-models": 2500,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 313,
+  "microsoft/onnxruntime": 316,
   "dsx-ai-factory/run-ai": 829,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
@@ -3148,10 +3148,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 82,
-  "open": 93,
+  "merged": 83,
+  "open": 92,
   "repos": 27,
   "stars": 206000,
-  "commits": 98
+  "commits": 99
  }
 }

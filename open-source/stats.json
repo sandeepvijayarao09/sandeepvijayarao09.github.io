@@ -1,5 +1,5 @@
 {
- "at": 1798328997926,
+ "at": 1798351514391,
  "items": [
   {
    "repo": "a2aproject/a2a-js",
@@ -3050,16 +3050,16 @@
   }
  ],
  "stars": {
-  "a2aproject/a2a-js": 668,
+  "a2aproject/a2a-js": 669,
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 697,
+  "xai-org/xai-sdk-python": 698,
   "apple/coreai-optimization": 172,
   "apple/coreai-models": 2500,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 320,
+  "microsoft/onnxruntime": 321,
   "dsx-ai-factory/run-ai": 829,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,

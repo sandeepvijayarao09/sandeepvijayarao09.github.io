@@ -1,5 +1,5 @@
 {
- "at": 1798351514391,
+ "at": 1798378931180,
  "items": [
   {
    "repo": "a2aproject/a2a-js",
@@ -22,12 +22,12 @@
    "url": "https://github.com/huggingface/swift-jinja/pull/126",
    "created": "2026-12-25T06:05:27Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-27T13:20:26Z",
    "draft": false,
    "additions": 58,
-   "deletions": 13,
-   "files": 2
+   "deletions": 14,
+   "files": 3
   },
   {
    "repo": "huggingface/swift-jinja",
@@ -36,8 +36,8 @@
    "url": "https://github.com/huggingface/swift-jinja/pull/125",
    "created": "2026-12-25T06:05:25Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-27T13:26:11Z",
    "draft": false,
    "additions": 89,
    "deletions": 8,
@@ -50,8 +50,8 @@
    "url": "https://github.com/huggingface/swift-jinja/pull/124",
    "created": "2026-12-25T06:05:23Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-27T13:12:58Z",
    "draft": false,
    "additions": 16,
    "deletions": 1,
@@ -64,8 +64,8 @@
    "url": "https://github.com/huggingface/swift-jinja/pull/123",
    "created": "2026-12-25T06:05:21Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-27T13:11:36Z",
    "draft": false,
    "additions": 27,
    "deletions": 0,
@@ -3054,12 +3054,12 @@
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 698,
-  "apple/coreai-optimization": 172,
+  "xai-org/xai-sdk-python": 699,
+  "apple/coreai-optimization": 173,
   "apple/coreai-models": 2500,
   "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 321,
+  "microsoft/onnxruntime": 327,
   "dsx-ai-factory/run-ai": 829,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
@@ -3148,10 +3148,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 83,
-  "open": 92,
+  "merged": 87,
+  "open": 88,
   "repos": 27,
   "stars": 206000,
-  "commits": 99
+  "commits": 103
  }
 }

@@ -460,6 +460,16 @@ h2 {
   gap: 0.75rem;
   flex-wrap: wrap;
 }
+.hero-links {
+  margin-top: 1.1rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.4rem;
+  font-size: 0.92rem;
+}
+.hero-links a { color: var(--muted); text-decoration: none; transition: color 200ms ease; }
+.hero-links a:hover { color: var(--accent); }
 
 /* ---------- proof strip ---------- */
 
@@ -672,6 +682,29 @@ article.card { cursor: default; }
 
 .span-2 { grid-column: span 2; }
 .span-3 { grid-column: 1 / -1; }
+
+/* experiments & archive: compact tiles under the featured four */
+.work-archive-title {
+  font-size: clamp(1.75rem, 3.4vw, 2.4rem);
+  letter-spacing: -0.035em;
+  margin: 5.5rem 0 0.5rem;
+}
+.work-archive .work-group {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--muted);
+  margin: 2.5rem 0 0.9rem;
+}
+.work-archive .work-grid { gap: 0.9rem; }
+.work-archive .card { padding: 1.4rem 1.5rem; grid-column: auto; }
+.work-archive .card h3 { font-size: 1.1rem; padding-right: 1.4rem; }
+.work-archive .card p { font-size: 0.9rem; margin-top: 0.5rem; }
+.work-archive .card .metric { font-size: 0.85rem; margin-top: 0.7rem; }
+.work-archive .tags { margin-top: 0.8rem; gap: 0.3rem; }
+.work-archive .tags li { font-size: 0.72rem; padding: 0.22rem 0.6rem; }
+.work-archive .card-arrow { top: 1.35rem; right: 1.4rem; }
+.work-archive .card-private { font-size: 0.8rem; }
 
 .card-grid-bg {
   background-color: var(--bg-2);
@@ -1148,11 +1181,13 @@ section.next { padding-block: 5rem var(--section); }
   .hero-eyebrow,
   .hero-sub,
   .hero-actions,
+  .hero-links,
   .page-header .lede,
   .page-header .case-context,
   .page-header .case-actions { animation: rise 800ms var(--ease) both; }
   .hero-sub { animation-delay: 180ms; }
   .hero-actions { animation-delay: 260ms; }
+  .hero-links { animation-delay: 320ms; }
   .page-header .lede { animation-delay: 120ms; }
   .page-header .case-actions { animation-delay: 200ms; }
 
@@ -1284,6 +1319,7 @@ section.next { padding-block: 5rem var(--section); }
 
   .work-grid { grid-template-columns: 1fr; }
   .span-2, .span-3 { grid-column: auto; }
+  .work-archive .card { padding: 1.3rem 1.25rem; border-radius: 18px; }
 
   .case-strip, .oss-strip { margin-top: 3rem; }
   .case-strip-grid { grid-template-columns: 1fr; gap: 2rem; padding-block: 3rem; }

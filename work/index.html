@@ -26,7 +26,7 @@
   <link rel="preload" href="/assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="/styles.css?v=20261218c">
+  <link rel="stylesheet" href="/styles.css?v=20261228a">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -89,8 +89,8 @@
         </div>
         <div class="card-featured-stats">
           <div class="stat">
-            <span class="stat-num">86.7%</span>
-            <span class="stat-label">task classifier, 60-case eval</span>
+            <span class="stat-num">91.7%</span>
+            <span class="stat-label">task classifier, 55 of 60 cases</span>
           </div>
           <div class="stat">
             <span class="stat-num">300+</span>
@@ -142,27 +142,30 @@
           </div>
         </div>
       </a>
-      <a class="card card-featured card-featured-alt" data-hue="tools" href="/work/agent-certifier/" data-reveal>
+      <a class="card card-featured card-featured-alt" data-hue="llm" href="/RAG/" data-reveal>
         <div class="card-featured-stats">
           <div class="stat">
-            <span class="stat-num">60</span>
-            <span class="stat-label">static-analysis tests in 6 weighted categories</span>
+            <span class="stat-num">+0.110</span>
+            <span class="stat-label">nDCG@10 from a strong reranker on BM25 keyword search</span>
           </div>
           <div class="stat">
-            <span class="stat-num">10</span>
-            <span class="stat-label">languages supported</span>
+            <span class="stat-num">+0.044</span>
+            <span class="stat-label">nDCG@10 on a bge-base dense baseline (0.759)</span>
           </div>
         </div>
         <div class="card-featured-copy">
-          <h3>Agent Certifier</h3>
-          <p class="card-context">Grades agent code it did not write, without running it</p>
-          <p>A FastAPI and Next.js service that statically analyzes an AI agent codebase across 60 tests in 6 weighted categories, from security to ethics, and returns a certification level with a report of what failed and why.</p>
-          <ul class="tags" aria-label="Built with"><li>fastapi</li><li>next.js 14</li><li>sqlalchemy</li><li>docker</li></ul>
+          <h3>RAG from Scratch</h3>
+          <p class="card-context">12 stages, every result significance-tested</p>
+          <p>RAG built from scratch with no frameworks. A strong reranker was the clear win: +0.110 nDCG@10 on BM25 keyword search and +0.044 on a bge-base dense baseline (0.759). Every technique on the 12-stage ladder was scored on BEIR SciFact with paired, Holm-corrected significance tests, which also showed where LLM query rewriting doesn&rsquo;t pay off. The guide walks through each result and why.</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>beir</li><li>bge</li><li>ndcg@10</li></ul>
           <span class="card-link-hint">Case study<span class="ext" aria-hidden="true">&#8594;</span></span>
         </div>
       </a>
 
-      <h2 class="work-group" data-reveal>Evaluation and agent infrastructure</h2>
+      <h2 class="work-archive-title" id="archive" data-reveal>Experiments &amp; Archive</h2>
+      <div class="work-archive">
+
+      <h3 class="work-group" data-reveal>Evaluation and agent infrastructure</h3>
       <div class="work-grid">
         <a class="card span-3" data-hue="llm" href="https://github.com/sandeepvijayarao09/evals-portfolio" target="_blank" rel="noopener" data-reveal>
           <h3>Evals Portfolio</h3>
@@ -229,13 +232,13 @@
         </a>
       </div>
 
-      <h2 class="work-group" data-reveal>More projects</h2>
+      <h3 class="work-group" data-reveal>More projects</h3>
       <div class="work-grid">
-        <a class="card span-2" data-hue="llm" href="/RAG/" data-reveal>
-          <h3>RAG from Scratch</h3>
-          <p>RAG built from scratch with no frameworks. A strong reranker was the clear win: +0.110 nDCG@10 on BM25 keyword search and +0.044 on a bge-base dense baseline (0.759). Every technique on the 12-stage ladder was scored on BEIR SciFact with paired, Holm-corrected significance tests, which also showed where LLM query rewriting doesn&rsquo;t pay off. The guide walks through each result and why.</p>
-          <p class="metric">12 stages, every result significance-tested</p>
-          <ul class="tags" aria-label="Built with"><li>python</li><li>beir</li><li>bge</li><li>ndcg@10</li></ul>
+        <a class="card" data-hue="tools" href="/work/agent-certifier/" data-reveal>
+          <h3>Agent Certifier</h3>
+          <p>A FastAPI and Next.js service that statically analyzes an AI agent codebase across 60 tests in 6 weighted categories, from security to ethics, and returns a certification level with a report of what failed and why.</p>
+          <p class="metric">60 static-analysis tests in 6 weighted categories &middot; 10 languages supported</p>
+          <ul class="tags" aria-label="Built with"><li>fastapi</li><li>next.js 14</li><li>sqlalchemy</li><li>docker</li></ul>
           <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
         </a>
         <div class="card" data-hue="agent" data-reveal style="--d:.07s">
@@ -317,7 +320,7 @@
         </a>
       </div>
 
-      <h2 class="work-group" data-reveal>ML training and research</h2>
+      <h3 class="work-group" data-reveal>ML training and research</h3>
       <div class="work-grid">
         <a class="card" data-hue="llm" href="https://github.com/sandeepvijayarao09/multi-gpu-training-scaling" target="_blank" rel="noopener" data-reveal>
           <h3>Multi-GPU Training Scaling</h3>
@@ -377,7 +380,7 @@
         </a>
       </div>
 
-      <h2 class="work-group" data-reveal>Systems and backend</h2>
+      <h3 class="work-group" data-reveal>Systems and backend</h3>
       <div class="work-grid">
         <a class="card" data-hue="tools" href="https://github.com/sandeepvijayarao09/courier-queue" target="_blank" rel="noopener" data-reveal>
           <h3>Courier</h3>
@@ -402,7 +405,7 @@
         </a>
       </div>
 
-      <h2 class="work-group" data-reveal>Mobile, desktop and wearables</h2>
+      <h3 class="work-group" data-reveal>Mobile, desktop and wearables</h3>
       <div class="work-grid">
         <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/Android_ANU" target="_blank" rel="noopener" data-reveal>
           <h3>Anu for Android</h3>
@@ -441,7 +444,7 @@
         </a>
       </div>
 
-      <h2 class="work-group" data-reveal>Hackathons and smaller builds</h2>
+      <h3 class="work-group" data-reveal>Hackathons and smaller builds</h3>
       <div class="work-grid">
         <a class="card" data-hue="agent" href="https://github.com/sandeepvijayarao09/Omni-Axon" target="_blank" rel="noopener" data-reveal>
           <h3>Omni-Axon</h3>
@@ -488,6 +491,8 @@
       </div>
 
       <p class="work-more" data-reveal>More experiments and coursework live on <a href="https://github.com/sandeepvijayarao09?tab=repositories" target="_blank" rel="noopener">GitHub</a>.</p>
+      </div>
+
     </section>
 
     <section class="next container" aria-label="Keep exploring">

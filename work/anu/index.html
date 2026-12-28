@@ -26,7 +26,7 @@
   <link rel="preload" href="/assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="/styles.css?v=20261218c">
+  <link rel="stylesheet" href="/styles.css?v=20261228a">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -107,8 +107,8 @@
           <span class="stat-label">unit and UI tests green in CI</span>
         </div>
         <div class="stat" data-reveal style="--d:.07s">
-          <span class="stat-num">86.7%</span>
-          <span class="stat-label">task classifier accuracy, 60-case eval</span>
+          <span class="stat-num">91.7%</span>
+          <span class="stat-label">task classifier accuracy, 55 of 60 cases</span>
         </div>
         <div class="stat" data-reveal style="--d:.014s">
           <span class="stat-num">2</span>
@@ -124,7 +124,7 @@
       <h2 data-reveal>What I built</h2>
       <ul class="case-list" data-reveal>
         <li><strong>On-device model.</strong> Gemma 4 E4B runs through Google&rsquo;s LiteRT engine from a <code>.litertlm</code> bundle, loads in roughly a second, and reuses the KV cache across turns. Core ML Gemma 3 4B is the secondary fallback.</li>
-        <li><strong>Two classifiers before generation.</strong> A task classifier and a model classifier both run on Apple&rsquo;s <code>NLEmbedding</code> sentence embeddings. The task classifier scores 86.7% on a 60-case eval. Both are confidence-gated: a low-confidence message falls through to the agent loop instead of being forced into a bucket.</li>
+        <li><strong>Two classifiers before generation.</strong> A task classifier and a model classifier both run on Apple&rsquo;s <code>NLEmbedding</code> sentence embeddings. The task classifier scores 91.7% (55 of 60) on a 60-case eval. Both are confidence-gated: a low-confidence message falls through to the agent loop instead of being forced into a bucket.</li>
         <li><strong>ReAct agent loop</strong> over calculator, web search and a Gemini-escalation tool, with structured <code>{&quot;tool_call&quot;: &hellip;}</code> parsing and a reasoning trace the user can read.</li>
         <li><strong>Voice first.</strong> <code>SFSpeechRecognizer</code> handles dictation on-device; the microphone is the primary control and auto-sends on stop.</li>
         <li><strong>Editable memory.</strong> Saved notes are sources, not hidden state. They are visible and editable in Settings, retrieved by embedding similarity, added to the prompt as numbered <code>[M#]</code> ground truth, and cited back in the trace.</li>

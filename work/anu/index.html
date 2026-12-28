@@ -26,7 +26,7 @@
   <link rel="preload" href="/assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="/styles.css?v=20261228a">
+  <link rel="stylesheet" href="/styles.css?v=20261228apm">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -96,71 +96,140 @@
 
     <header class="page-header container">
       <h1>Anu</h1>
-      <p class="case-context">Apple Swift Student Challenge 2026 Winner &middot; built in a two-week sprint</p>
-      <p class="lede">An iOS agent that runs Gemma 4 E4B fully on the phone through LiteRT. Two on-device classifiers route every message before generation, a ReAct loop calls tools, and the cloud is an optional fallback behind a two-layer PII scrub.</p>
+      <p class="case-context">Case study 1 &middot; 0&rarr;1 flagship &middot; Apple Swift Student Challenge 2026 Winner</p>
+      <p class="lede">A voice-first iPhone assistant whose model lives on the phone. I built it to answer one question: can an assistant be genuinely useful without sending your life to someone else&rsquo;s server?</p>
+      <div class="case-actions">
+        <a class="btn btn-primary" href="/work/anu/brief/">Product brief (draft)<span class="ext" aria-hidden="true">&#8599;</span></a>
+        <a class="btn btn-ghost" href="https://github.com/sandeepvijayarao09/Anu-iOS" target="_blank" rel="noopener">Docs on GitHub &middot; code on request<span class="ext" aria-hidden="true">&#8599;</span></a>
+      </div>
     </header>
 
     <section class="case-strip" aria-label="Key numbers">
       <div class="container case-strip-grid">
         <div class="stat" data-reveal>
-          <span class="stat-num">300+</span>
-          <span class="stat-label">unit and UI tests green in CI</span>
-        </div>
-        <div class="stat" data-reveal style="--d:.07s">
           <span class="stat-num">91.7%</span>
           <span class="stat-label">task classifier accuracy, 55 of 60 cases</span>
         </div>
-        <div class="stat" data-reveal style="--d:.014s">
-          <span class="stat-num">2</span>
-          <span class="stat-label">on-device classifiers run before any generation</span>
+        <div class="stat" data-reveal style="--d:.07s">
+          <span class="stat-num">317</span>
+          <span class="stat-label">unit tests green in CI on every push</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.14s">
+          <span class="stat-num">0</span>
+          <span class="stat-label">external users so far: it is a prototype</span>
         </div>
       </div>
     </section>
 
     <article class="case-body container">
-      <h2 data-reveal>Overview</h2>
-      <p data-reveal>Most assistants are a thin client over someone else&rsquo;s inference. Anu inverts that: the model lives on the phone, the cloud is opt-in, and every message is classified locally before a single token is generated.</p>
-      <p data-reveal>I built it in a two-week sprint for the Apple Swift Student Challenge, and it won. The hard constraint was not the deadline but the privacy posture. Once memory never leaves the device, a lot of convenient architecture is off the table.</p>
-      <h2 data-reveal>What I built</h2>
+      <h2 data-reveal><span class="part-num">1 / 6</span>Thesis and problem</h2>
+      <p data-reveal>Most assistants are a thin client over someone else&rsquo;s inference. Everything you say, and everything it remembers about you, goes to a server you don&rsquo;t control.</p>
+      <p data-reveal><strong>Thesis:</strong> put the model on the phone, make the cloud opt-in, and decide what each message needs before a single token is generated. If that works, privacy stops being a setting and becomes part of the architecture.</p>
+      <p data-reveal><strong>Who it&rsquo;s for:</strong> people who want help with everyday questions, quick math, writing and notes, but don&rsquo;t want their conversations and memories leaving the device.</p>
+
+      <h2 data-reveal><span class="part-num">2 / 6</span>My role</h2>
+      <p data-reveal>I built Anu end to end in a two-week sprint for the Apple Swift Student Challenge: the product scope, the SwiftUI app, the on-device model integration, the two routing classifiers, the memory layer, the privacy layer, and the tests and CI.</p>
+
+      <h2 data-reveal><span class="part-num">3 / 6</span>Decisions and cuts</h2>
+      <p data-reveal>The big call was where the model runs.</p>
+      <div class="table-scroll" data-reveal>
+        <table class="decision-table">
+          <thead><tr><th scope="col">Option</th><th scope="col">What it gives</th><th scope="col">Why / why not</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cloud-only LLM</th><td>The strongest model, nothing to install, easy to build.</td><td>Rejected. Every message and every memory leaves the phone, which breaks the thesis.</td></tr>
+            <tr class="chosen"><th scope="row">On-device Gemma 4 E4B on LiteRT, cloud optional</th><td>Private by default, and the model reads images natively.</td><td>Chosen. The cost is a large model file on the phone, so the cloud stays as an opt-in fallback for heavy generation, behind a PII scrub and the user&rsquo;s own key.</td></tr>
+          </tbody>
+        </table>
+      </div>
       <ul class="case-list" data-reveal>
-        <li><strong>On-device model.</strong> Gemma 4 E4B runs through Google&rsquo;s LiteRT engine from a <code>.litertlm</code> bundle, loads in roughly a second, and reuses the KV cache across turns. Core ML Gemma 3 4B is the secondary fallback.</li>
-        <li><strong>Two classifiers before generation.</strong> A task classifier and a model classifier both run on Apple&rsquo;s <code>NLEmbedding</code> sentence embeddings. The task classifier scores 91.7% (55 of 60) on a 60-case eval. Both are confidence-gated: a low-confidence message falls through to the agent loop instead of being forced into a bucket.</li>
-        <li><strong>ReAct agent loop</strong> over calculator, web search and a Gemini-escalation tool, with structured <code>{&quot;tool_call&quot;: &hellip;}</code> parsing and a reasoning trace the user can read.</li>
-        <li><strong>Voice first.</strong> <code>SFSpeechRecognizer</code> handles dictation on-device; the microphone is the primary control and auto-sends on stop.</li>
-        <li><strong>Editable memory.</strong> Saved notes are sources, not hidden state. They are visible and editable in Settings, retrieved by embedding similarity, added to the prompt as numbered <code>[M#]</code> ground truth, and cited back in the trace.</li>
-        <li><strong>Multimodal input.</strong> Attached images go straight into E4B&rsquo;s native vision encoder.</li>
+        <li><strong>Route before generating.</strong> Two cheap classifiers decide the route first. A low-confidence message falls through to the agent loop instead of being forced into the wrong bucket.</li>
+        <li><strong>No mocks in the product.</strong> A missing model shows an explicit error, never canned text.</li>
+        <li><strong>Cut:</strong> anything only Apple can ship. Being the &ldquo;Hey Siri&rdquo; default, reading other apps&rsquo; screens, and system control are documented as out of scope rather than stubbed to look complete.</li>
+        <li><strong>Cut for now:</strong> an in-app model download. You place the model file yourself, which adds setup friction.</li>
+        <li><strong>Kept as a fallback:</strong> Core ML Gemma 3 4B, and Apple&rsquo;s on-device model can be picked as the brain instead.</li>
       </ul>
-      <h2 data-reveal>Privacy as an architectural property</h2>
+
+      <h2 data-reveal><span class="part-num">4 / 6</span>Product and AI spec</h2>
+      <figure class="diagram" data-reveal>
+        <svg viewBox="0 0 440 610" role="img" aria-labelledby="dg-title dg-desc">
+  <title id="dg-title">How Anu routes a message</title>
+  <desc id="dg-desc">Voice, image or text input goes to two on-device classifiers and the memory layer. They pick one of three routes: on-device chat, on-device agent with tools, or an optional cloud call that first passes a two-layer PII scrub. On-device routes run Gemma 4 E4B on LiteRT.</desc>
+  <defs><marker id="dg-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="dg-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+  <rect class="dg-box" x="70" y="8" width="300" height="52" rx="14"/>
+  <text class="dg-t" x="220" y="30" text-anchor="middle">Input</text>
+  <text class="dg-s" x="220" y="48" text-anchor="middle">voice (primary) &#183; image &#183; text</text>
+  <path class="dg-a" d="M220 60 V84"/>
+  <rect class="dg-hot" x="10" y="88" width="420" height="212" rx="16"/>
+  <text class="dg-m" x="28" y="112">ON THE PHONE &#183; NO NETWORK &#183; BEFORE ANY GENERATION</text>
+  <rect class="dg-box" x="28" y="124" width="384" height="58" rx="12"/>
+  <text class="dg-t" x="44" y="146">1 &#183; Task classifier</text>
+  <text class="dg-s" x="44" y="166">NLEmbedding &#8594; casual, math, web, code, writing, QA</text>
+  <text class="dg-m" x="396" y="146" text-anchor="end">91.7% (55/60)</text>
+  <rect class="dg-box" x="28" y="190" width="384" height="58" rx="12"/>
+  <text class="dg-t" x="44" y="212">2 &#183; Model classifier</text>
+  <text class="dg-s" x="44" y="232">task + confidence + cloud availability &#8594; a route</text>
+  <rect class="dg-box" x="28" y="256" width="384" height="32" rx="10"/>
+  <text class="dg-s" x="44" y="277">+ Memory: saved notes added as [M#] sources</text>
+  <path class="dg-a" d="M78 300 V350"/><path class="dg-a" d="M220 300 V350"/><path class="dg-a" d="M362 300 V320"/>
+  <rect class="dg-gate" x="300" y="322" width="124" height="26" rx="8"/>
+  <text class="dg-m" x="362" y="339" text-anchor="middle">2-LAYER PII SCRUB</text>
+  <path class="dg-a" d="M362 348 V352"/>
+  <rect class="dg-box" x="10" y="356" width="136" height="92" rx="12"/>
+  <text class="dg-t" x="78" y="382" text-anchor="middle">On-device chat</text>
+  <text class="dg-s" x="78" y="404" text-anchor="middle">warm persona</text>
+  <text class="dg-s" x="78" y="422" text-anchor="middle">fast, no tools</text>
+  <rect class="dg-box" x="152" y="356" width="136" height="92" rx="12"/>
+  <text class="dg-t" x="220" y="382" text-anchor="middle">On-device agent</text>
+  <text class="dg-s" x="220" y="404" text-anchor="middle">ReAct loop + tools</text>
+  <text class="dg-s" x="220" y="422" text-anchor="middle">calculator, search</text>
+  <rect class="dg-box" x="294" y="356" width="136" height="92" rx="12" stroke-dasharray="5 4"/>
+  <text class="dg-t" x="362" y="382" text-anchor="middle">Cloud, optional</text>
+  <text class="dg-s" x="362" y="404" text-anchor="middle">Gemini, your key</text>
+  <text class="dg-s" x="362" y="422" text-anchor="middle">heavy generation</text>
+  <path class="dg-a" d="M78 448 V478"/><path class="dg-a" d="M220 448 V478"/>
+  <rect class="dg-hot" x="10" y="482" width="278" height="56" rx="12"/>
+  <text class="dg-t" x="149" y="506" text-anchor="middle">Gemma 4 E4B on LiteRT</text>
+  <text class="dg-s" x="149" y="525" text-anchor="middle">streamed, cancellable</text>
+  <text class="dg-s" x="220" y="572" text-anchor="middle">Memory never leaves the phone &#183; keys in the Keychain</text>
+  <text class="dg-s" x="220" y="592" text-anchor="middle">speech recognition pinned to on-device</text>
+</svg>
+        <figcaption>How a message is routed. Only what the Anu-iOS README documents: the cloud route is optional and passes a two-layer PII scrub first.</figcaption>
+      </figure>
       <ul class="case-list" data-reveal>
-        <li>API keys live in the Keychain, and speech recognition is pinned to on-device.</li>
-        <li>A two-layer PII scrub runs before any cloud call is permitted.</li>
-        <li>Memory never leaves the device. There is no sync path for it.</li>
+        <li><strong>Voice first.</strong> On-device dictation; the microphone is the main control and sends when you stop talking.</li>
+        <li><strong>Agent with a visible trace.</strong> A ReAct loop over a calculator, web search and a Gemini escalation tool, with a reasoning trace the user can read.</li>
+        <li><strong>Memory as sources, not hidden state.</strong> Saved notes are visible and editable in Settings, retrieved by similarity, added to the prompt as numbered <code>[M#]</code> sources and cited back in the trace.</li>
+        <li><strong>Privacy.</strong> API keys in the Keychain, speech pinned to on-device, a two-layer PII scrub before any cloud call, and no sync path for memory.</li>
+        <li><strong>Built to run, not to demo.</strong> Tool timeouts, cancellable work, saved conversations, and Siri and Shortcuts through App Intents.</li>
       </ul>
-      <h2 data-reveal>Built like a product, not a demo</h2>
-      <p data-reveal>Nothing in the product is mocked: a missing model surfaces as an explicit error, not a silent fallback to canned text. Tool calls have timeouts, in-flight work is cancellable, conversations persist, and Siri and Shortcuts integration runs through App Intents. CI keeps 300+ unit and UI tests green, and the app builds and runs on iOS 17 through 26.5.</p>
-      <h2 data-reveal>Limits, by design</h2>
-      <p data-reveal>A sandboxed third-party app cannot <em>be</em> the system assistant. The &ldquo;Hey Siri&rdquo; default, on-screen awareness across other apps, Safari and system control, and OS-level personal-context indexing are Apple-only surfaces. They are documented as out of scope rather than stubbed to look complete. Where Anu goes further than the system assistant is the part it controls: fully on-device by default, with a swappable model.</p>
+
+      <h2 data-reveal><span class="part-num">5 / 6</span>Outcome</h2>
+      <div class="honest" data-reveal><p><strong>Straight answer: no external users yet.</strong> Anu is a prototype. It won the Apple Swift Student Challenge 2026, builds from a clean clone, and runs 317 unit tests green in CI on every push.</p></div>
+      <ul class="case-list" data-reveal>
+        <li>The task classifier scores <strong>91.7% (55 of 60)</strong> on a 60-case eval. That set is also the regression floor, so there is no separate held-out iOS set and no baseline yet.</li>
+        <li>There are no iPhone latency, memory or battery numbers yet.</li>
+        <li>The Android sibling, Anu for Android, is the more mature codebase. Its router puts 33 of 40 (83%) held-out requests on the right model tier.</li>
+      </ul>
+
+      <h2 data-reveal><span class="part-num">6 / 6</span>What I&rsquo;d change</h2>
+      <ul class="case-list" data-reveal>
+        <li><strong>A real held-out eval.</strong> 300+ cases written by someone other than me, frozen before tuning, against a keyword baseline.</li>
+        <li><strong>Measure the cost on a named iPhone:</strong> time to first token, tokens per second, peak memory and battery drain.</li>
+        <li><strong>Remove the setup friction</strong> with an in-app model download.</li>
+        <li><strong>Bring the Android privacy pipeline to iOS:</strong> reversible placeholders restored on the phone, and a privacy ledger of every cloud call.</li>
+      </ul>
+
       <h2 data-reveal>Stack</h2>
       <ul class="tags case-tags" aria-label="Built with" data-reveal>
-        <li>swift 6</li>
-        <li>swiftui</li>
-        <li>litert</li>
-        <li>gemma 4 e4b</li>
-        <li>core ml</li>
-        <li>app intents</li>
-        <li>nlembedding</li>
-        <li>xcode</li>
+        <li>swift 6</li><li>swiftui</li><li>litert</li><li>gemma 4 e4b</li><li>core ml</li><li>app intents</li><li>nlembedding</li>
       </ul>
-      <div class="case-actions" data-reveal>
-        <a class="btn btn-ghost" href="https://github.com/sandeepvijayarao09/Anu-iOS" target="_blank" rel="noopener">Docs on GitHub &middot; code on request<span class="ext" aria-hidden="true">&#8599;</span></a>
-      </div>
     </article>
 
     <section class="next container" aria-label="Keep exploring">
-      <a class="next-link" href="/work/notova/" data-reveal>
+      <a class="next-link" href="/work/agent-safety/" data-reveal>
         <div>
-          <strong>Next: Notova</strong><br>
-          <span>The same on-device thesis, taken across three platforms</span>
+          <strong>Next: Agents that ask before they act</strong><br>
+          <span>Case study 2: which actions an AI can take alone, and which need you</span>
         </div>
         <span class="ext" aria-hidden="true">&#8594;</span>
       </a>

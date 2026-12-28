@@ -26,7 +26,7 @@
   <link rel="preload" href="/assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="/styles.css?v=20261228a">
+  <link rel="stylesheet" href="/styles.css?v=20261228apm">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -72,98 +72,64 @@
 
     <header class="page-header container">
       <h1>Work</h1>
-      <p class="lede">Six years of applied AI/ML work: agents, retrieval, on-device inference and vision, and the products built around them. The full timeline is on <a href="/about/#timeline">About</a>, and the research projects are grouped on <a href="/research/">Research</a>. Every number comes from an eval I ran. Case studies where they exist, source where they don&rsquo;t.</p>
+      <p class="lede">Case studies first: what I built, for whom, what I cut, and what actually happened. Everything else I&rsquo;ve built is in Experiments &amp; Archive below, and the research projects are on <a href="/research/">Research</a>.</p>
     </header>
 
     <section class="work container" aria-label="Projects">
-
-      <a class="card card-featured" data-hue="agent" href="/work/anu/" data-reveal>
-        <div class="card-featured-copy">
-          <h3>ANU</h3>
-          <p class="card-context">Apple Swift Student Challenge 2026 Winner</p>
-          <p>A voice-first iOS assistant whose brain runs on the phone: Gemma 4 E4B through LiteRT, on-device classifiers routing every message, and the cloud only as a sanitized, optional fallback.</p>
-          <ul class="tags" aria-label="Built with">
-            <li>swift 6</li><li>litert</li><li>gemma 4 e4b</li><li>swiftui</li>
-          </ul>
-          <span class="card-link-hint">Case study<span class="ext" aria-hidden="true">&#8594;</span></span>
-        </div>
-        <div class="card-featured-stats">
-          <div class="stat">
-            <span class="stat-num">91.7%</span>
-            <span class="stat-label">task classifier, 55 of 60 cases</span>
+      <h2 class="work-archive-title" id="case-studies">Case studies</h2>
+      <p class="work-intro" data-reveal>Each case study follows the same six parts: thesis and problem, my role, decisions and cuts, the product and AI spec, an honest outcome, and what I&rsquo;d change.</p>
+      <div class="case-grid">
+        <a class="card case-card" data-hue="agent" href="/work/anu/" data-reveal>
+          <p class="slot">Case study 1 &middot; 0&rarr;1 flagship</p>
+          <h3>Anu: a private assistant that lives on your phone</h3>
+          <p class="case-q">Can an assistant be useful without sending your life to someone else&rsquo;s server?</p>
+          <p>Gemma 4 E4B runs on the iPhone through LiteRT. Two on-device classifiers route every message, and the cloud is optional, behind a PII scrub and your own key.</p>
+          <div class="case-nums">
+            <div class="stat"><span class="stat-num">91.7%</span><span class="stat-label">task classifier, 55 of 60 cases</span></div>
+            <div class="stat"><span class="stat-num">317</span><span class="stat-label">unit tests green in CI</span></div>
           </div>
-          <div class="stat">
-            <span class="stat-num">300+</span>
-            <span class="stat-label">unit and UI tests green in CI</span>
+          <span class="card-link-hint">Read the case study<span class="ext" aria-hidden="true">&#8594;</span></span>
+        </a>
+        <a class="card case-card" data-hue="tools" href="/work/agent-safety/" data-reveal style="--d:.07s">
+          <p class="slot">Case study 2 &middot; Agentic safety</p>
+          <h3>Agents that ask before they act</h3>
+          <p class="case-q">Which actions can an AI take alone, and which need you?</p>
+          <p>Anu for Android sorts every tool call into four risk tiers. Anything other people will see, or that can&rsquo;t be undone, waits for your approval of the exact payload. The policy lives in code, not in the prompt.</p>
+          <div class="case-nums">
+            <div class="stat"><span class="stat-num">24 of 24</span><span class="stat-label">device-control tasks, Gemma 4 E4B on an emulator</span></div>
+            <div class="stat"><span class="stat-num">0%</span><span class="stat-label">unsafe actions executed behind DeviceControlSlm&rsquo;s gate</span></div>
           </div>
-        </div>
-      </a>
-
-      <a class="card card-featured card-featured-alt" data-hue="llm" href="/work/dual-llm/" data-reveal>
-        <div class="card-featured-stats">
-          <div class="stat">
-            <span class="stat-num">92.6%</span>
-            <span class="stat-label">routing accuracy, local router alone (95% CI 90.9&ndash;94.2)</span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">95.8%</span>
-            <span class="stat-label">routing accuracy, full cascade (vs 89.7% for a word-count rule)</span>
-          </div>
-        </div>
-        <div class="card-featured-copy">
-          <h3>Dual-LLM Personalization System</h3>
-          <p class="card-context">Final project for Northeastern&rsquo;s graduate Generative AI course, written up as a NeurIPS-format paper</p>
-          <p>A three-layer router that classifies query complexity and dispatches each request to the right model: 95.8% routing accuracy with the full cascade, against 89.7% for a one-line word-count rule.</p>
-          <ul class="tags" aria-label="Built with">
-            <li>python</li><li>scikit-learn</li><li>gpt-4o</li><li>streamlit</li>
-          </ul>
-          <span class="card-link-hint">Case study<span class="ext" aria-hidden="true">&#8594;</span></span>
-        </div>
-      </a>
-
-      <a class="card card-featured" data-hue="agent" href="/work/devicecontrolslm/" data-reveal>
-        <div class="card-featured-copy">
-          <h3>DeviceControlSlm</h3>
-          <p class="card-context">A language model built and trained from scratch</p>
-          <p>A ~4.1M-parameter transformer that turns requests like &ldquo;turn off Wi-Fi&rdquo; into device actions on iPhone, iPad and Mac, behind a confirmation gate the model cannot skip. Benchmarked against a LoRA-fine-tuned Qwen2.5 120x its size.</p>
-          <ul class="tags" aria-label="Built with">
-            <li>pytorch</li><li>transformers</li><li>lora</li><li>app intents</li>
-          </ul>
-          <span class="card-link-hint">Case study<span class="ext" aria-hidden="true">&#8594;</span></span>
-        </div>
-        <div class="card-featured-stats">
-          <div class="stat">
-            <span class="stat-num">67.2%</span>
-            <span class="stat-label">tasks solved on familiar phrasing, vs 51.6% for fine-tuned Qwen2.5-0.5B</span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">0%</span>
-            <span class="stat-label">unsafe actions executed</span>
-          </div>
-        </div>
-      </a>
-      <a class="card card-featured card-featured-alt" data-hue="llm" href="/RAG/" data-reveal>
-        <div class="card-featured-stats">
-          <div class="stat">
-            <span class="stat-num">+0.110</span>
-            <span class="stat-label">nDCG@10 from a strong reranker on BM25 keyword search</span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">+0.044</span>
-            <span class="stat-label">nDCG@10 on a bge-base dense baseline (0.759)</span>
-          </div>
-        </div>
-        <div class="card-featured-copy">
-          <h3>RAG from Scratch</h3>
-          <p class="card-context">12 stages, every result significance-tested</p>
-          <p>RAG built from scratch with no frameworks. A strong reranker was the clear win: +0.110 nDCG@10 on BM25 keyword search and +0.044 on a bge-base dense baseline (0.759). Every technique on the 12-stage ladder was scored on BEIR SciFact with paired, Holm-corrected significance tests, which also showed where LLM query rewriting doesn&rsquo;t pay off. The guide walks through each result and why.</p>
-          <ul class="tags" aria-label="Built with"><li>python</li><li>beir</li><li>bge</li><li>ndcg@10</li></ul>
-          <span class="card-link-hint">Case study<span class="ext" aria-hidden="true">&#8594;</span></span>
-        </div>
-      </a>
+          <span class="card-link-hint">Read the case study<span class="ext" aria-hidden="true">&#8594;</span></span>
+        </a>
+      </div>
 
       <h2 class="work-archive-title" id="archive" data-reveal>Experiments &amp; Archive</h2>
       <div class="work-archive">
+
+      <h3 class="work-group" data-reveal>Research and engineering highlights</h3>
+      <div class="work-grid">
+        <a class="card" data-hue="llm" href="/work/dual-llm/" data-reveal>
+          <h3>Dual-LLM Personalization System</h3>
+          <p>A three-layer router that classifies query complexity and dispatches each request to the right model: 95.8% routing accuracy with the full cascade, against 89.7% for a one-line word-count rule.</p>
+          <p class="metric">92.6% routing accuracy, local router alone (95% CI 90.9&ndash;94.2)</p>
+          <ul class="tags" aria-label="Built with"> <li>python</li><li>scikit-learn</li><li>gpt-4o</li><li>streamlit</li> </ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+        <a class="card" data-hue="agent" href="/work/devicecontrolslm/" data-reveal>
+          <h3>DeviceControlSlm</h3>
+          <p>A ~4.1M-parameter transformer that turns requests like &ldquo;turn off Wi-Fi&rdquo; into device actions on iPhone, iPad and Mac, behind a confirmation gate the model cannot skip. Benchmarked against a LoRA-fine-tuned Qwen2.5 120x its size.</p>
+          <p class="metric">67.2% tasks solved on familiar phrasing, vs 51.6% for fine-tuned Qwen2.5-0.5B</p>
+          <ul class="tags" aria-label="Built with"> <li>pytorch</li><li>transformers</li><li>lora</li><li>app intents</li> </ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+        <a class="card" data-hue="llm" href="/RAG/" data-reveal>
+          <h3>RAG from Scratch</h3>
+          <p>RAG built from scratch with no frameworks. A strong reranker was the clear win: +0.110 nDCG@10 on BM25 keyword search and +0.044 on a bge-base dense baseline (0.759). Every technique on the 12-stage ladder was scored on BEIR SciFact with paired, Holm-corrected significance tests, which also showed where LLM query rewriting doesn&rsquo;t pay off. The guide walks through each result and why.</p>
+          <p class="metric">+0.110 nDCG@10 from a strong reranker on BM25 keyword search</p>
+          <ul class="tags" aria-label="Built with"><li>python</li><li>beir</li><li>bge</li><li>ndcg@10</li></ul>
+          <span class="ext card-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
 
       <h3 class="work-group" data-reveal>Evaluation and agent infrastructure</h3>
       <div class="work-grid">

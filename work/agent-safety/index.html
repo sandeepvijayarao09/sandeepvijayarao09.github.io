@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agents that ask before they act | Sandeep Vijayarao</title>
+  <meta name="description" content="Agents that ask before they act: how Sandeep Vijayarao designed Anu for Android so an on-device AI agent acts alone only when it is safe, and asks you otherwise.">
+  <link rel="canonical" href="https://sandeepvijayarao.com/work/agent-safety/">
+  <meta property="og:title" content="Agents that ask before they act | Sandeep Vijayarao">
+  <meta property="og:description" content="Agents that ask before they act: how Sandeep Vijayarao designed Anu for Android so an on-device AI agent acts alone only when it is safe, and asks you otherwise.">
+  <meta property="og:url" content="https://sandeepvijayarao.com/work/agent-safety/">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Sandeep Vijayarao">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://sandeepvijayarao.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sandeep Vijayarao | Applied AI/ML Engineer">
+  <meta name="twitter:image" content="https://sandeepvijayarao.com/assets/og.png">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/geist-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="/styles.css?v=20261228apm">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Sandeep Vijayarao",
+        "item": "https://sandeepvijayarao.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Work",
+        "item": "https://sandeepvijayarao.com/work/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Agents that ask before they act",
+        "item": "https://sandeepvijayarao.com/work/agent-safety/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Agents that ask before they act",
+    "description": "Agents that ask before they act: how Sandeep Vijayarao designed Anu for Android so an on-device AI agent acts alone only when it is safe, and asks you otherwise.",
+    "url": "https://sandeepvijayarao.com/work/agent-safety/",
+    "author": {
+      "@type": "Person",
+      "@id": "https://sandeepvijayarao.com/#person",
+      "name": "Sandeep Vijayarao",
+      "url": "https://sandeepvijayarao.com/"
+    },
+    "isPartOf": {
+      "@id": "https://sandeepvijayarao.com/#website"
+    }
+  }
+  </script>
+</head>
+<body data-hue="tools">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="top-sentinel" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="nav-name" href="/">Sandeep<span class="nav-last"> Vijayarao</span></a>
+      <div class="nav-end">
+        <nav aria-label="Primary">
+          <a href="/work/" aria-current="page">Work</a>
+          <a href="/open-source/"><span class="nav-full">Open source</span><span class="nav-short">OSS</span></a>
+          <a href="/about/">About</a>
+          <a href="/blog/">Blog</a>
+          <a href="/contact/">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Use dark theme" data-theme-toggle><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.1A8.5 8.5 0 0 1 9.9 3.5a8.5 8.5 0 1 0 10.6 10.6Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <header class="page-header container">
+      <h1>Agents that ask before they act</h1>
+      <p class="case-context">Case study 2 &middot; Agentic safety and reliability &middot; Anu for Android, plus DeviceControlSlm</p>
+      <p class="lede">An assistant that can send email, book meetings and delete things is only useful if you can trust it when the model is wrong, or when someone tries to trick it. My rule: the model proposes, the system decides.</p>
+      <div class="case-actions">
+        <a class="btn btn-ghost" href="https://github.com/sandeepvijayarao09/Android_ANU" target="_blank" rel="noopener">Docs on GitHub &middot; code on request<span class="ext" aria-hidden="true">&#8599;</span></a>
+      </div>
+    </header>
+
+    <section class="case-strip" aria-label="Key numbers">
+      <div class="container case-strip-grid">
+        <div class="stat" data-reveal>
+          <span class="stat-num">4</span>
+          <span class="stat-label">risk tiers decide what runs alone and what waits for you</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.07s">
+          <span class="stat-num">24 of 24</span>
+          <span class="stat-label">device-control tasks, Gemma 4 E4B on an emulator</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.14s">
+          <span class="stat-num">0%</span>
+          <span class="stat-label">unsafe actions executed behind DeviceControlSlm&rsquo;s gate, every model tested</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="case-body container">
+      <h2 data-reveal><span class="part-num">1 / 6</span>Thesis and problem</h2>
+      <p data-reveal>Small on-device models make mistakes, and content from other people (an email, a calendar invite, a photo of a chat) can carry instructions the user never gave. If the prompt is the only thing between the model and a sent email, one bad generation is a real-world mistake.</p>
+      <p data-reveal><strong>Thesis:</strong> enforce policy in code, outside the model. The model can suggest any action; a broker decides whether it runs alone, needs your approval, or is refused.</p>
+
+      <h2 data-reveal><span class="part-num">2 / 6</span>My role</h2>
+      <p data-reveal>I designed and built Anu for Android end to end, as the only developer, since September 2026: the architecture, the agent loop and approval system, the router and its eval, encrypted storage and memory. DeviceControlSlm, a separate solo project, is where I measured the same idea: a confirmation gate outside the model.</p>
+
+      <h2 data-reveal><span class="part-num">3 / 6</span>Decisions and cuts</h2>
+      <h3 data-reveal>What runs alone, and what needs you</h3>
+      <div class="table-scroll" data-reveal>
+        <table class="decision-table">
+          <thead><tr><th scope="col">Risk tier</th><th scope="col">Example</th><th scope="col">Policy</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Read</th><td>Look something up, no side effects</td><td>Runs alone. Needs approval if the turn has seen other people&rsquo;s content and the call would send data to a third party.</td></tr>
+            <tr><th scope="row">Write, private</th><td>Your own event with no attendees, an email draft, a label</td><td>Runs alone with a visible undo. Needs approval if the turn has seen other people&rsquo;s content.</td></tr>
+            <tr><th scope="row">Write, external</th><td>Send an email, reply, invite, share</td><td>Always waits for your approval of the exact payload.</td></tr>
+            <tr><th scope="row">Destructive</th><td>Delete, unsubscribe, anything irreversible</td><td>Approval. Bulk actions also need biometric confirmation.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="case-list" data-reveal>
+        <li><strong>Risk depends on the input, not just the tool.</strong> Creating an event is private without attendees and external with them.</li>
+        <li><strong>The approval sheet is never the model&rsquo;s words.</strong> Each tool writes its own one-line summary and rows from the validated input, so a malicious email can&rsquo;t pose as Anu on the one screen that must be trusted.</li>
+        <li><strong>Tried and dropped:</strong> a hand-off tool the small model could call to ask for the bigger one. It was called 0 times in 50 heavier requests, so it isn&rsquo;t kept.</li>
+        <li><strong>Cut from V1:</strong> a planner (added only if evals show the tool loop failing on multi-step tasks), a web-browsing agent, multi-device sync, an Anu server and on-device fine-tuning.</li>
+        <li><strong>Planned, not built:</strong> a vault UI with a biometric prompt, proactive agents, a learned router and release hardening.</li>
+      </ul>
+
+      <h2 data-reveal><span class="part-num">4 / 6</span>Product and AI spec</h2>
+      <h3 data-reveal>When something goes wrong</h3>
+      <ul class="case-list" data-reveal>
+        <li><strong>Every call returns an outcome, never a crash:</strong> ok, invalid, rejected or failed. The model sees it and can correct itself; two invalid rounds in a row escalate to the bigger model.</li>
+        <li><strong>Refusals say why:</strong> you declined, nobody answered within 10 minutes (which counts as a no), or policy blocked it.</li>
+        <li><strong>Editing re-asks.</strong> If you change a field on the approval sheet, the edit is checked like the model&rsquo;s own and you approve exactly what will run. Adding invitees turns a private event into an invite.</li>
+        <li><strong>Retries never act twice.</strong> Every write has a content-based idempotency key, so resuming or re-sending replays the stored result.</li>
+        <li><strong>Bad output never runs.</strong> Output that would trigger an action is schema-checked first, repaired once, then escalated or handed to deterministic code. Cancel is meant to stop generation and tools within 500 ms.</li>
+      </ul>
+      <h3 data-reveal>Stale or conflicting memory</h3>
+      <ul class="case-list" data-reveal>
+        <li>Every remembered fact has a source, a confidence and a history. A contradicting fact supersedes the old one, which is kept in history.</li>
+        <li>Each night, while charging, unconfirmed low-confidence facts decay and duplicates are merged.</li>
+        <li>A Memory Inspector shows every fact with a &ldquo;because of&rdquo; link, and lets you confirm, edit or delete it. Deleting a source removes or re-derives everything built from it.</li>
+      </ul>
+      <h3 data-reveal>What leaves the phone</h3>
+      <ul class="case-list" data-reveal>
+        <li>The cloud is used only after a consent sheet. Emails, phone numbers, card numbers, IBANs and US SSNs are replaced with placeholders such as <code>[EMAIL_1]</code> before sending and restored on the phone, and every cloud call writes a privacy-ledger entry.</li>
+        <li>Names aren&rsquo;t detected yet, which is a documented V1 limit. Photos, voice notes, screens and PDFs never leave the phone.</li>
+      </ul>
+      <h3 data-reveal>The same idea, measured: DeviceControlSlm</h3>
+      <p data-reveal>A small model turns requests like &ldquo;turn off Wi-Fi&rdquo; into device commands, then a safe / confirm / blocked gate outside the model decides what runs. Across every model tested, the unsafe-execution rate was 0%, because the gate never depends on the model getting it right. <a href="/work/devicecontrolslm/">Read the DeviceControlSlm case study</a>.</p>
+
+      <h2 data-reveal><span class="part-num">5 / 6</span>Outcome</h2>
+      <div class="honest" data-reveal><p><strong>Straight answer: no external users.</strong> Anu for Android is a working prototype built by one developer. It runs end to end on an Android 16 emulator with Gemma 4 E4B, parts have run on a Pixel 10 Pro, and it is not on the Play Store. All eval data is made up; no real user data is used.</p></div>
+      <ul class="case-list" data-reveal>
+        <li>Device control: <strong>24 of 24</strong> tasks with E4B on the emulator, 10.8 s a turn on average (the first run got 21 of 24).</li>
+        <li>Memory extraction: <strong>20 of 20</strong> with E4B. Voice notes: <strong>12 of 12</strong> runs across four made-up notes.</li>
+        <li>Router: <strong>33 of 40 (83%)</strong> held-out requests on the right model tier.</li>
+        <li>828 tests across 123 files. The approval-bypass, secret-leak and deletion invariants are checked on every change.</li>
+        <li>Failure-mode test set: prompt-injection red-teaming and memory precision and recall <span class="status-tag wip">in progress</span></li>
+      </ul>
+
+      <h2 data-reveal><span class="part-num">6 / 6</span>What I&rsquo;d change</h2>
+      <ul class="case-list" data-reveal>
+        <li><strong>Measure the unsafe-action rate directly:</strong> a red-team suite of 200+ hostile emails, messages and pages, scored on the final state of fake accounts, with approvals never auto-approved.</li>
+        <li><strong>Close a known gap:</strong> an on-device answer can repeat a sensitive fact it was given, and that answer can then go to the cloud with the conversation.</li>
+        <li><strong>Grow the router eval</strong> from 40 held-out requests to 300+, written by someone other than me, before training the learned router.</li>
+      </ul>
+
+      <h2 data-reveal>Stack</h2>
+      <ul class="tags case-tags" aria-label="Built with" data-reveal>
+        <li>kotlin</li><li>jetpack compose</li><li>litert-lm</li><li>gemma 4 e2b / e4b</li><li>room + sqlcipher</li><li>android keystore</li>
+      </ul>
+    </article>
+
+    <section class="next container" aria-label="Keep exploring">
+      <a class="next-link" href="/work/anu/" data-reveal>
+        <div>
+          <strong>Back: Anu</strong><br>
+          <span>Case study 1: the on-device iPhone assistant</span>
+        </div>
+        <span class="ext" aria-hidden="true">&#8594;</span>
+      </a>
+      <a class="next-link" href="/work/" data-reveal style="--d:.07s">
+        <div>
+          <strong>All work</strong><br>
+          <span>Case studies, plus Experiments &amp; Archive</span>
+        </div>
+        <span class="ext" aria-hidden="true">&#8594;</span>
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Sandeep Vijayarao, San Jose, California</span>
+      <span class="footer-links">
+        <a href="https://github.com/sandeepvijayarao09" target="_blank" rel="me noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sandeepvijayarao/" target="_blank" rel="me noopener">LinkedIn</a>
+        <a href="mailto:sandeepvijayarao09@gmail.com">Email</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=20261104d" defer></script>
+</body>
+</html>

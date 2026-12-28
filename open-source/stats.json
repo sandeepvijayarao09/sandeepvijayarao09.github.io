@@ -1,6 +1,62 @@
 {
- "at": 1798459049486,
+ "at": 1798498014849,
  "items": [
+  {
+   "repo": "google/agentmesh",
+   "number": 1149,
+   "title": "fix(llmgateway): send a requested JSON schema to the Anthropic upstream",
+   "url": "https://github.com/google/agentmesh/pull/1149",
+   "created": "2026-12-28T19:05:46Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 153,
+   "deletions": 0,
+   "files": 2
+  },
+  {
+   "repo": "modelcontextprotocol/swift-sdk",
+   "number": 542,
+   "title": "Warn when a listed tool's inputSchema is not a JSON object",
+   "url": "https://github.com/modelcontextprotocol/swift-sdk/pull/542",
+   "created": "2026-12-28T19:05:35Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 94,
+   "deletions": 0,
+   "files": 3
+  },
+  {
+   "repo": "apple/coreai-models",
+   "number": 743,
+   "title": "llm-server: refuse a malformed message content part instead of emptying the message",
+   "url": "https://github.com/apple/coreai-models/pull/743",
+   "created": "2026-12-28T17:08:55Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 30,
+   "deletions": 4,
+   "files": 2
+  },
+  {
+   "repo": "apple/coreai-models",
+   "number": 742,
+   "title": "llm-server: accept stream_options: null",
+   "url": "https://github.com/apple/coreai-models/pull/742",
+   "created": "2026-12-28T17:08:52Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 7,
+   "deletions": 1,
+   "files": 2
+  },
   {
    "repo": "modelcontextprotocol/swift-sdk",
    "number": 541,
@@ -445,7 +501,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 2128,
+   "additions": 2130,
    "deletions": 1,
    "files": 55
   },
@@ -935,7 +991,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 353,
+   "additions": 354,
    "deletions": 7,
    "files": 10
   },
@@ -1467,8 +1523,8 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 148,
-   "deletions": 8,
+   "additions": 195,
+   "deletions": 9,
    "files": 2
   },
   {
@@ -2734,6 +2790,15 @@
  ],
  "issues": [
   {
+   "repo": "google/agentmesh",
+   "number": 1148,
+   "title": "llmgateway: a structured-output request is dropped on most translation legs",
+   "url": "https://github.com/google/agentmesh/issues/1148",
+   "created": "2026-12-28T17:09:50Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
    "repo": "modelcontextprotocol/swift-sdk",
    "number": 539,
    "title": "Client can't decode URL-mode elicitation without `elicitationId` (2026-07-28)",
@@ -3185,20 +3250,20 @@
   }
  ],
  "stars": {
+  "google/agentmesh": 2000,
   "modelcontextprotocol/swift-sdk": 1700,
+  "apple/coreai-models": 2500,
   "kai-scheduler/KAI-Scheduler": 1700,
   "dsx-ai-factory/model-streamer": 426,
-  "a2aproject/a2a-js": 669,
+  "a2aproject/a2a-js": 670,
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 704,
+  "xai-org/xai-sdk-python": 705,
   "apple/coreai-optimization": 173,
-  "apple/coreai-models": 2500,
-  "google/agentmesh": 2000,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 340,
-  "dsx-ai-factory/run-ai": 831,
+  "microsoft/onnxruntime": 342,
+  "dsx-ai-factory/run-ai": 832,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
   "apple/embedding-atlas": 5100,
@@ -3228,14 +3293,16 @@
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
   "argmaxinc/argmax-oss-swift": 6500,
-  "ml-explore/mlx-swift-lm": 914,
+  "ml-explore/mlx-swift-lm": 915,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "ml-explore/mlx-swift": 2100,
   "huggingface/diffusers": 35000,
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "languages": {
+  "google/agentmesh": "Go",
   "modelcontextprotocol/swift-sdk": "Swift",
+  "apple/coreai-models": "Swift",
   "kai-scheduler/KAI-Scheduler": "Go",
   "dsx-ai-factory/model-streamer": "C++",
   "a2aproject/a2a-js": "TypeScript",
@@ -3244,8 +3311,6 @@
   "anthropics/claude-agent-sdk-python": "Python",
   "xai-org/xai-sdk-python": "Python",
   "apple/coreai-optimization": "Python",
-  "apple/coreai-models": "Swift",
-  "google/agentmesh": "Go",
   "google/adk-go": "Go",
   "microsoft/onnxruntime": "C++",
   "dsx-ai-factory/run-ai": "Go",
@@ -3286,7 +3351,7 @@
  },
  "totals": {
   "merged": 89,
-  "open": 72,
+  "open": 76,
   "repos": 27,
   "stars": 206000,
   "commits": 105

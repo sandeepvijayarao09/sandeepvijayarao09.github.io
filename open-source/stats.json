@@ -1,6 +1,20 @@
 {
- "at": 1798552001931,
+ "at": 1798579452000,
  "items": [
+  {
+   "repo": "google/agentmesh",
+   "number": 1158,
+   "title": "fix(llmgateway): carry a reasoning request across every protocol pair",
+   "url": "https://github.com/google/agentmesh/pull/1158",
+   "created": "2026-12-29T16:17:19Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 371,
+   "deletions": 15,
+   "files": 5
+  },
   {
    "repo": "argmaxinc/argmax-oss-swift",
    "number": 599,
@@ -53,7 +67,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 172,
+   "additions": 181,
    "deletions": 0,
    "files": 2
   },
@@ -67,9 +81,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 94,
-   "deletions": 0,
-   "files": 3
+   "additions": 181,
+   "deletions": 14,
+   "files": 4
   },
   {
    "repo": "apple/coreai-models",
@@ -109,9 +123,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 83,
-   "deletions": 3,
-   "files": 2
+   "additions": 220,
+   "deletions": 22,
+   "files": 8
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -193,9 +207,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 560,
-   "deletions": 74,
-   "files": 16
+   "additions": 535,
+   "deletions": 107,
+   "files": 17
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -627,9 +641,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 2787,
+   "additions": 2786,
    "deletions": 0,
-   "files": 101
+   "files": 100
   },
   {
    "repo": "google/adk-go",
@@ -2833,6 +2847,15 @@
  "issues": [
   {
    "repo": "google/agentmesh",
+   "number": 1157,
+   "title": "llmgateway: reasoning effort and thinking budget are dropped depending on the ingress/upstream pair",
+   "url": "https://github.com/google/agentmesh/issues/1157",
+   "created": "2026-12-29T16:11:26Z",
+   "author": "sandeepvijayarao09",
+   "state": "open"
+  },
+  {
+   "repo": "google/agentmesh",
    "number": 1148,
    "title": "llmgateway: a structured-output request is dropped on most translation legs",
    "url": "https://github.com/google/agentmesh/issues/1148",
@@ -3292,8 +3315,8 @@
   }
  ],
  "stars": {
-  "argmaxinc/argmax-oss-swift": 6500,
   "google/agentmesh": 2000,
+  "argmaxinc/argmax-oss-swift": 6500,
   "modelcontextprotocol/swift-sdk": 1700,
   "apple/coreai-models": 2500,
   "kai-scheduler/KAI-Scheduler": 1700,
@@ -3305,8 +3328,8 @@
   "xai-org/xai-sdk-python": 705,
   "apple/coreai-optimization": 173,
   "google/adk-go": 9100,
-  "microsoft/onnxruntime": 349,
-  "dsx-ai-factory/run-ai": 833,
+  "microsoft/onnxruntime": 354,
+  "dsx-ai-factory/run-ai": 835,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
   "apple/embedding-atlas": 5100,
@@ -3314,7 +3337,7 @@
   "kai-scheduler/kai-resource-management": 51,
   "kai-scheduler/gpu-fractioning": 66,
   "ai-dynamo/grove": 303,
-  "microsoft/onnxruntime-genai": 17,
+  "microsoft/onnxruntime-genai": 18,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
   "swiftlang/swift-subprocess": 750,
@@ -3342,8 +3365,8 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "languages": {
-  "argmaxinc/argmax-oss-swift": "Swift",
   "google/agentmesh": "Go",
+  "argmaxinc/argmax-oss-swift": "Swift",
   "modelcontextprotocol/swift-sdk": "Swift",
   "apple/coreai-models": "Swift",
   "kai-scheduler/KAI-Scheduler": "Go",
@@ -3393,7 +3416,7 @@
  },
  "totals": {
   "merged": 95,
-  "open": 73,
+  "open": 74,
   "repos": 27,
   "stars": 206000,
   "commits": 111

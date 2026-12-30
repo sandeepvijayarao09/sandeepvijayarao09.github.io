@@ -1,5 +1,5 @@
 {
- "at": 1798623474415,
+ "at": 1798653072320,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -11,8 +11,8 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 371,
-   "deletions": 15,
+   "additions": 170,
+   "deletions": 9,
    "files": 5
   },
   {
@@ -67,7 +67,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 181,
+   "additions": 230,
    "deletions": 0,
    "files": 2
   },
@@ -193,9 +193,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 751,
-   "deletions": 29,
-   "files": 28
+   "additions": 763,
+   "deletions": 34,
+   "files": 29
   },
   {
    "repo": "dsx-ai-factory/model-streamer",
@@ -207,7 +207,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 535,
+   "additions": 536,
    "deletions": 107,
    "files": 17
   },
@@ -865,9 +865,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 71,
+   "additions": 73,
    "deletions": 1,
-   "files": 3
+   "files": 2
   },
   {
    "repo": "google/mcp-security",
@@ -3328,10 +3328,10 @@
   "xai-org/xai-sdk-python": 705,
   "apple/coreai-optimization": 173,
   "google/adk-go": 9200,
-  "microsoft/onnxruntime": 362,
-  "dsx-ai-factory/run-ai": 835,
+  "microsoft/onnxruntime": 367,
+  "dsx-ai-factory/run-ai": 836,
   "NVIDIA/auto-ontology": 21000,
-  "google/mcp-security": 557,
+  "google/mcp-security": 558,
   "apple/embedding-atlas": 5100,
   "google-ai-edge/LiteRT": 3800,
   "kai-scheduler/kai-resource-management": 50,
@@ -3358,7 +3358,7 @@
   "keras-team/keras": 65000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
-  "ml-explore/mlx-swift-lm": 916,
+  "ml-explore/mlx-swift-lm": 917,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "ml-explore/mlx-swift": 2100,
   "huggingface/diffusers": 35000,

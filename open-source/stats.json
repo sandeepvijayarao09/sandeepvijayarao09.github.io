@@ -1,5 +1,5 @@
 {
- "at": 1798596154811,
+ "at": 1798623474415,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -526,8 +526,8 @@
    "url": "https://github.com/microsoft/onnxruntime/pull/34788",
    "created": "2026-12-22T07:16:43Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2026-12-30T03:48:12Z",
    "draft": false,
    "additions": 90,
    "deletions": 14,
@@ -3328,7 +3328,7 @@
   "xai-org/xai-sdk-python": 705,
   "apple/coreai-optimization": 173,
   "google/adk-go": 9200,
-  "microsoft/onnxruntime": 356,
+  "microsoft/onnxruntime": 362,
   "dsx-ai-factory/run-ai": 835,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
@@ -3415,10 +3415,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 95,
-  "open": 74,
-  "repos": 27,
-  "stars": 206000,
-  "commits": 111
+  "merged": 96,
+  "open": 73,
+  "repos": 28,
+  "stars": 207000,
+  "commits": 112
  }
 }

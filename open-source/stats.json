@@ -1,5 +1,5 @@
 {
- "at": 1798579452000,
+ "at": 1798596154811,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -3327,15 +3327,15 @@
   "anthropics/claude-agent-sdk-python": 8900,
   "xai-org/xai-sdk-python": 705,
   "apple/coreai-optimization": 173,
-  "google/adk-go": 9100,
-  "microsoft/onnxruntime": 354,
+  "google/adk-go": 9200,
+  "microsoft/onnxruntime": 356,
   "dsx-ai-factory/run-ai": 835,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 557,
   "apple/embedding-atlas": 5100,
   "google-ai-edge/LiteRT": 3800,
-  "kai-scheduler/kai-resource-management": 51,
-  "kai-scheduler/gpu-fractioning": 66,
+  "kai-scheduler/kai-resource-management": 50,
+  "kai-scheduler/gpu-fractioning": 65,
   "ai-dynamo/grove": 303,
   "microsoft/onnxruntime-genai": 18,
   "googleapis/mcp-toolbox": 17000,

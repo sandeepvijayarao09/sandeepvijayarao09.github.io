@@ -1,5 +1,5 @@
 {
- "at": 1798700162024,
+ "at": 1798731092593,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -1215,7 +1215,7 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 214,
+   "additions": 211,
    "deletions": 0,
    "files": 4
   },
@@ -3325,10 +3325,10 @@
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 704,
+  "xai-org/xai-sdk-python": 706,
   "apple/coreai-optimization": 174,
   "google/adk-go": 9200,
-  "microsoft/onnxruntime": 378,
+  "microsoft/onnxruntime": 381,
   "dsx-ai-factory/run-ai": 837,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 558,

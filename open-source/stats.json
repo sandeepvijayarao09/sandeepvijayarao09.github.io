@@ -1,5 +1,5 @@
 {
- "at": 1798803026174,
+ "at": 1798834144683,
  "items": [
   {
    "repo": "pytorch/executorch",
@@ -109,8 +109,8 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 181,
-   "deletions": 14,
+   "additions": 217,
+   "deletions": 15,
    "files": 4
   },
   {
@@ -151,9 +151,9 @@
    "state": "open",
    "closed": null,
    "draft": false,
-   "additions": 220,
-   "deletions": 22,
-   "files": 8
+   "additions": 407,
+   "deletions": 32,
+   "files": 9
   },
   {
    "repo": "kai-scheduler/KAI-Scheduler",
@@ -3355,9 +3355,9 @@
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
   "xai-org/xai-sdk-python": 707,
-  "apple/coreai-optimization": 174,
+  "apple/coreai-optimization": 176,
   "google/adk-go": 9200,
-  "microsoft/onnxruntime": 392,
+  "microsoft/onnxruntime": 398,
   "dsx-ai-factory/run-ai": 838,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 558,
@@ -3381,7 +3381,7 @@
   "NVIDIA/Personal-AI-Router": 1900,
   "NVIDIA-NeMo/Switchyard": 4000,
   "NVIDIA-AI-Blueprints/llm-router": 364,
-  "BerriAI/litellm": 66000,
+  "BerriAI/litellm": 67000,
   "Arize-ai/phoenix": 13000,
   "tensorflow/tflite-micro": 3200,
   "keras-team/keras": 65000,

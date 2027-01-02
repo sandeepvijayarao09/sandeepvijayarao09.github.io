@@ -1,6 +1,62 @@
 {
- "at": 1798834144683,
+ "at": 1798852946432,
  "items": [
+  {
+   "repo": "google/agentmesh",
+   "number": 1183,
+   "title": "fix(llmgateway): read an Anthropic client's output_config.format",
+   "url": "https://github.com/google/agentmesh/pull/1183",
+   "created": "2027-01-01T21:57:55Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 195,
+   "deletions": 0,
+   "files": 2
+  },
+  {
+   "repo": "google/agentmesh",
+   "number": 1182,
+   "title": "fix(llmgateway): carry a structured-output request across the Responses API",
+   "url": "https://github.com/google/agentmesh/pull/1182",
+   "created": "2027-01-01T21:57:53Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 310,
+   "deletions": 0,
+   "files": 3
+  },
+  {
+   "repo": "apple/coreai-models",
+   "number": 782,
+   "title": "llm-server: refuse a response_format the server cannot honor",
+   "url": "https://github.com/apple/coreai-models/pull/782",
+   "created": "2027-01-01T21:57:35Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 62,
+   "deletions": 0,
+   "files": 2
+  },
+  {
+   "repo": "swiftlang/swift-subprocess",
+   "number": 407,
+   "title": "Encode UTF-32 string input without a byte order mark",
+   "url": "https://github.com/swiftlang/swift-subprocess/pull/407",
+   "created": "2027-01-01T21:57:33Z",
+   "author": "sandeepvijayarao09",
+   "state": "open",
+   "closed": null,
+   "draft": false,
+   "additions": 42,
+   "deletions": 24,
+   "files": 2
+  },
   {
    "repo": "pytorch/executorch",
    "number": 27480,
@@ -36,8 +92,8 @@
    "url": "https://github.com/google/agentmesh/pull/1158",
    "created": "2026-12-29T16:17:19Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2027-01-01T21:59:02Z",
    "draft": false,
    "additions": 265,
    "deletions": 10,
@@ -3343,9 +3399,10 @@
   }
  ],
  "stars": {
-  "pytorch/executorch": 5300,
-  "apple/coreai-models": 2500,
   "google/agentmesh": 2000,
+  "apple/coreai-models": 2500,
+  "swiftlang/swift-subprocess": 750,
+  "pytorch/executorch": 5300,
   "argmaxinc/argmax-oss-swift": 6500,
   "modelcontextprotocol/swift-sdk": 1700,
   "kai-scheduler/KAI-Scheduler": 1700,
@@ -3354,7 +3411,7 @@
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 707,
+  "xai-org/xai-sdk-python": 708,
   "apple/coreai-optimization": 176,
   "google/adk-go": 9200,
   "microsoft/onnxruntime": 398,
@@ -3369,7 +3426,6 @@
   "microsoft/onnxruntime-genai": 19,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
-  "swiftlang/swift-subprocess": 750,
   "apple/container": 53000,
   "apple/swift-collections": 4600,
   "a2aproject/a2a-python": 2300,
@@ -3387,16 +3443,17 @@
   "keras-team/keras": 65000,
   "aurelio-labs/semantic-router": 4100,
   "google-ai-edge/litert-torch": 1100,
-  "ml-explore/mlx-swift-lm": 917,
+  "ml-explore/mlx-swift-lm": 918,
   "RunanywhereAI/runanywhere-sdks": 10000,
   "ml-explore/mlx-swift": 2100,
   "huggingface/diffusers": 35000,
   "Atharv-Girish-Chaudhary/CodeCorrect": 1
  },
  "languages": {
-  "pytorch/executorch": "Python",
-  "apple/coreai-models": "Swift",
   "google/agentmesh": "Go",
+  "apple/coreai-models": "Swift",
+  "swiftlang/swift-subprocess": "Swift",
+  "pytorch/executorch": "Python",
   "argmaxinc/argmax-oss-swift": "Swift",
   "modelcontextprotocol/swift-sdk": "Swift",
   "kai-scheduler/KAI-Scheduler": "Go",
@@ -3420,7 +3477,6 @@
   "microsoft/onnxruntime-genai": "C++",
   "googleapis/mcp-toolbox": "Go",
   "a2aproject/A2A": "Shell",
-  "swiftlang/swift-subprocess": "Swift",
   "apple/container": "Swift",
   "apple/swift-collections": "Swift",
   "a2aproject/a2a-python": "Python",
@@ -3445,10 +3501,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 98,
-  "open": 73,
+  "merged": 99,
+  "open": 76,
   "repos": 28,
   "stars": 207000,
-  "commits": 114
+  "commits": 118
  }
 }

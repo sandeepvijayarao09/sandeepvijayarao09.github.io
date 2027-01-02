@@ -1,5 +1,5 @@
 {
- "at": 1798876650804,
+ "at": 1798904042483,
  "items": [
   {
    "repo": "google/agentmesh",
@@ -162,8 +162,8 @@
    "url": "https://github.com/modelcontextprotocol/swift-sdk/pull/542",
    "created": "2026-12-28T19:05:35Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2027-01-02T15:22:50Z",
    "draft": false,
    "additions": 217,
    "deletions": 15,
@@ -204,8 +204,8 @@
    "url": "https://github.com/modelcontextprotocol/swift-sdk/pull/541",
    "created": "2026-12-28T07:38:01Z",
    "author": "sandeepvijayarao09",
-   "state": "open",
-   "closed": null,
+   "state": "merged",
+   "closed": "2027-01-02T15:30:40Z",
    "draft": false,
    "additions": 441,
    "deletions": 32,
@@ -2954,7 +2954,7 @@
    "url": "https://github.com/modelcontextprotocol/swift-sdk/issues/539",
    "created": "2026-12-27T21:54:00Z",
    "author": "sandeepvijayarao09",
-   "state": "open"
+   "state": "closed"
   },
   {
    "repo": "pytorch/executorch",
@@ -3411,10 +3411,10 @@
   "huggingface/swift-jinja": 140,
   "meta/idb": 5500,
   "anthropics/claude-agent-sdk-python": 8900,
-  "xai-org/xai-sdk-python": 708,
+  "xai-org/xai-sdk-python": 711,
   "apple/coreai-optimization": 176,
   "google/adk-go": 9200,
-  "microsoft/onnxruntime": 400,
+  "microsoft/onnxruntime": 407,
   "dsx-ai-factory/run-ai": 838,
   "NVIDIA/auto-ontology": 21000,
   "google/mcp-security": 558,
@@ -3422,7 +3422,7 @@
   "google-ai-edge/LiteRT": 3800,
   "kai-scheduler/kai-resource-management": 51,
   "kai-scheduler/gpu-fractioning": 66,
-  "ai-dynamo/grove": 303,
+  "ai-dynamo/grove": 304,
   "microsoft/onnxruntime-genai": 20,
   "googleapis/mcp-toolbox": 17000,
   "a2aproject/A2A": 27000,
@@ -3501,10 +3501,10 @@
   "Atharv-Girish-Chaudhary/CodeCorrect": "Jupyter Notebook"
  },
  "totals": {
-  "merged": 99,
-  "open": 76,
-  "repos": 28,
-  "stars": 207000,
-  "commits": 118
+  "merged": 101,
+  "open": 74,
+  "repos": 29,
+  "stars": 209000,
+  "commits": 120
  }
 }
